@@ -11,11 +11,11 @@
       <name lang="rm">Uffizi federal d'assicuranzas socialas</name>
       <name lang="de">Bundesamt für Sozialversicherungen</name>
       <name lang="en">Federal Social Insurance Office</name>
+      <www lang="rm">https://www.bsv.admin.ch</www>
       <www lang="de">http://www.bsv.admin.ch</www>
       <www lang="en">https://www.bsv.admin.ch/en</www>
       <www lang="fr">https://www.bsv.admin.ch/fr</www>
       <www lang="it">https://www.bsv.admin.ch/it</www>
-      <www lang="rm">https://www.bsv.admin.ch</www>
       <email lang="de">media@bsv.admin.ch</email>
       <email lang="en">media@bsv.admin.ch</email>
       <email lang="fr">media@bsv.admin.ch</email>
@@ -24,10 +24,10 @@
     </originator>
     <keywords>
       <keyword id="SLW-318.7" org-id="319">
-        <name lang="de">Familie, Generationen und Gesellschaft</name>
         <name lang="en">Family Allowances and Youth Affairs</name>
         <name lang="fr">Familles, générations et societé</name>
         <name lang="it">Famiglie, generazioni e società</name>
+        <name lang="de">Familie, Generationen und Gesellschaft</name>
       </keyword>
       <keyword id="SLW-318.7" org-id="319">
         <name lang="de">Familie, Generationen und Gesellschaft</name>
@@ -43,11 +43,11 @@
       </keyword>
     </keywords>
     <department id="301">
-      <name lang="de">Eidgenössisches Departement des Innern</name>
       <name lang="en">Federal Department of Home Affairs</name>
       <name lang="fr">Département fédéral de l'intérieur</name>
       <name lang="it">Dipartimento federale dell'interno</name>
       <name lang="rm">Departament federal da l’intern</name>
+      <name lang="de">Eidgenössisches Departement des Innern</name>
       <www lang="de">https://www.edi.admin.ch</www>
       <www lang="en">https://www.edi.admin.ch/en</www>
       <www lang="fr">https://www.edi.admin.ch/fr</www>
@@ -80,25 +80,25 @@
     </content>
     <topics>
       <topic id="37">
+        <name lang="it">Famiglia, generazioni e società</name>
+        <name lang="rm">Famiglia, generaziuns e societad</name>
         <name lang="de">Familie, Generationen und Gesellschaft</name>
         <name lang="en">Family, generations and society</name>
         <name lang="fr">Famille, générations et société</name>
-        <name lang="it">Famiglia, generazioni e società</name>
-        <name lang="rm">Famiglia, generaziuns e societad</name>
       </topic>
       <topic id="564">
-        <name lang="en">Social security</name>
-        <name lang="fr">Sécurité sociale</name>
         <name lang="it">Sicurezza sociale</name>
         <name lang="rm">Segirezza sociala</name>
         <name lang="de">Soziale Sicherheit</name>
+        <name lang="en">Social security</name>
+        <name lang="fr">Sécurité sociale</name>
       </topic>
       <topic id="41">
+        <name lang="fr">Affaires sociales, famille et société</name>
         <name lang="it">Affari sociali, famiglia e società</name>
         <name lang="rm">Fatgs socials, famiglia e societad</name>
         <name lang="de">Soziales, Familie &amp; Gesellschaft</name>
         <name lang="en">Social affairs, family &amp; society</name>
-        <name lang="fr">Affaires sociales, famille et société</name>
       </topic>
     </topics>
     <offers/>

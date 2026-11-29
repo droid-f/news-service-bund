@@ -6,15 +6,15 @@
     <pubdate>2026-03-24</pubdate>
     <originator id="1047" department-msg="no" lead="yes" topnews="no">
       <department-id>701</department-id>
-      <name lang="it">Agroscope</name>
-      <name lang="rm">Agroscope</name>
       <name lang="de">Agroscope</name>
       <name lang="en">Agroscope</name>
       <name lang="fr">Agroscope</name>
-      <www lang="fr">https://www.agroscope.admin.ch/</www>
-      <www lang="it">https://www.agroscope.admin.ch/</www>
+      <name lang="it">Agroscope</name>
+      <name lang="rm">Agroscope</name>
       <www lang="de">https://www.agroscope.admin.ch/</www>
       <www lang="en">https://www.agroscope.admin.ch/</www>
+      <www lang="fr">https://www.agroscope.admin.ch/</www>
+      <www lang="it">https://www.agroscope.admin.ch/</www>
     </originator>
     <keywords/>
     <department id="701">
@@ -28,11 +28,11 @@
       <www lang="rm">https://www.wbf.admin.ch/rm</www>
       <www lang="de">https://www.wbf.admin.ch/de</www>
       <www lang="en">https://www.wbf.admin.ch/en</www>
+      <email lang="it">info@gs-wbf.admin.ch</email>
+      <email lang="rm">info@gs-wbf.admin.ch</email>
       <email lang="de">info@gs-wbf.admin.ch</email>
       <email lang="en">info@gs-wbf.admin.ch</email>
       <email lang="fr">info@gs-wbf.admin.ch</email>
-      <email lang="it">info@gs-wbf.admin.ch</email>
-      <email lang="rm">info@gs-wbf.admin.ch</email>
     </department>
     <content lang="fr">
       <city>Zurich-Reckenholz</city>
@@ -59,25 +59,25 @@
         <name lang="rm">Furmaziun, retschertga &amp; innovaziun</name>
       </topic>
       <topic id="616">
-        <name lang="rm">Protecziun da l'ambient</name>
         <name lang="de">Umweltschutz</name>
         <name lang="en">Environmental protection</name>
         <name lang="fr">Protection de l’environnement</name>
         <name lang="it">Protezione dell’ambiente</name>
+        <name lang="rm">Protecziun da l'ambient</name>
       </topic>
       <topic id="46">
-        <name lang="rm">Svilup persistent</name>
-        <name lang="de">Nachhaltige Entwicklung</name>
         <name lang="en">Sustainable development</name>
         <name lang="fr">Développement durable</name>
         <name lang="it">Sviluppo sostenibile</name>
+        <name lang="rm">Svilup persistent</name>
+        <name lang="de">Nachhaltige Entwicklung</name>
       </topic>
       <topic id="244">
+        <name lang="en">Climate</name>
         <name lang="fr">Climat</name>
         <name lang="it">Clima</name>
         <name lang="rm">Clima</name>
         <name lang="de">Klima</name>
-        <name lang="en">Climate</name>
       </topic>
       <topic id="9">
         <name lang="en">Science</name>
@@ -94,11 +94,11 @@
         <name lang="rm">Savida e statistica</name>
       </topic>
       <topic id="47">
-        <name lang="it">Economia e piazza finanziaria</name>
-        <name lang="rm">Economia e plazza da finanzas</name>
         <name lang="de">Wirtschaft &amp; Finanzplatz</name>
         <name lang="en">Economic &amp; Financial Centre</name>
         <name lang="fr">Économie et place financière</name>
+        <name lang="it">Economia e piazza finanziaria</name>
+        <name lang="rm">Economia e plazza da finanzas</name>
       </topic>
       <topic id="21">
         <name lang="de">Umwelt &amp; Natur</name>
@@ -114,16 +114,16 @@
         <name lang="it">Economia</name>
       </topic>
       <topic id="112">
-        <name lang="it">Ambiente</name>
-        <name lang="de">Umwelt</name>
         <name lang="en">Environment</name>
         <name lang="fr">Environnement</name>
+        <name lang="it">Ambiente</name>
+        <name lang="de">Umwelt</name>
       </topic>
       <topic id="108">
-        <name lang="de">Landwirtschaft</name>
         <name lang="en">Agriculture</name>
         <name lang="fr">Agriculture</name>
         <name lang="it">Agricultura</name>
+        <name lang="de">Landwirtschaft</name>
       </topic>
     </topics>
     <offers/>

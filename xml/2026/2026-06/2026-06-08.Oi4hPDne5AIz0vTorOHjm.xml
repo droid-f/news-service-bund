@@ -6,14 +6,14 @@
     <pubdate>2026-06-08</pubdate>
     <originator id="1011" department-msg="no" lead="yes" topnews="no">
       <department-id>1011</department-id>
+      <name lang="de">Eidgenössische Finanzkontrolle</name>
       <name lang="fr">Contrôle fédéral des finances</name>
       <name lang="it">Controllo federale delle finanze</name>
       <name lang="en">Swiss Federal Audit Office</name>
-      <name lang="de">Eidgenössische Finanzkontrolle</name>
-      <www lang="it">https://www.efk.admin.ch/it</www>
-      <www lang="en">https://www.efk.admin.ch/en</www>
       <www lang="de">https://www.efk.admin.ch</www>
       <www lang="fr">https://www.efk.admin.ch/fr</www>
+      <www lang="it">https://www.efk.admin.ch/it</www>
+      <www lang="en">https://www.efk.admin.ch/en</www>
       <email lang="de">kommunikation@efk.admin.ch</email>
       <email lang="fr">kommunikation@efk.admin.ch</email>
       <email lang="it">kommunikation@efk.admin.ch</email>
@@ -26,9 +26,9 @@
         <name lang="rm">Repport</name>
       </keyword>
       <keyword id="18243" org-id="1011">
+        <name lang="rm">Repport</name>
         <name lang="fr">Rapport</name>
         <name lang="it">Verifica</name>
-        <name lang="rm">Repport</name>
       </keyword>
       <keyword id="18243" org-id="1011">
         <name lang="fr">Rapport</name>
@@ -49,14 +49,6 @@
       <contact>Swiss Federal Audit Office Communication Monbijoustrasse 45 CH-3003 Bern +41 58 463 11 11 kommunikation@efk.admin.ch</contact>
       <revisions/>
     </content>
-    <content lang="fr">
-      <city>Berne</city>
-      <title>Audit international parallèle du respect de la Convention de Bâle avec accent sur les déchets électriques et électroniques</title>
-      <lead>La convention de Bâle sur le contrôle des mouvements transfrontières de déchets dangereux et leur élimination règle l’importation et l’exportation des déchets et débris électriques et électroniques ainsi que leur élimination dans le respect de l’environnement. Le Contrôle fédéral des finances a évalué la mise en oeuvre de la convention en Suisse dans le cadre d’un audit international parallèle mené avec les cours des comptes de l’Allemagne et de l’Autriche. Les trois autorités de contrôle des finances évalueront la situation en Allemagne et en Autriche probablement à la fin de l’année 2026 et rédigeront un rapport conjoint.</lead>
-      <text link="no">&lt;p&gt;&lt;a href="https://www.efk.admin.ch/fr/audit/respect-de-la-convention-de-bale-avec-accent-sur-les-dechets-electriques-et-electroniques/"&gt;Détails et rapport complet&lt;/a&gt;&lt;/p&gt;</text>
-      <contact>Contrôle fédéral des finances Communication Monbijoustrasse 45 CH-3003 Berne +41 58 463 11 11 kommunikation@efk.admin.ch</contact>
-      <revisions/>
-    </content>
     <content lang="de">
       <city>Bern</city>
       <title>Internationaler Parallelaudit der Einhaltung der Basler Konvention mit Schwerpunkt Elektro- und Elektronikschrott</title>
@@ -73,13 +65,21 @@
       <contact>Controllo federale delle finanze Comunicazione Monbijoustrasse 45 CH-3003 Berna +41 58 463 11 11 kommunikation@efk.admin.ch</contact>
       <revisions/>
     </content>
+    <content lang="fr">
+      <city>Berne</city>
+      <title>Audit international parallèle du respect de la Convention de Bâle avec accent sur les déchets électriques et électroniques</title>
+      <lead>La convention de Bâle sur le contrôle des mouvements transfrontières de déchets dangereux et leur élimination règle l’importation et l’exportation des déchets et débris électriques et électroniques ainsi que leur élimination dans le respect de l’environnement. Le Contrôle fédéral des finances a évalué la mise en oeuvre de la convention en Suisse dans le cadre d’un audit international parallèle mené avec les cours des comptes de l’Allemagne et de l’Autriche. Les trois autorités de contrôle des finances évalueront la situation en Allemagne et en Autriche probablement à la fin de l’année 2026 et rédigeront un rapport conjoint.</lead>
+      <text link="no">&lt;p&gt;&lt;a href="https://www.efk.admin.ch/fr/audit/respect-de-la-convention-de-bale-avec-accent-sur-les-dechets-electriques-et-electroniques/"&gt;Détails et rapport complet&lt;/a&gt;&lt;/p&gt;</text>
+      <contact>Contrôle fédéral des finances Communication Monbijoustrasse 45 CH-3003 Berne +41 58 463 11 11 kommunikation@efk.admin.ch</contact>
+      <revisions/>
+    </content>
     <topics>
       <topic id="39">
+        <name lang="de">Ausland</name>
         <name lang="en">Foreign affairs</name>
         <name lang="fr">Étranger</name>
         <name lang="it">Estero</name>
         <name lang="rm">Exteriur</name>
-        <name lang="de">Ausland</name>
       </topic>
       <topic id="602">
         <name lang="en">Waste disposal</name>
@@ -89,30 +89,30 @@
         <name lang="de">Abfall</name>
       </topic>
       <topic id="34">
-        <name lang="rm">La Svizra e l'Europa </name>
         <name lang="de">Schweiz und Europa</name>
         <name lang="en">Switzerland and Europe </name>
         <name lang="fr">Suisse et Europe </name>
         <name lang="it">Svizzera e Europa</name>
+        <name lang="rm">La Svizra e l'Europa </name>
       </topic>
       <topic id="21">
+        <name lang="de">Umwelt &amp; Natur</name>
+        <name lang="en">Environment &amp; Nature</name>
         <name lang="fr">Environnement et nature</name>
         <name lang="it">Ambiente e natura</name>
         <name lang="rm">Ambient e natira</name>
-        <name lang="de">Umwelt &amp; Natur</name>
-        <name lang="en">Environment &amp; Nature</name>
       </topic>
       <topic id="112">
-        <name lang="it">Ambiente</name>
         <name lang="de">Umwelt</name>
         <name lang="en">Environment</name>
         <name lang="fr">Environnement</name>
+        <name lang="it">Ambiente</name>
       </topic>
       <topic id="103">
+        <name lang="de">Aussenbeziehungen</name>
         <name lang="en">External relations</name>
         <name lang="fr">Relations extérieures</name>
         <name lang="it">Relazioni esterne</name>
-        <name lang="de">Aussenbeziehungen</name>
       </topic>
     </topics>
     <offers/>
