@@ -11,11 +11,11 @@
       <name lang="fr">Département fédéral des affaires étrangères</name>
       <name lang="it">Dipartimento federale degli affari esteri</name>
       <name lang="rm">Departament federal d’affars exteriurs</name>
+      <www lang="de">https://www.eda.admin.ch</www>
       <www lang="en">https://www.eda.admin.ch/en</www>
       <www lang="fr">https://www.eda.admin.ch/fr</www>
       <www lang="it">https://www.eda.admin.ch/it</www>
       <www lang="rm">https://www.eda.admin.ch/de</www>
-      <www lang="de">https://www.eda.admin.ch</www>
       <email lang="de">kommunikation@eda.admin.ch</email>
       <email lang="en">kommunikation@eda.admin.ch</email>
       <email lang="fr">kommunikation@eda.admin.ch</email>
@@ -30,10 +30,34 @@
         <name lang="it">Macedonia del Nord</name>
       </keyword>
       <keyword id="11113" org-id="201">
+        <name lang="de">Serbien</name>
         <name lang="en">Serbia</name>
         <name lang="fr">Serbie</name>
         <name lang="it">Serbie</name>
+      </keyword>
+      <keyword id="11096" org-id="201">
+        <name lang="it">Kosovo</name>
+        <name lang="de">Kosovo</name>
+        <name lang="en">Kosovo</name>
+        <name lang="fr">Kosovo</name>
+      </keyword>
+      <keyword id="11276" org-id="201">
+        <name lang="de">Schweiz und OSZE</name>
+        <name lang="en">Switzerland and the OSCE</name>
+        <name lang="fr">La Suisse et l'OSCE</name>
+        <name lang="it">La Svizzera e l'OSCE</name>
+      </keyword>
+      <keyword id="11098" org-id="201">
+        <name lang="en">North Macedonia</name>
+        <name lang="fr">Macédoine du Nord</name>
+        <name lang="it">Macedonia del Nord</name>
+        <name lang="de">Nordmazedonien</name>
+      </keyword>
+      <keyword id="11113" org-id="201">
+        <name lang="it">Serbie</name>
         <name lang="de">Serbien</name>
+        <name lang="en">Serbia</name>
+        <name lang="fr">Serbie</name>
       </keyword>
       <keyword id="11096" org-id="201">
         <name lang="de">Kosovo</name>
@@ -48,10 +72,10 @@
         <name lang="it">La Svizzera e l'OSCE</name>
       </keyword>
       <keyword id="11098" org-id="201">
-        <name lang="de">Nordmazedonien</name>
-        <name lang="en">North Macedonia</name>
         <name lang="fr">Macédoine du Nord</name>
         <name lang="it">Macedonia del Nord</name>
+        <name lang="de">Nordmazedonien</name>
+        <name lang="en">North Macedonia</name>
       </keyword>
       <keyword id="11113" org-id="201">
         <name lang="de">Serbien</name>
@@ -60,10 +84,10 @@
         <name lang="it">Serbie</name>
       </keyword>
       <keyword id="11096" org-id="201">
+        <name lang="de">Kosovo</name>
         <name lang="en">Kosovo</name>
         <name lang="fr">Kosovo</name>
         <name lang="it">Kosovo</name>
-        <name lang="de">Kosovo</name>
       </keyword>
       <keyword id="11276" org-id="201">
         <name lang="it">La Svizzera e l'OSCE</name>
@@ -78,46 +102,22 @@
         <name lang="it">Macedonia del Nord</name>
       </keyword>
       <keyword id="11113" org-id="201">
+        <name lang="it">Serbie</name>
         <name lang="de">Serbien</name>
         <name lang="en">Serbia</name>
         <name lang="fr">Serbie</name>
-        <name lang="it">Serbie</name>
       </keyword>
       <keyword id="11096" org-id="201">
-        <name lang="de">Kosovo</name>
-        <name lang="en">Kosovo</name>
         <name lang="fr">Kosovo</name>
         <name lang="it">Kosovo</name>
+        <name lang="de">Kosovo</name>
+        <name lang="en">Kosovo</name>
       </keyword>
       <keyword id="11276" org-id="201">
         <name lang="de">Schweiz und OSZE</name>
         <name lang="en">Switzerland and the OSCE</name>
         <name lang="fr">La Suisse et l'OSCE</name>
         <name lang="it">La Svizzera e l'OSCE</name>
-      </keyword>
-      <keyword id="11098" org-id="201">
-        <name lang="de">Nordmazedonien</name>
-        <name lang="en">North Macedonia</name>
-        <name lang="fr">Macédoine du Nord</name>
-        <name lang="it">Macedonia del Nord</name>
-      </keyword>
-      <keyword id="11113" org-id="201">
-        <name lang="fr">Serbie</name>
-        <name lang="it">Serbie</name>
-        <name lang="de">Serbien</name>
-        <name lang="en">Serbia</name>
-      </keyword>
-      <keyword id="11096" org-id="201">
-        <name lang="de">Kosovo</name>
-        <name lang="en">Kosovo</name>
-        <name lang="fr">Kosovo</name>
-        <name lang="it">Kosovo</name>
-      </keyword>
-      <keyword id="11276" org-id="201">
-        <name lang="en">Switzerland and the OSCE</name>
-        <name lang="fr">La Suisse et l'OSCE</name>
-        <name lang="it">La Svizzera e l'OSCE</name>
-        <name lang="de">Schweiz und OSZE</name>
       </keyword>
     </keywords>
     <content lang="en">
@@ -154,18 +154,18 @@
     </content>
     <topics>
       <topic id="39">
+        <name lang="rm">Exteriur</name>
         <name lang="de">Ausland</name>
         <name lang="en">Foreign affairs</name>
         <name lang="fr">Étranger</name>
         <name lang="it">Estero</name>
-        <name lang="rm">Exteriur</name>
       </topic>
       <topic id="541">
-        <name lang="it">Cooperazione</name>
-        <name lang="rm">Cooperaziun</name>
         <name lang="de">Kooperation</name>
         <name lang="en">Cooperation</name>
         <name lang="fr">Coopération</name>
+        <name lang="it">Cooperazione</name>
+        <name lang="rm">Cooperaziun</name>
       </topic>
       <topic id="34">
         <name lang="de">Schweiz und Europa</name>
