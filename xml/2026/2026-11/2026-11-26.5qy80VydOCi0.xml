@@ -6,21 +6,21 @@
     <pubdate>2026-11-26</pubdate>
     <originator id="401" department-msg="no" lead="yes" topnews="no">
       <department-id>401</department-id>
+      <name lang="rm">Departament federal de giustia e polizia</name>
       <name lang="de">Eidgenössisches Justiz- und Polizeidepartement</name>
       <name lang="en">Federal Department of Justice and Police</name>
       <name lang="fr">Département fédéral de justice et police</name>
       <name lang="it">Dipartimento federale di giustizia e polizia</name>
-      <name lang="rm">Departament federal de giustia e polizia</name>
+      <www lang="en">https://www.ejpd.admin.ch/en</www>
+      <www lang="fr">https://www.ejpd.admin.ch/fr</www>
       <www lang="it">https://www.ejpd.admin.ch/it</www>
       <www lang="rm">https://www.ejpd.admin.ch</www>
       <www lang="de">https://www.ejpd.admin.ch</www>
-      <www lang="en">https://www.ejpd.admin.ch/en</www>
-      <www lang="fr">https://www.ejpd.admin.ch/fr</www>
+      <email lang="de">info@gs-ejpd.admin.ch</email>
+      <email lang="en">info@gs-ejpd.admin.ch</email>
       <email lang="fr">info@gs-ejpd.admin.ch</email>
       <email lang="it">info@gs-ejpd.admin.ch</email>
       <email lang="rm">info@gs-ejpd.admin.ch</email>
-      <email lang="de">info@gs-ejpd.admin.ch</email>
-      <email lang="en">info@gs-ejpd.admin.ch</email>
     </originator>
     <keywords>
       <keyword id="SLW-95" org-id="401">
@@ -42,40 +42,40 @@
         <name lang="it">Cooperazione</name>
       </keyword>
       <keyword id="SLW-95" org-id="401">
-        <name lang="fr">Schengen/Dublin</name>
         <name lang="it">Schengen/Dublin</name>
         <name lang="de">Schengen/Dublin</name>
         <name lang="en">Schengen/Dublin</name>
+        <name lang="fr">Schengen/Dublin</name>
       </keyword>
       <keyword id="SLW-72" org-id="401">
-        <name lang="de">Migrationspolitik international</name>
         <name lang="en">International politics of migration</name>
         <name lang="fr">Politique migratoire internationale</name>
         <name lang="it">Politica migratoria internazionale</name>
+        <name lang="de">Migrationspolitik international</name>
       </keyword>
       <keyword id="SLW-123" org-id="401">
+        <name lang="de">Zusammenarbeit</name>
         <name lang="en">Cooperation</name>
         <name lang="fr">Coopération</name>
         <name lang="it">Cooperazione</name>
-        <name lang="de">Zusammenarbeit</name>
       </keyword>
       <keyword id="SLW-95" org-id="401">
-        <name lang="fr">Schengen/Dublin</name>
-        <name lang="it">Schengen/Dublin</name>
         <name lang="de">Schengen/Dublin</name>
         <name lang="en">Schengen/Dublin</name>
+        <name lang="fr">Schengen/Dublin</name>
+        <name lang="it">Schengen/Dublin</name>
       </keyword>
       <keyword id="SLW-72" org-id="401">
-        <name lang="de">Migrationspolitik international</name>
         <name lang="en">International politics of migration</name>
         <name lang="fr">Politique migratoire internationale</name>
         <name lang="it">Politica migratoria internazionale</name>
+        <name lang="de">Migrationspolitik international</name>
       </keyword>
       <keyword id="SLW-123" org-id="401">
-        <name lang="it">Cooperazione</name>
-        <name lang="de">Zusammenarbeit</name>
         <name lang="en">Cooperation</name>
         <name lang="fr">Coopération</name>
+        <name lang="it">Cooperazione</name>
+        <name lang="de">Zusammenarbeit</name>
       </keyword>
     </keywords>
     <content lang="fr">
@@ -111,11 +111,11 @@
         <name lang="rm">La Svizra e l'Europa </name>
       </topic>
       <topic id="20">
+        <name lang="it">Migrazione e integrazione</name>
         <name lang="rm">Migraziun ed integraziun</name>
         <name lang="de">Migration &amp; Integration</name>
         <name lang="en">Migration &amp; Integration</name>
         <name lang="fr">Migration et intégration</name>
-        <name lang="it">Migrazione e integrazione</name>
       </topic>
     </topics>
     <offers/>
