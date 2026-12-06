@@ -11,20 +11,18 @@
       <name lang="fr">Secrétariat d’Etat aux migrations</name>
       <name lang="it">Segreteria di Stato della migrazione</name>
       <name lang="rm">Secretariat da stadi per migraziun</name>
-      <www lang="de">https://www.sem.admin.ch/</www>
+      <www lang="rm">https://www.sem.admin.ch</www>
+      <www lang="de">https://www.sem.admin.ch</www>
+      <www lang="en">https://www.sem.admin.ch/en</www>
+      <www lang="fr">https://www.sem.admin.ch/fr</www>
+      <www lang="it">https://www.sem.admin.ch/it</www>
     </originator>
     <keywords>
       <keyword id="SLW-8" org-id="405">
-        <name lang="it">Asilo</name>
         <name lang="de">Asyl</name>
         <name lang="en">Asylum</name>
         <name lang="fr">Asile</name>
-      </keyword>
-      <keyword id="SLW-8" org-id="405">
         <name lang="it">Asilo</name>
-        <name lang="de">Asyl</name>
-        <name lang="en">Asylum</name>
-        <name lang="fr">Asile</name>
       </keyword>
       <keyword id="SLW-8" org-id="405">
         <name lang="de">Asyl</name>
@@ -37,24 +35,30 @@
         <name lang="fr">Asile</name>
         <name lang="it">Asilo</name>
         <name lang="de">Asyl</name>
+      </keyword>
+      <keyword id="SLW-8" org-id="405">
+        <name lang="de">Asyl</name>
+        <name lang="en">Asylum</name>
+        <name lang="fr">Asile</name>
+        <name lang="it">Asilo</name>
       </keyword>
     </keywords>
     <department id="401">
-      <name lang="en">Federal Department of Justice and Police</name>
-      <name lang="fr">Département fédéral de justice et police</name>
       <name lang="it">Dipartimento federale di giustizia e polizia</name>
       <name lang="rm">Departament federal de giustia e polizia</name>
       <name lang="de">Eidgenössisches Justiz- und Polizeidepartement</name>
-      <www lang="it">https://www.ejpd.admin.ch/ejpd/it/home.html</www>
-      <www lang="rm">https://www.ejpd.admin.ch/ejpd/rm/home.html</www>
-      <www lang="de">https://www.ejpd.admin.ch/ejpd/de/home.html</www>
-      <www lang="en">https://www.ejpd.admin.ch/ejpd/en/home.html</www>
-      <www lang="fr">https://www.ejpd.admin.ch/ejpd/fr/home.html</www>
-      <email lang="de">info@gs-ejpd.admin.ch</email>
-      <email lang="en">info@gs-ejpd.admin.ch</email>
+      <name lang="en">Federal Department of Justice and Police</name>
+      <name lang="fr">Département fédéral de justice et police</name>
+      <www lang="de">https://www.ejpd.admin.ch</www>
+      <www lang="en">https://www.ejpd.admin.ch/en</www>
+      <www lang="fr">https://www.ejpd.admin.ch/fr</www>
+      <www lang="it">https://www.ejpd.admin.ch/it</www>
+      <www lang="rm">https://www.ejpd.admin.ch</www>
       <email lang="fr">info@gs-ejpd.admin.ch</email>
       <email lang="it">info@gs-ejpd.admin.ch</email>
       <email lang="rm">info@gs-ejpd.admin.ch</email>
+      <email lang="de">info@gs-ejpd.admin.ch</email>
+      <email lang="en">info@gs-ejpd.admin.ch</email>
     </department>
     <content lang="en">
       <city>Bern-Wabern</city>
@@ -90,11 +94,11 @@
     </content>
     <topics>
       <topic id="4">
-        <name lang="rm">Asil</name>
         <name lang="de">Asyl</name>
         <name lang="en">Asylum</name>
         <name lang="fr">Asile</name>
         <name lang="it">Asilo</name>
+        <name lang="rm">Asil</name>
       </topic>
       <topic id="20">
         <name lang="fr">Migration et intégration</name>

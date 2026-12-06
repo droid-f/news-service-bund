@@ -6,21 +6,21 @@
     <pubdate>2026-07-09</pubdate>
     <originator id="1004" department-msg="no" lead="yes" topnews="no">
       <department-id>301</department-id>
-      <name lang="rm">Banca naziunala svizra</name>
       <name lang="de">Schweizerische Nationalbibliothek</name>
       <name lang="en">Swiss National Library</name>
       <name lang="fr">Bibliothèque nationale suisse</name>
       <name lang="it">Biblioteca nazionale svizzera</name>
-      <www lang="fr">https://www.nb.admin.ch/fr</www>
+      <name lang="rm">Banca naziunala svizra</name>
       <www lang="it">https://www.nb.admin.ch/it</www>
       <www lang="rm">https://www.nb.admin.ch</www>
       <www lang="de">https://www.nb.admin.ch</www>
       <www lang="en">https://www.nb.admin.ch/en</www>
+      <www lang="fr">https://www.nb.admin.ch/fr</www>
+      <email lang="it">marketing@nb.admin.ch </email>
+      <email lang="rm">marketing@nb.admin.ch </email>
       <email lang="de">marketing@nb.admin.ch </email>
       <email lang="en">marketing@nb.admin.ch </email>
       <email lang="fr">marketing@nb.admin.ch </email>
-      <email lang="it">marketing@nb.admin.ch </email>
-      <email lang="rm">marketing@nb.admin.ch </email>
     </originator>
     <keywords/>
     <department id="301">
@@ -29,11 +29,11 @@
       <name lang="fr">Département fédéral de l'intérieur</name>
       <name lang="it">Dipartimento federale dell'interno</name>
       <name lang="rm">Departament federal da l’intern</name>
-      <www lang="de">https://www.edi.admin.ch</www>
-      <www lang="en">https://www.edi.admin.ch/en</www>
       <www lang="fr">https://www.edi.admin.ch/fr</www>
       <www lang="it">https://www.edi.admin.ch/it</www>
       <www lang="rm">https://www.edi.admin.ch</www>
+      <www lang="de">https://www.edi.admin.ch</www>
+      <www lang="en">https://www.edi.admin.ch/en</www>
     </department>
     <content lang="fr">
       <city>Berne</city>
@@ -61,11 +61,11 @@
     </content>
     <topics>
       <topic id="456">
-        <name lang="en">Press</name>
         <name lang="fr">Presse</name>
         <name lang="it">Stampa</name>
         <name lang="rm">Pressa</name>
         <name lang="de">Presse</name>
+        <name lang="en">Press</name>
       </topic>
       <topic id="431">
         <name lang="it">Biblioteca nazionale svizzera</name>
@@ -75,11 +75,11 @@
         <name lang="fr">Bibliothèque nationale</name>
       </topic>
       <topic id="18">
-        <name lang="de">Kultur</name>
-        <name lang="en">Culture</name>
         <name lang="fr">Culture</name>
         <name lang="it">Cultura</name>
         <name lang="rm">Cultura</name>
+        <name lang="de">Kultur</name>
+        <name lang="en">Culture</name>
       </topic>
       <topic id="7">
         <name lang="de">Bibliothek &amp; Archiv</name>

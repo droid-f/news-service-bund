@@ -6,18 +6,18 @@
     <pubdate>2026-06-29</pubdate>
     <originator id="1011" department-msg="no" lead="yes" topnews="no">
       <department-id>1011</department-id>
-      <name lang="de">Eidgenössische Finanzkontrolle</name>
-      <name lang="fr">Contrôle fédéral des finances</name>
       <name lang="it">Controllo federale delle finanze</name>
       <name lang="en">Swiss Federal Audit Office</name>
+      <name lang="de">Eidgenössische Finanzkontrolle</name>
+      <name lang="fr">Contrôle fédéral des finances</name>
+      <www lang="it">https://www.efk.admin.ch/it</www>
       <www lang="en">https://www.efk.admin.ch/en</www>
       <www lang="de">https://www.efk.admin.ch</www>
       <www lang="fr">https://www.efk.admin.ch/fr</www>
-      <www lang="it">https://www.efk.admin.ch/it</www>
-      <email lang="de">kommunikation@efk.admin.ch</email>
-      <email lang="fr">kommunikation@efk.admin.ch</email>
       <email lang="it">kommunikation@efk.admin.ch</email>
       <email lang="en">kommunikation@efk.admin.ch</email>
+      <email lang="de">kommunikation@efk.admin.ch</email>
+      <email lang="fr">kommunikation@efk.admin.ch</email>
     </originator>
     <keywords>
       <keyword id="18243" org-id="1011">
@@ -82,11 +82,11 @@
         <name lang="en">Transport infrastructure</name>
       </topic>
       <topic id="627">
-        <name lang="fr">Circulation routière</name>
         <name lang="it">Circolazione stradale</name>
         <name lang="rm">Traffic sin via</name>
         <name lang="de">Strassenverkehr</name>
         <name lang="en">Road traffic</name>
+        <name lang="fr">Circulation routière</name>
       </topic>
       <topic id="474">
         <name lang="de">Prävention</name>
@@ -103,10 +103,10 @@
         <name lang="rm">Traffic e mobilitad</name>
       </topic>
       <topic id="115">
-        <name lang="it">Mobilità</name>
         <name lang="de">Mobilität</name>
         <name lang="en">Mobility</name>
         <name lang="fr">Mobilité</name>
+        <name lang="it">Mobilità</name>
       </topic>
     </topics>
     <offers/>

@@ -16,11 +16,11 @@
       <www lang="fr">https://www.eda.admin.ch/fr</www>
       <www lang="it">https://www.eda.admin.ch/it</www>
       <www lang="rm">https://www.eda.admin.ch/de</www>
+      <email lang="de">kommunikation@eda.admin.ch</email>
+      <email lang="en">kommunikation@eda.admin.ch</email>
       <email lang="fr">kommunikation@eda.admin.ch</email>
       <email lang="it">kommunikation@eda.admin.ch</email>
       <email lang="rm">kommunikation@eda.admin.ch</email>
-      <email lang="de">kommunikation@eda.admin.ch</email>
-      <email lang="en">kommunikation@eda.admin.ch</email>
     </originator>
     <keywords>
       <keyword id="4656" org-id="201">
@@ -42,10 +42,10 @@
         <name lang="it">Cambogia</name>
       </keyword>
       <keyword id="4656" org-id="201">
-        <name lang="de">Kambodscha</name>
-        <name lang="en">Cambodia</name>
         <name lang="fr">Cambodge</name>
         <name lang="it">Cambogia</name>
+        <name lang="de">Kambodscha</name>
+        <name lang="en">Cambodia</name>
       </keyword>
     </keywords>
     <content lang="en">
@@ -89,18 +89,18 @@
         <name lang="rm">Exteriur</name>
       </topic>
       <topic id="411">
+        <name lang="de">Internationale Organisationen</name>
         <name lang="en">International organisations</name>
         <name lang="fr">Organisations internationales</name>
         <name lang="it">Organizzazioni internazionali</name>
         <name lang="rm">Organisaziuns internaziunalas</name>
-        <name lang="de">Internationale Organisationen</name>
       </topic>
       <topic id="16">
+        <name lang="de">Aussenpolitik</name>
+        <name lang="en">Foreign policy</name>
         <name lang="fr">Politique étrangère</name>
         <name lang="it">Politica estera</name>
         <name lang="rm">Politica exteriura</name>
-        <name lang="de">Aussenpolitik</name>
-        <name lang="en">Foreign policy</name>
       </topic>
     </topics>
     <offers/>

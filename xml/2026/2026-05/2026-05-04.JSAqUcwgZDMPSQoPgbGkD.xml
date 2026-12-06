@@ -24,10 +24,16 @@
     </originator>
     <keywords>
       <keyword id="11276" org-id="201">
-        <name lang="de">Schweiz und OSZE</name>
         <name lang="en">Switzerland and the OSCE</name>
         <name lang="fr">La Suisse et l'OSCE</name>
         <name lang="it">La Svizzera e l'OSCE</name>
+        <name lang="de">Schweiz und OSZE</name>
+      </keyword>
+      <keyword id="11276" org-id="201">
+        <name lang="it">La Svizzera e l'OSCE</name>
+        <name lang="de">Schweiz und OSZE</name>
+        <name lang="en">Switzerland and the OSCE</name>
+        <name lang="fr">La Suisse et l'OSCE</name>
       </keyword>
       <keyword id="11276" org-id="201">
         <name lang="de">Schweiz und OSZE</name>
@@ -40,12 +46,6 @@
         <name lang="en">Switzerland and the OSCE</name>
         <name lang="fr">La Suisse et l'OSCE</name>
         <name lang="it">La Svizzera e l'OSCE</name>
-      </keyword>
-      <keyword id="11276" org-id="201">
-        <name lang="fr">La Suisse et l'OSCE</name>
-        <name lang="it">La Svizzera e l'OSCE</name>
-        <name lang="de">Schweiz und OSZE</name>
-        <name lang="en">Switzerland and the OSCE</name>
       </keyword>
     </keywords>
     <content lang="en">
@@ -89,25 +89,25 @@
         <name lang="rm">Furmaziun, retschertga &amp; innovaziun</name>
       </topic>
       <topic id="39">
-        <name lang="it">Estero</name>
-        <name lang="rm">Exteriur</name>
         <name lang="de">Ausland</name>
         <name lang="en">Foreign affairs</name>
         <name lang="fr">Étranger</name>
+        <name lang="it">Estero</name>
+        <name lang="rm">Exteriur</name>
       </topic>
       <topic id="9">
+        <name lang="fr">Science</name>
         <name lang="it">Scienza</name>
         <name lang="rm">Scienza</name>
         <name lang="de">Wissenschaft</name>
         <name lang="en">Science</name>
-        <name lang="fr">Science</name>
       </topic>
       <topic id="411">
+        <name lang="rm">Organisaziuns internaziunalas</name>
+        <name lang="de">Internationale Organisationen</name>
         <name lang="en">International organisations</name>
         <name lang="fr">Organisations internationales</name>
         <name lang="it">Organizzazioni internazionali</name>
-        <name lang="rm">Organisaziuns internaziunalas</name>
-        <name lang="de">Internationale Organisationen</name>
       </topic>
       <topic id="16">
         <name lang="de">Aussenpolitik</name>
@@ -124,11 +124,11 @@
         <name lang="rm">Segirezza</name>
       </topic>
       <topic id="36">
-        <name lang="rm">Digitalisaziun, communicaziun e medias</name>
         <name lang="de">Digitalisierung, Kommunikation &amp; Medien</name>
         <name lang="en">Digitalisation, Communication &amp; Media</name>
         <name lang="fr">Transformation numérique, communication et médias</name>
         <name lang="it">Digitalizzazione, comunicazione e media</name>
+        <name lang="rm">Digitalisaziun, communicaziun e medias</name>
       </topic>
       <topic id="123">
         <name lang="de">Energie</name>
@@ -137,16 +137,16 @@
         <name lang="it">Energia</name>
       </topic>
       <topic id="110">
-        <name lang="en">Security</name>
-        <name lang="fr">Sécurité</name>
         <name lang="it">Sicurezza</name>
         <name lang="de">Sicherheit</name>
+        <name lang="en">Security</name>
+        <name lang="fr">Sécurité</name>
       </topic>
       <topic id="103">
-        <name lang="fr">Relations extérieures</name>
-        <name lang="it">Relazioni esterne</name>
         <name lang="de">Aussenbeziehungen</name>
         <name lang="en">External relations</name>
+        <name lang="fr">Relations extérieures</name>
+        <name lang="it">Relazioni esterne</name>
       </topic>
     </topics>
     <offers/>

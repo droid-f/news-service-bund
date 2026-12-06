@@ -6,11 +6,11 @@
     <pubdate>2026-01-21</pubdate>
     <originator id="318" department-msg="no" lead="yes" topnews="no">
       <department-id>301</department-id>
-      <name lang="de">Bundesamt für Statistik</name>
-      <name lang="en">Federal Statistical Office</name>
       <name lang="fr">Office fédéral de la statistique</name>
       <name lang="it">Ufficio federale di statistica</name>
       <name lang="rm">Uffizi federal da statistica</name>
+      <name lang="de">Bundesamt für Statistik</name>
+      <name lang="en">Federal Statistical Office</name>
       <www lang="de">https://www.bfs.admin.ch</www>
       <www lang="en">https://www.bfs.admin.ch/en</www>
       <www lang="fr">https://www.bfs.admin.ch/fr</www>
@@ -29,11 +29,11 @@
       <name lang="fr">Département fédéral de l'intérieur</name>
       <name lang="it">Dipartimento federale dell'interno</name>
       <name lang="rm">Departament federal da l’intern</name>
-      <www lang="it">https://www.edi.admin.ch/it</www>
       <www lang="rm">https://www.edi.admin.ch</www>
       <www lang="de">https://www.edi.admin.ch</www>
       <www lang="en">https://www.edi.admin.ch/en</www>
       <www lang="fr">https://www.edi.admin.ch/fr</www>
+      <www lang="it">https://www.edi.admin.ch/it</www>
     </department>
     <content lang="de">
       <city>Neuchâtel</city>
@@ -76,18 +76,18 @@
         <name lang="rm">Prevenziun professiunala</name>
       </topic>
       <topic id="43">
-        <name lang="de">Wissen &amp; Statistik</name>
         <name lang="en">Knowledge &amp; Statistics</name>
         <name lang="fr">Connaissances et statistiques</name>
         <name lang="it">Conoscenze e statistiche</name>
         <name lang="rm">Savida e statistica</name>
+        <name lang="de">Wissen &amp; Statistik</name>
       </topic>
       <topic id="41">
+        <name lang="de">Soziales, Familie &amp; Gesellschaft</name>
+        <name lang="en">Social affairs, family &amp; society</name>
         <name lang="fr">Affaires sociales, famille et société</name>
         <name lang="it">Affari sociali, famiglia e società</name>
         <name lang="rm">Fatgs socials, famiglia e societad</name>
-        <name lang="de">Soziales, Familie &amp; Gesellschaft</name>
-        <name lang="en">Social affairs, family &amp; society</name>
       </topic>
       <topic id="125">
         <name lang="de">Soziale Sicherheit</name>
@@ -96,16 +96,16 @@
         <name lang="it">Sicurezza sociale</name>
       </topic>
       <topic id="124">
-        <name lang="en">Official statistics</name>
-        <name lang="fr">Statistique publique</name>
         <name lang="it">Statistica pubblica</name>
         <name lang="de">Öffentliche Statistik</name>
+        <name lang="en">Official statistics</name>
+        <name lang="fr">Statistique publique</name>
       </topic>
       <topic id="114">
-        <name lang="it">Economia</name>
         <name lang="de">Wirtschaft</name>
         <name lang="en">Economy</name>
         <name lang="fr">Économie</name>
+        <name lang="it">Economia</name>
       </topic>
     </topics>
     <offers/>

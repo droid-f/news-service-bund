@@ -11,32 +11,36 @@
       <name lang="fr">Secrétariat d’Etat aux migrations</name>
       <name lang="it">Segreteria di Stato della migrazione</name>
       <name lang="rm">Secretariat da stadi per migraziun</name>
-      <www lang="de">https://www.sem.admin.ch/</www>
+      <www lang="de">https://www.sem.admin.ch</www>
+      <www lang="en">https://www.sem.admin.ch/en</www>
+      <www lang="fr">https://www.sem.admin.ch/fr</www>
+      <www lang="it">https://www.sem.admin.ch/it</www>
+      <www lang="rm">https://www.sem.admin.ch</www>
     </originator>
     <keywords>
       <keyword id="SLW-72" org-id="405">
+        <name lang="en">International politics of migration</name>
+        <name lang="fr">Politique migratoire internationale</name>
+        <name lang="it">Politica migratoria internazionale</name>
+        <name lang="de">Migrationspolitik international</name>
+      </keyword>
+      <keyword id="SLW-72" org-id="405">
         <name lang="de">Migrationspolitik international</name>
         <name lang="en">International politics of migration</name>
         <name lang="fr">Politique migratoire internationale</name>
         <name lang="it">Politica migratoria internazionale</name>
       </keyword>
       <keyword id="SLW-72" org-id="405">
-        <name lang="fr">Politique migratoire internationale</name>
-        <name lang="it">Politica migratoria internazionale</name>
         <name lang="de">Migrationspolitik international</name>
         <name lang="en">International politics of migration</name>
+        <name lang="fr">Politique migratoire internationale</name>
+        <name lang="it">Politica migratoria internazionale</name>
       </keyword>
       <keyword id="SLW-72" org-id="405">
-        <name lang="fr">Politique migratoire internationale</name>
         <name lang="it">Politica migratoria internazionale</name>
         <name lang="de">Migrationspolitik international</name>
         <name lang="en">International politics of migration</name>
-      </keyword>
-      <keyword id="SLW-72" org-id="405">
-        <name lang="en">International politics of migration</name>
         <name lang="fr">Politique migratoire internationale</name>
-        <name lang="it">Politica migratoria internazionale</name>
-        <name lang="de">Migrationspolitik international</name>
       </keyword>
     </keywords>
     <department id="401">
@@ -45,16 +49,16 @@
       <name lang="rm">Departament federal de giustia e polizia</name>
       <name lang="de">Eidgenössisches Justiz- und Polizeidepartement</name>
       <name lang="en">Federal Department of Justice and Police</name>
-      <www lang="de">https://www.ejpd.admin.ch/ejpd/de/home.html</www>
-      <www lang="en">https://www.ejpd.admin.ch/ejpd/en/home.html</www>
-      <www lang="fr">https://www.ejpd.admin.ch/ejpd/fr/home.html</www>
-      <www lang="it">https://www.ejpd.admin.ch/ejpd/it/home.html</www>
-      <www lang="rm">https://www.ejpd.admin.ch/ejpd/rm/home.html</www>
-      <email lang="de">info@gs-ejpd.admin.ch</email>
+      <www lang="fr">https://www.ejpd.admin.ch/fr</www>
+      <www lang="it">https://www.ejpd.admin.ch/it</www>
+      <www lang="rm">https://www.ejpd.admin.ch</www>
+      <www lang="de">https://www.ejpd.admin.ch</www>
+      <www lang="en">https://www.ejpd.admin.ch/en</www>
       <email lang="en">info@gs-ejpd.admin.ch</email>
       <email lang="fr">info@gs-ejpd.admin.ch</email>
       <email lang="it">info@gs-ejpd.admin.ch</email>
       <email lang="rm">info@gs-ejpd.admin.ch</email>
+      <email lang="de">info@gs-ejpd.admin.ch</email>
     </department>
     <content lang="en">
       <city>Bern-Wabern</city>
@@ -90,18 +94,18 @@
     </content>
     <topics>
       <topic id="39">
+        <name lang="de">Ausland</name>
+        <name lang="en">Foreign affairs</name>
         <name lang="fr">Étranger</name>
         <name lang="it">Estero</name>
         <name lang="rm">Exteriur</name>
-        <name lang="de">Ausland</name>
-        <name lang="en">Foreign affairs</name>
       </topic>
       <topic id="20">
+        <name lang="de">Migration &amp; Integration</name>
+        <name lang="en">Migration &amp; Integration</name>
         <name lang="fr">Migration et intégration</name>
         <name lang="it">Migrazione e integrazione</name>
         <name lang="rm">Migraziun ed integraziun</name>
-        <name lang="de">Migration &amp; Integration</name>
-        <name lang="en">Migration &amp; Integration</name>
       </topic>
     </topics>
     <offers/>

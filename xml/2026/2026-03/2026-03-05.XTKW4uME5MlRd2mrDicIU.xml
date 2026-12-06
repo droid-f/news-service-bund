@@ -11,16 +11,16 @@
       <name lang="fr">Département fédéral de justice et police</name>
       <name lang="it">Dipartimento federale di giustizia e polizia</name>
       <name lang="rm">Departament federal de giustia e polizia</name>
-      <www lang="rm">https://www.ejpd.admin.ch/ejpd/rm/home.html</www>
-      <www lang="de">https://www.ejpd.admin.ch/ejpd/de/home.html</www>
-      <www lang="en">https://www.ejpd.admin.ch/ejpd/en/home.html</www>
-      <www lang="fr">https://www.ejpd.admin.ch/ejpd/fr/home.html</www>
-      <www lang="it">https://www.ejpd.admin.ch/ejpd/it/home.html</www>
+      <www lang="rm">https://www.ejpd.admin.ch</www>
+      <www lang="de">https://www.ejpd.admin.ch</www>
+      <www lang="en">https://www.ejpd.admin.ch/en</www>
+      <www lang="fr">https://www.ejpd.admin.ch/fr</www>
+      <www lang="it">https://www.ejpd.admin.ch/it</www>
+      <email lang="de">info@gs-ejpd.admin.ch</email>
       <email lang="en">info@gs-ejpd.admin.ch</email>
       <email lang="fr">info@gs-ejpd.admin.ch</email>
       <email lang="it">info@gs-ejpd.admin.ch</email>
       <email lang="rm">info@gs-ejpd.admin.ch</email>
-      <email lang="de">info@gs-ejpd.admin.ch</email>
     </originator>
     <keywords>
       <keyword id="SLW-112" org-id="401">
@@ -30,34 +30,10 @@
         <name lang="it">Terrorismo</name>
       </keyword>
       <keyword id="SLW-35" org-id="401">
-        <name lang="fr">Europe</name>
-        <name lang="it">Europa</name>
         <name lang="de">Europa</name>
-        <name lang="en">Europe</name>
-      </keyword>
-      <keyword id="SLW-69" org-id="401">
-        <name lang="de">Menschenhandel und -schmuggel</name>
-        <name lang="en">Trafficking and smuggling of human beings</name>
-        <name lang="fr">Traite d'êtres humains et trafic de migrants</name>
-        <name lang="it">Tratta di esseri umani e di migranti</name>
-      </keyword>
-      <keyword id="SLW-75" org-id="401">
-        <name lang="de">Organisierte Kriminalität</name>
-        <name lang="en">Organised crime</name>
-        <name lang="fr">Criminalité organisée</name>
-        <name lang="it">Criminalità organizzata</name>
-      </keyword>
-      <keyword id="SLW-112" org-id="401">
-        <name lang="it">Terrorismo</name>
-        <name lang="de">Terrorismus</name>
-        <name lang="en">Terrorism</name>
-        <name lang="fr">Terrorisme</name>
-      </keyword>
-      <keyword id="SLW-35" org-id="401">
         <name lang="en">Europe</name>
         <name lang="fr">Europe</name>
         <name lang="it">Europa</name>
-        <name lang="de">Europa</name>
       </keyword>
       <keyword id="SLW-69" org-id="401">
         <name lang="de">Menschenhandel und -schmuggel</name>
@@ -72,6 +48,30 @@
         <name lang="de">Organisierte Kriminalität</name>
       </keyword>
       <keyword id="SLW-112" org-id="401">
+        <name lang="en">Terrorism</name>
+        <name lang="fr">Terrorisme</name>
+        <name lang="it">Terrorismo</name>
+        <name lang="de">Terrorismus</name>
+      </keyword>
+      <keyword id="SLW-35" org-id="401">
+        <name lang="de">Europa</name>
+        <name lang="en">Europe</name>
+        <name lang="fr">Europe</name>
+        <name lang="it">Europa</name>
+      </keyword>
+      <keyword id="SLW-69" org-id="401">
+        <name lang="de">Menschenhandel und -schmuggel</name>
+        <name lang="en">Trafficking and smuggling of human beings</name>
+        <name lang="fr">Traite d'êtres humains et trafic de migrants</name>
+        <name lang="it">Tratta di esseri umani e di migranti</name>
+      </keyword>
+      <keyword id="SLW-75" org-id="401">
+        <name lang="en">Organised crime</name>
+        <name lang="fr">Criminalité organisée</name>
+        <name lang="it">Criminalità organizzata</name>
+        <name lang="de">Organisierte Kriminalität</name>
+      </keyword>
+      <keyword id="SLW-112" org-id="401">
         <name lang="de">Terrorismus</name>
         <name lang="en">Terrorism</name>
         <name lang="fr">Terrorisme</name>
@@ -84,16 +84,16 @@
         <name lang="it">Europa</name>
       </keyword>
       <keyword id="SLW-69" org-id="401">
-        <name lang="en">Trafficking and smuggling of human beings</name>
         <name lang="fr">Traite d'êtres humains et trafic de migrants</name>
         <name lang="it">Tratta di esseri umani e di migranti</name>
         <name lang="de">Menschenhandel und -schmuggel</name>
+        <name lang="en">Trafficking and smuggling of human beings</name>
       </keyword>
       <keyword id="SLW-75" org-id="401">
-        <name lang="de">Organisierte Kriminalität</name>
         <name lang="en">Organised crime</name>
         <name lang="fr">Criminalité organisée</name>
         <name lang="it">Criminalità organizzata</name>
+        <name lang="de">Organisierte Kriminalität</name>
       </keyword>
     </keywords>
     <content lang="de">
@@ -136,25 +136,25 @@
         <name lang="rm">Terrorissem</name>
       </topic>
       <topic id="34">
+        <name lang="it">Svizzera e Europa</name>
+        <name lang="rm">La Svizra e l'Europa </name>
         <name lang="de">Schweiz und Europa</name>
         <name lang="en">Switzerland and Europe </name>
         <name lang="fr">Suisse et Europe </name>
-        <name lang="it">Svizzera e Europa</name>
-        <name lang="rm">La Svizra e l'Europa </name>
       </topic>
       <topic id="40">
+        <name lang="rm">Segirezza</name>
         <name lang="de">Sicherheit</name>
         <name lang="en">Security</name>
         <name lang="fr">Sécurité</name>
         <name lang="it">Sicurezza</name>
-        <name lang="rm">Segirezza</name>
       </topic>
       <topic id="27">
-        <name lang="de">Reisen &amp; Tourismus</name>
         <name lang="en">Travel &amp; Tourism</name>
         <name lang="fr">Voyages et tourisme</name>
         <name lang="it">Viaggi e turismo</name>
         <name lang="rm">Viagiar e turissem</name>
+        <name lang="de">Reisen &amp; Tourismus</name>
       </topic>
     </topics>
     <offers/>

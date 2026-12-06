@@ -16,11 +16,11 @@
       <www lang="fr">https://www.eda.admin.ch/fr</www>
       <www lang="it">https://www.eda.admin.ch/it</www>
       <www lang="rm">https://www.eda.admin.ch/de</www>
-      <email lang="it">kommunikation@eda.admin.ch</email>
-      <email lang="rm">kommunikation@eda.admin.ch</email>
       <email lang="de">kommunikation@eda.admin.ch</email>
       <email lang="en">kommunikation@eda.admin.ch</email>
       <email lang="fr">kommunikation@eda.admin.ch</email>
+      <email lang="it">kommunikation@eda.admin.ch</email>
+      <email lang="rm">kommunikation@eda.admin.ch</email>
     </originator>
     <keywords>
       <keyword id="6305" org-id="201">
@@ -36,10 +36,22 @@
         <name lang="it">Siria</name>
       </keyword>
       <keyword id="6305" org-id="201">
-        <name lang="it">Libano</name>
         <name lang="de">Libanon</name>
         <name lang="en">Lebanon</name>
         <name lang="fr">Liban</name>
+        <name lang="it">Libano</name>
+      </keyword>
+      <keyword id="6306" org-id="201">
+        <name lang="it">Siria</name>
+        <name lang="de">Syrien</name>
+        <name lang="en">Syria</name>
+        <name lang="fr">Syrie</name>
+      </keyword>
+      <keyword id="6305" org-id="201">
+        <name lang="en">Lebanon</name>
+        <name lang="fr">Liban</name>
+        <name lang="it">Libano</name>
+        <name lang="de">Libanon</name>
       </keyword>
       <keyword id="6306" org-id="201">
         <name lang="de">Syrien</name>
@@ -48,22 +60,10 @@
         <name lang="it">Siria</name>
       </keyword>
       <keyword id="6305" org-id="201">
-        <name lang="de">Libanon</name>
         <name lang="en">Lebanon</name>
         <name lang="fr">Liban</name>
         <name lang="it">Libano</name>
-      </keyword>
-      <keyword id="6306" org-id="201">
-        <name lang="fr">Syrie</name>
-        <name lang="it">Siria</name>
-        <name lang="de">Syrien</name>
-        <name lang="en">Syria</name>
-      </keyword>
-      <keyword id="6305" org-id="201">
         <name lang="de">Libanon</name>
-        <name lang="en">Lebanon</name>
-        <name lang="fr">Liban</name>
-        <name lang="it">Libano</name>
       </keyword>
       <keyword id="6306" org-id="201">
         <name lang="fr">Syrie</name>
@@ -113,11 +113,11 @@
         <name lang="rm">Exteriur</name>
       </topic>
       <topic id="110">
+        <name lang="de">Krisen</name>
+        <name lang="en">Crises</name>
         <name lang="fr">Crises</name>
         <name lang="it">Crisi</name>
         <name lang="rm">Crisas</name>
-        <name lang="de">Krisen</name>
-        <name lang="en">Crises</name>
       </topic>
       <topic id="411">
         <name lang="en">International organisations</name>
@@ -127,25 +127,25 @@
         <name lang="de">Internationale Organisationen</name>
       </topic>
       <topic id="409">
-        <name lang="fr">Coopération au développement</name>
-        <name lang="it">Cooperazione allo sviluppo</name>
         <name lang="rm">Cooperaziun al svilup</name>
         <name lang="de">Entwicklungszusammenarbeit</name>
         <name lang="en">Development cooperation</name>
+        <name lang="fr">Coopération au développement</name>
+        <name lang="it">Cooperazione allo sviluppo</name>
       </topic>
       <topic id="16">
-        <name lang="de">Aussenpolitik</name>
-        <name lang="en">Foreign policy</name>
         <name lang="fr">Politique étrangère</name>
         <name lang="it">Politica estera</name>
         <name lang="rm">Politica exteriura</name>
+        <name lang="de">Aussenpolitik</name>
+        <name lang="en">Foreign policy</name>
       </topic>
       <topic id="30">
+        <name lang="de">Ausserordentliche Lage, Krise</name>
         <name lang="en">Extraordinary situations, crises</name>
         <name lang="fr">Situations extraordinaires et crises</name>
         <name lang="it">Situazioni straordinarie, crisi</name>
         <name lang="rm">Situaziuns extraordinarias, crisas</name>
-        <name lang="de">Ausserordentliche Lage, Krise</name>
       </topic>
     </topics>
     <offers/>
