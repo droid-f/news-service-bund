@@ -4,29 +4,64 @@
     <type>Memorandum</type>
     <version>1</version>
     <pubdate>2026-12-04</pubdate>
+    <originator id="301" department-msg="no" lead="no" topnews="no">
+      <department-id>301</department-id>
+      <name lang="de">Eidgenössisches Departement des Innern</name>
+      <name lang="en">Federal Department of Home Affairs</name>
+      <name lang="fr">Département fédéral de l'intérieur</name>
+      <name lang="it">Dipartimento federale dell'interno</name>
+      <name lang="rm">Departament federal da l’intern</name>
+      <www lang="de">https://www.edi.admin.ch</www>
+      <www lang="en">https://www.edi.admin.ch/en</www>
+      <www lang="fr">https://www.edi.admin.ch/fr</www>
+      <www lang="it">https://www.edi.admin.ch/it</www>
+      <www lang="rm">https://www.edi.admin.ch</www>
+    </originator>
+    <originator id="315" department-msg="no" lead="no" topnews="no">
+      <department-id>301</department-id>
+      <name lang="de">Schweizerisches Bundesarchiv</name>
+      <name lang="en">Swiss Federal Archives</name>
+      <name lang="fr">Archives fédérales suisses</name>
+      <name lang="it">Archivio federale svizzero</name>
+      <name lang="rm">Archiv federal svizzer</name>
+      <www lang="it">https://www.bar.admin.ch/it</www>
+      <www lang="rm">https://www.bar.admin.ch</www>
+      <www lang="de">https://www.bar.admin.ch</www>
+      <www lang="en">https://www.bar.admin.ch/en</www>
+      <www lang="fr">https://www.bar.admin.ch/fr</www>
+      <email lang="de">stab@bar.admin.ch</email>
+      <email lang="en">stab@bar.admin.ch</email>
+      <email lang="fr">stab@bar.admin.ch</email>
+      <email lang="it">stab@bar.admin.ch</email>
+      <email lang="rm">stab@bar.admin.ch</email>
+    </originator>
     <originator id="1070" department-msg="no" lead="yes" topnews="no">
       <department-id>1070</department-id>
+      <www lang="de">https://www.admin.ch</www>
+      <www lang="en">https://www.admin.ch/en</www>
       <www lang="fr">https://www.admin.ch/fr</www>
       <www lang="it">https://www.admin.ch/it</www>
       <www lang="rm">https://www.admin.ch/rm</www>
-      <www lang="de">https://www.admin.ch</www>
-      <www lang="en">https://www.admin.ch/en</www>
     </originator>
     <keywords/>
+    <department id="301">
+      <name lang="rm">Departament federal da l’intern</name>
+      <name lang="de">Eidgenössisches Departement des Innern</name>
+      <name lang="en">Federal Department of Home Affairs</name>
+      <name lang="fr">Département fédéral de l'intérieur</name>
+      <name lang="it">Dipartimento federale dell'interno</name>
+      <www lang="de">https://www.edi.admin.ch</www>
+      <www lang="en">https://www.edi.admin.ch/en</www>
+      <www lang="fr">https://www.edi.admin.ch/fr</www>
+      <www lang="it">https://www.edi.admin.ch/it</www>
+      <www lang="rm">https://www.edi.admin.ch</www>
+    </department>
     <content lang="fr">
       <city>Berne</city>
       <title>Une codirection pour les Archives fédérales suisses</title>
       <lead>Les Archives fédérales (AFS) réorganisent leur direction. Lors de sa réunion du 4 décembre 2026, le Conseil fédéral a nommé codirecteurs le directeur actuel, Philippe Künzler, et le directeur suppléant actuel, Stefan Kwasnitza, au 1&amp;lt;sup&amp;gt;er&amp;lt;/sup&amp;gt; janvier 2027.</lead>
       <text link="no">&lt;p&gt;Avec leur stratégie 2026-2030, les AFS consolident leur rôle dans la gestion numérique des données et s’engagent pour la conservation durable des informations dès leur création mais aussi pour qu’elles restent utilisables à long terme. Les AFS entendent ainsi continuer à renforcer leur mission à l’interface entre technologie, droit et administration. Elles jettent aussi les bases de la préservation et de l’accessibilité future des sources historiques nécessaires à la recherche et à la société. La nouvelle codirection tient compte de cette orientation stratégique et de la diversité croissante des tâches, et renforce l’office dans une phase de mutations organisationnelles et technologiques.&lt;/p&gt; &lt;p&gt;À 57 ans, Philippe Künzler a occupé depuis 1998 différentes fonctions aux Archives fédérales, dont il est devenu directeur suppléant en 2014, puis directeur cinq ans plus tard. Philippe Künzler est avocat et possède un &lt;em&gt;executive master of public administration&lt;/em&gt; de l’Université de Berne.&lt;/p&gt; &lt;p&gt;À 49 ans, Stefan Kwasnitza travaille depuis 2014 pour les Archives fédérales, dont il est directeur suppléant depuis 2019. Stefan Kwasnitza est historien et possède lui aussi un &lt;em&gt;executive master of public administration&lt;/em&gt; de l’Université de Berne.&lt;/p&gt; &lt;p&gt;La codirection sera effective à partir du 1&lt;sup&gt;er&lt;/sup&gt; janvier 2027.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Informations complémentaires:&lt;/strong&gt; &lt;a href="https://www.bar.admin.ch/fr/strategie-fr"&gt;Stratégie des AFS&lt;/a&gt;&lt;/p&gt;</text>
       <contact>Christian Favre Co-responsable Communication DFI +41 79 897 61 91 christian.favre@gs-edi.admin.ch</contact>
-      <revisions/>
-    </content>
-    <content lang="it">
-      <city>Berna</city>
-      <title>Una co-direzione per l’Archivio federale svizzero</title>
-      <lead>La direzione dell’Archivio federale svizzero (AFS) viene riorganizzata. Nella seduta del 4 dicembre 2026, il Consiglio federale ha nominato co-direttori l’attuale direttore Philippe Künzler e il suo supplente Stefan Kwasnitza, con effetto dal 1° gennaio 2027.</lead>
-      <text link="no">&lt;p&gt;Con la Strategia 2026-2030, l’AFS intende consolidare il proprio ruolo nella gestione digitale dei dati e garantire la conservazione delle informazioni sin dalla loro produzione così da renderle fruibili a lungo termine. In questo modo, amplia il proprio ruolo all’intersezione tra tecnologia, diritto e amministrazione e contribuisce a creare le condizioni affinché le fonti storiche restino disponibili e accessibili alla ricerca e alla società anche in futuro. La nuova direzione congiunta tiene conto di questo sviluppo strategico e della crescente diversificazione dei compiti e contribuisce a rafforzare l’AFS in una fase di trasformazione organizzativa e tecnologica.&lt;/p&gt; &lt;p&gt;Philippe Künzler, 57 anni, lavora all’AFS dal 1998. Dopo aver svolto diverse funzioni, è stato nominato direttore supplente nel 2014 e direttore nel 2019. Avvocato di formazione, è titolare di un executive master in amministrazione pubblica conseguito all’Università di Berna.&lt;/p&gt; &lt;p&gt;Stefan Kwasnitza, 49 anni, lavora all’AFS dal 2014 e dal 2019 ricopre la carica di direttore supplente. Storico di formazione, ha conseguito un executive master in amministrazione pubblica all’Università di Berna.&lt;/p&gt; &lt;p&gt;La co-direzione diventerà effettiva il 1° gennaio 2027.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Documenti di riferimento:&lt;/strong&gt;&amp;nbsp;&lt;a href="https://www.bar.admin.ch/it/strategia"&gt;Strategia AFS&lt;/a&gt;&lt;/p&gt;</text>
-      <contact>Christian Favre Co-responsabile Comunicazione +41 79 897 61 91 christian.favre@gs-edi.admin.ch</contact>
       <revisions/>
     </content>
     <content lang="de">
@@ -37,13 +72,21 @@
       <contact>Christian Favre Co-Leiter Kommunikation EDI +41 79 897 61 91 christian.favre@gs-edi.admin.ch</contact>
       <revisions/>
     </content>
+    <content lang="it">
+      <city>Berna</city>
+      <title>Una co-direzione per l’Archivio federale svizzero</title>
+      <lead>La direzione dell’Archivio federale svizzero (AFS) viene riorganizzata. Nella seduta del 4 dicembre 2026, il Consiglio federale ha nominato co-direttori l’attuale direttore Philippe Künzler e il suo supplente Stefan Kwasnitza, con effetto dal 1° gennaio 2027.</lead>
+      <text link="no">&lt;p&gt;Con la Strategia 2026-2030, l’AFS intende consolidare il proprio ruolo nella gestione digitale dei dati e garantire la conservazione delle informazioni sin dalla loro produzione così da renderle fruibili a lungo termine. In questo modo, amplia il proprio ruolo all’intersezione tra tecnologia, diritto e amministrazione e contribuisce a creare le condizioni affinché le fonti storiche restino disponibili e accessibili alla ricerca e alla società anche in futuro. La nuova direzione congiunta tiene conto di questo sviluppo strategico e della crescente diversificazione dei compiti e contribuisce a rafforzare l’AFS in una fase di trasformazione organizzativa e tecnologica.&lt;/p&gt; &lt;p&gt;Philippe Künzler, 57 anni, lavora all’AFS dal 1998. Dopo aver svolto diverse funzioni, è stato nominato direttore supplente nel 2014 e direttore nel 2019. Avvocato di formazione, è titolare di un executive master in amministrazione pubblica conseguito all’Università di Berna.&lt;/p&gt; &lt;p&gt;Stefan Kwasnitza, 49 anni, lavora all’AFS dal 2014 e dal 2019 ricopre la carica di direttore supplente. Storico di formazione, ha conseguito un executive master in amministrazione pubblica all’Università di Berna.&lt;/p&gt; &lt;p&gt;La co-direzione diventerà effettiva il 1° gennaio 2027.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Documenti di riferimento:&lt;/strong&gt;&amp;nbsp;&lt;a href="https://www.bar.admin.ch/it/strategia"&gt;Strategia AFS&lt;/a&gt;&lt;/p&gt;</text>
+      <contact>Christian Favre Co-responsabile Comunicazione +41 79 897 61 91 christian.favre@gs-edi.admin.ch</contact>
+      <revisions/>
+    </content>
     <topics>
       <topic id="114">
-        <name lang="rm">Elisabeth Baume-Schneider</name>
         <name lang="de">Elisabeth Baume-Schneider</name>
         <name lang="en">Elisabeth Baume-Schneider</name>
         <name lang="fr">Elisabeth Baume-Schneider</name>
         <name lang="it">Elisabeth Baume-Schneider</name>
+        <name lang="rm">Elisabeth Baume-Schneider</name>
       </topic>
       <topic id="430">
         <name lang="rm">Archiv federal</name>
@@ -60,11 +103,11 @@
         <name lang="de">Bundesrat</name>
       </topic>
       <topic id="7">
-        <name lang="rm">Bibliotecas ed archivs</name>
         <name lang="de">Bibliothek &amp; Archiv</name>
         <name lang="en">Libraries &amp; Archives</name>
         <name lang="fr">Bibliothèques et archives</name>
         <name lang="it">Biblioteche e archivi</name>
+        <name lang="rm">Bibliotecas ed archivs</name>
       </topic>
     </topics>
     <offers/>

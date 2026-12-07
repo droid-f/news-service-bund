@@ -6,53 +6,29 @@
     <pubdate>2026-11-12</pubdate>
     <originator id="405" department-msg="no" lead="yes" topnews="no">
       <department-id>401</department-id>
-      <name lang="fr">Secrétariat d’Etat aux migrations</name>
-      <name lang="it">Segreteria di Stato della migrazione</name>
       <name lang="rm">Secretariat da stadi per migraziun</name>
       <name lang="de">Staatssekretariat für Migration</name>
       <name lang="en">State Secretariat for Migration</name>
+      <name lang="fr">Secrétariat d’Etat aux migrations</name>
+      <name lang="it">Segreteria di Stato della migrazione</name>
+      <www lang="de">https://www.sem.admin.ch</www>
+      <www lang="en">https://www.sem.admin.ch/en</www>
       <www lang="fr">https://www.sem.admin.ch/fr</www>
       <www lang="it">https://www.sem.admin.ch/it</www>
       <www lang="rm">https://www.sem.admin.ch</www>
-      <www lang="de">https://www.sem.admin.ch</www>
-      <www lang="en">https://www.sem.admin.ch/en</www>
     </originator>
     <keywords>
       <keyword id="SLW-76" org-id="405">
-        <name lang="de">Personenfreizügigkeit</name>
-        <name lang="en">Free movement of persons</name>
-        <name lang="fr">Libre circulation des personnes</name>
-        <name lang="it">Libera circolazione delle persone</name>
-      </keyword>
-      <keyword id="SLW-35" org-id="405">
-        <name lang="de">Europa</name>
-        <name lang="en">Europe</name>
-        <name lang="fr">Europe</name>
-        <name lang="it">Europa</name>
-      </keyword>
-      <keyword id="SLW-76" org-id="405">
         <name lang="en">Free movement of persons</name>
         <name lang="fr">Libre circulation des personnes</name>
         <name lang="it">Libera circolazione delle persone</name>
         <name lang="de">Personenfreizügigkeit</name>
       </keyword>
       <keyword id="SLW-35" org-id="405">
-        <name lang="de">Europa</name>
-        <name lang="en">Europe</name>
         <name lang="fr">Europe</name>
         <name lang="it">Europa</name>
-      </keyword>
-      <keyword id="SLW-76" org-id="405">
-        <name lang="de">Personenfreizügigkeit</name>
-        <name lang="en">Free movement of persons</name>
-        <name lang="fr">Libre circulation des personnes</name>
-        <name lang="it">Libera circolazione delle persone</name>
-      </keyword>
-      <keyword id="SLW-35" org-id="405">
         <name lang="de">Europa</name>
         <name lang="en">Europe</name>
-        <name lang="fr">Europe</name>
-        <name lang="it">Europa</name>
       </keyword>
       <keyword id="SLW-76" org-id="405">
         <name lang="fr">Libre circulation des personnes</name>
@@ -65,24 +41,48 @@
         <name lang="en">Europe</name>
         <name lang="fr">Europe</name>
         <name lang="it">Europa</name>
+      </keyword>
+      <keyword id="SLW-76" org-id="405">
+        <name lang="de">Personenfreizügigkeit</name>
+        <name lang="en">Free movement of persons</name>
+        <name lang="fr">Libre circulation des personnes</name>
+        <name lang="it">Libera circolazione delle persone</name>
+      </keyword>
+      <keyword id="SLW-35" org-id="405">
+        <name lang="de">Europa</name>
+        <name lang="en">Europe</name>
+        <name lang="fr">Europe</name>
+        <name lang="it">Europa</name>
+      </keyword>
+      <keyword id="SLW-76" org-id="405">
+        <name lang="de">Personenfreizügigkeit</name>
+        <name lang="en">Free movement of persons</name>
+        <name lang="fr">Libre circulation des personnes</name>
+        <name lang="it">Libera circolazione delle persone</name>
+      </keyword>
+      <keyword id="SLW-35" org-id="405">
+        <name lang="it">Europa</name>
+        <name lang="de">Europa</name>
+        <name lang="en">Europe</name>
+        <name lang="fr">Europe</name>
       </keyword>
     </keywords>
     <department id="401">
+      <name lang="it">Dipartimento federale di giustizia e polizia</name>
+      <name lang="rm">Departament federal de giustia e polizia</name>
       <name lang="de">Eidgenössisches Justiz- und Polizeidepartement</name>
       <name lang="en">Federal Department of Justice and Police</name>
       <name lang="fr">Département fédéral de justice et police</name>
-      <name lang="it">Dipartimento federale di giustizia e polizia</name>
-      <name lang="rm">Departament federal de giustia e polizia</name>
-      <www lang="rm">https://www.ejpd.admin.ch</www>
-      <www lang="de">https://www.ejpd.admin.ch</www>
       <www lang="en">https://www.ejpd.admin.ch/en</www>
       <www lang="fr">https://www.ejpd.admin.ch/fr</www>
       <www lang="it">https://www.ejpd.admin.ch/it</www>
+      <www lang="rm">https://www.ejpd.admin.ch</www>
+      <www lang="de">https://www.ejpd.admin.ch</www>
+      <email lang="de">info@gs-ejpd.admin.ch</email>
+      <email lang="en">info@gs-ejpd.admin.ch</email>
       <email lang="fr">info@gs-ejpd.admin.ch</email>
       <email lang="it">info@gs-ejpd.admin.ch</email>
       <email lang="rm">info@gs-ejpd.admin.ch</email>
-      <email lang="de">info@gs-ejpd.admin.ch</email>
-      <email lang="en">info@gs-ejpd.admin.ch</email>
     </department>
     <content lang="it">
       <city>Berna-Wabern</city>
@@ -118,18 +118,18 @@
     </content>
     <topics>
       <topic id="102">
+        <name lang="de">Einwanderung</name>
         <name lang="en">Immigration</name>
         <name lang="fr">Immigration</name>
         <name lang="it">Immigrazione</name>
         <name lang="rm">Immigraziun</name>
-        <name lang="de">Einwanderung</name>
       </topic>
       <topic id="39">
-        <name lang="en">Foreign affairs</name>
         <name lang="fr">Étranger</name>
         <name lang="it">Estero</name>
         <name lang="rm">Exteriur</name>
         <name lang="de">Ausland</name>
+        <name lang="en">Foreign affairs</name>
       </topic>
       <topic id="34">
         <name lang="it">Svizzera e Europa</name>
@@ -139,11 +139,11 @@
         <name lang="fr">Suisse et Europe </name>
       </topic>
       <topic id="20">
-        <name lang="rm">Migraziun ed integraziun</name>
-        <name lang="de">Migration &amp; Integration</name>
         <name lang="en">Migration &amp; Integration</name>
         <name lang="fr">Migration et intégration</name>
         <name lang="it">Migrazione e integrazione</name>
+        <name lang="rm">Migraziun ed integraziun</name>
+        <name lang="de">Migration &amp; Integration</name>
       </topic>
     </topics>
     <offers/>

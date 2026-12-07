@@ -11,16 +11,16 @@
       <name lang="fr">Administration fédérale des finances</name>
       <name lang="it">Amministrazione federale delle finanze</name>
       <name lang="rm">Administraziun federala da finanzas</name>
+      <www lang="it">https://www.efv.admin.ch/it</www>
+      <www lang="rm">https://www.efv.admin.ch</www>
       <www lang="de">https://www.efv.admin.ch</www>
       <www lang="en">https://www.efv.admin.ch/en</www>
       <www lang="fr">https://www.efv.admin.ch/fr</www>
-      <www lang="it">https://www.efv.admin.ch/it</www>
-      <www lang="rm">https://www.efv.admin.ch</www>
-      <email lang="rm">kommunikation@efv.admin.ch</email>
       <email lang="de">kommunikation@efv.admin.ch</email>
       <email lang="en">kommunikation@efv.admin.ch</email>
       <email lang="fr">kommunikation@efv.admin.ch</email>
       <email lang="it">kommunikation@efv.admin.ch</email>
+      <email lang="rm">kommunikation@efv.admin.ch</email>
     </originator>
     <originator id="1070" department-msg="no" lead="yes" topnews="no">
       <department-id>1070</department-id>
@@ -42,11 +42,11 @@
       <www lang="fr">https://www.efd.admin.ch/fr</www>
       <www lang="it">https://www.efd.admin.ch/it</www>
       <www lang="rm">https://www.efd.admin.ch/rm</www>
+      <email lang="de">media@gs-efd.admin.ch</email>
       <email lang="en">media@gs-efd.admin.ch</email>
       <email lang="fr">media@gs-efd.admin.ch</email>
       <email lang="it">media@gs-efd.admin.ch</email>
       <email lang="rm">media@gs-efd.admin.ch</email>
-      <email lang="de">media@gs-efd.admin.ch</email>
     </department>
     <content lang="de">
       <city>Bern</city>
@@ -74,18 +74,18 @@
     </content>
     <topics>
       <topic id="438">
-        <name lang="it">Perequazione finanziaria</name>
-        <name lang="rm">Gulivaziun da finanzas</name>
         <name lang="de">Finanzausgleich</name>
         <name lang="en">Financial equalisation</name>
         <name lang="fr">Péréquation financière</name>
+        <name lang="it">Perequazione finanziaria</name>
+        <name lang="rm">Gulivaziun da finanzas</name>
       </topic>
       <topic id="13">
+        <name lang="rm">Finanzas publicas</name>
         <name lang="de">Öffentliche Finanzen</name>
         <name lang="en">Public finances</name>
         <name lang="fr">Finances publiques</name>
         <name lang="it">Finanze pubbliche</name>
-        <name lang="rm">Finanzas publicas</name>
       </topic>
       <topic id="10">
         <name lang="it">Consiglio federale</name>
@@ -95,11 +95,11 @@
         <name lang="fr">Conseil fédéral</name>
       </topic>
       <topic id="31">
+        <name lang="de">Bund, Kantone &amp; Gemeinden</name>
+        <name lang="en">Confederation, Cantons &amp; Communes</name>
         <name lang="fr">Confédération, cantons et communes</name>
         <name lang="it">Confederazione, Cantoni e Comuni</name>
         <name lang="rm">Confederaziun, chantuns e vischnancas</name>
-        <name lang="de">Bund, Kantone &amp; Gemeinden</name>
-        <name lang="en">Confederation, Cantons &amp; Communes</name>
       </topic>
     </topics>
     <offers/>
