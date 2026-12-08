@@ -19,21 +19,21 @@
     </originator>
     <originator id="1074" department-msg="no" lead="yes" topnews="no">
       <department-id>701</department-id>
-      <name lang="it">Scuola universitaria federale per la formazione professionale SUFFP</name>
-      <name lang="rm">Scola auta federala per la furmaziun professiunala SAFFP</name>
       <name lang="de">Eidgenössische Hochschule für Berufsbildung EHB</name>
       <name lang="en">Swiss Federal University for Vocational Education and Training SFUVET</name>
       <name lang="fr">Haute école fédérale en formation professionnelle HEFP</name>
+      <name lang="it">Scuola universitaria federale per la formazione professionale SUFFP</name>
+      <name lang="rm">Scola auta federala per la furmaziun professiunala SAFFP</name>
+      <www lang="en">www.sfuvet.swiss</www>
       <www lang="fr">www.hefp.swiss</www>
       <www lang="it">www.suffp.swiss</www>
       <www lang="rm">https://www.ehb.swiss</www>
       <www lang="de">https://www.ehb.swiss</www>
-      <www lang="en">www.sfuvet.swiss</www>
+      <email lang="rm">jacques.andres@ehb.swiss</email>
       <email lang="de">jacques.andres@ehb.swiss</email>
       <email lang="en">jacques.andres@ehb.swiss</email>
       <email lang="fr">jacques.andres@ehb.swiss</email>
       <email lang="it">jacques.andres@ehb.swiss</email>
-      <email lang="rm">jacques.andres@ehb.swiss</email>
     </originator>
     <keywords/>
     <department id="701">
@@ -47,11 +47,11 @@
       <www lang="fr">https://www.wbf.admin.ch/fr</www>
       <www lang="it">https://www.wbf.admin.ch/it</www>
       <www lang="rm">https://www.wbf.admin.ch</www>
-      <email lang="de">info@gs-wbf.admin.ch</email>
       <email lang="en">info@gs-wbf.admin.ch</email>
       <email lang="fr">info@gs-wbf.admin.ch</email>
       <email lang="it">info@gs-wbf.admin.ch</email>
       <email lang="rm">info@gs-wbf.admin.ch</email>
+      <email lang="de">info@gs-wbf.admin.ch</email>
     </department>
     <content lang="fr">
       <city>Renens</city>
@@ -94,11 +94,11 @@
         <name lang="rm">Furmaziun, retschertga &amp; innovaziun</name>
       </topic>
       <topic id="9">
-        <name lang="de">Wissenschaft</name>
-        <name lang="en">Science</name>
         <name lang="fr">Science</name>
         <name lang="it">Scienza</name>
         <name lang="rm">Scienza</name>
+        <name lang="de">Wissenschaft</name>
+        <name lang="en">Science</name>
       </topic>
     </topics>
     <offers/>

@@ -11,11 +11,11 @@
       <name lang="fr">Département fédéral de justice et police</name>
       <name lang="it">Dipartimento federale di giustizia e polizia</name>
       <name lang="rm">Departament federal de giustia e polizia</name>
+      <www lang="de">https://www.ejpd.admin.ch</www>
+      <www lang="en">https://www.ejpd.admin.ch/en</www>
       <www lang="fr">https://www.ejpd.admin.ch/fr</www>
       <www lang="it">https://www.ejpd.admin.ch/it</www>
       <www lang="rm">https://www.ejpd.admin.ch</www>
-      <www lang="de">https://www.ejpd.admin.ch</www>
-      <www lang="en">https://www.ejpd.admin.ch/en</www>
       <email lang="de">info@gs-ejpd.admin.ch</email>
       <email lang="en">info@gs-ejpd.admin.ch</email>
       <email lang="fr">info@gs-ejpd.admin.ch</email>
@@ -24,21 +24,21 @@
     </originator>
     <originator id="403" department-msg="no" lead="no" topnews="no">
       <department-id>401</department-id>
+      <name lang="rm">Uffizi federal da giustia</name>
+      <name lang="de">Bundesamt für Justiz</name>
       <name lang="en">Federal Office of Justice</name>
       <name lang="fr">Office fédéral de la justice</name>
       <name lang="it">Ufficio federale di giustizia</name>
-      <name lang="rm">Uffizi federal da giustia</name>
-      <name lang="de">Bundesamt für Justiz</name>
-      <www lang="rm">https://www.bj.admin.ch</www>
       <www lang="de">https://www.bj.admin.ch</www>
       <www lang="en">https://www.bj.admin.ch/en</www>
       <www lang="fr">https://www.bj.admin.ch/fr</www>
       <www lang="it">https://www.bj.admin.ch/it</www>
+      <www lang="rm">https://www.bj.admin.ch</www>
+      <email lang="de">media@bj.admin.ch</email>
       <email lang="en">media@bj.admin.ch</email>
       <email lang="fr">media@bj.admin.ch</email>
       <email lang="it">media@bj.admin.ch</email>
       <email lang="rm">media@bj.admin.ch</email>
-      <email lang="de">media@bj.admin.ch</email>
     </originator>
     <originator id="1070" department-msg="no" lead="yes" topnews="no">
       <department-id>1070</department-id>
@@ -50,21 +50,21 @@
     </originator>
     <keywords/>
     <department id="401">
+      <name lang="en">Federal Department of Justice and Police</name>
       <name lang="fr">Département fédéral de justice et police</name>
       <name lang="it">Dipartimento federale di giustizia e polizia</name>
       <name lang="rm">Departament federal de giustia e polizia</name>
       <name lang="de">Eidgenössisches Justiz- und Polizeidepartement</name>
-      <name lang="en">Federal Department of Justice and Police</name>
-      <www lang="it">https://www.ejpd.admin.ch/it</www>
-      <www lang="rm">https://www.ejpd.admin.ch</www>
       <www lang="de">https://www.ejpd.admin.ch</www>
       <www lang="en">https://www.ejpd.admin.ch/en</www>
       <www lang="fr">https://www.ejpd.admin.ch/fr</www>
+      <www lang="it">https://www.ejpd.admin.ch/it</www>
+      <www lang="rm">https://www.ejpd.admin.ch</www>
+      <email lang="de">info@gs-ejpd.admin.ch</email>
+      <email lang="en">info@gs-ejpd.admin.ch</email>
       <email lang="fr">info@gs-ejpd.admin.ch</email>
       <email lang="it">info@gs-ejpd.admin.ch</email>
       <email lang="rm">info@gs-ejpd.admin.ch</email>
-      <email lang="de">info@gs-ejpd.admin.ch</email>
-      <email lang="en">info@gs-ejpd.admin.ch</email>
     </department>
     <content lang="it">
       <city>Berna</city>
@@ -120,18 +120,18 @@
         <name lang="rm">Tribunals e giustia</name>
       </topic>
       <topic id="36">
+        <name lang="it">Digitalizzazione, comunicazione e media</name>
+        <name lang="rm">Digitalisaziun, communicaziun e medias</name>
         <name lang="de">Digitalisierung, Kommunikation &amp; Medien</name>
         <name lang="en">Digitalisation, Communication &amp; Media</name>
         <name lang="fr">Transformation numérique, communication et médias</name>
-        <name lang="it">Digitalizzazione, comunicazione e media</name>
-        <name lang="rm">Digitalisaziun, communicaziun e medias</name>
       </topic>
       <topic id="10">
+        <name lang="rm">Cussegl federal</name>
+        <name lang="de">Bundesrat</name>
         <name lang="en">Federal Council</name>
         <name lang="fr">Conseil fédéral</name>
         <name lang="it">Consiglio federale</name>
-        <name lang="rm">Cussegl federal</name>
-        <name lang="de">Bundesrat</name>
       </topic>
     </topics>
     <offers/>
