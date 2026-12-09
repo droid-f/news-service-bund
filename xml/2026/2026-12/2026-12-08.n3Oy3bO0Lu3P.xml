@@ -24,6 +24,30 @@
     </originator>
     <keywords>
       <keyword id="272" org-id="606">
+        <name lang="fr">appréhensions</name>
+        <name lang="it">reati</name>
+        <name lang="de">Aufgriffe</name>
+        <name lang="en">interceptions</name>
+      </keyword>
+      <keyword id="314" org-id="606">
+        <name lang="de">Einfuhr</name>
+        <name lang="en">import</name>
+        <name lang="fr">importation</name>
+        <name lang="it">importazione</name>
+      </keyword>
+      <keyword id="318" org-id="606">
+        <name lang="en">media</name>
+        <name lang="fr">médias</name>
+        <name lang="it">media</name>
+        <name lang="de">Medien</name>
+      </keyword>
+      <keyword id="273" org-id="606">
+        <name lang="fr">stupéfiants</name>
+        <name lang="it">stupefacenti</name>
+        <name lang="de">Betäubungsmittel</name>
+        <name lang="en">narcotics</name>
+      </keyword>
+      <keyword id="272" org-id="606">
         <name lang="de">Aufgriffe</name>
         <name lang="en">interceptions</name>
         <name lang="fr">appréhensions</name>
@@ -48,46 +72,22 @@
         <name lang="it">stupefacenti</name>
       </keyword>
       <keyword id="272" org-id="606">
-        <name lang="fr">appréhensions</name>
-        <name lang="it">reati</name>
-        <name lang="de">Aufgriffe</name>
-        <name lang="en">interceptions</name>
-      </keyword>
-      <keyword id="314" org-id="606">
-        <name lang="de">Einfuhr</name>
-        <name lang="en">import</name>
-        <name lang="fr">importation</name>
-        <name lang="it">importazione</name>
-      </keyword>
-      <keyword id="318" org-id="606">
-        <name lang="de">Medien</name>
-        <name lang="en">media</name>
-        <name lang="fr">médias</name>
-        <name lang="it">media</name>
-      </keyword>
-      <keyword id="273" org-id="606">
-        <name lang="de">Betäubungsmittel</name>
-        <name lang="en">narcotics</name>
-        <name lang="fr">stupéfiants</name>
-        <name lang="it">stupefacenti</name>
-      </keyword>
-      <keyword id="272" org-id="606">
         <name lang="de">Aufgriffe</name>
         <name lang="en">interceptions</name>
         <name lang="fr">appréhensions</name>
         <name lang="it">reati</name>
       </keyword>
       <keyword id="314" org-id="606">
+        <name lang="en">import</name>
         <name lang="fr">importation</name>
         <name lang="it">importazione</name>
         <name lang="de">Einfuhr</name>
-        <name lang="en">import</name>
       </keyword>
       <keyword id="318" org-id="606">
+        <name lang="it">media</name>
         <name lang="de">Medien</name>
         <name lang="en">media</name>
         <name lang="fr">médias</name>
-        <name lang="it">media</name>
       </keyword>
       <keyword id="273" org-id="606">
         <name lang="de">Betäubungsmittel</name>
@@ -102,16 +102,16 @@
       <name lang="fr">Département fédéral des finances</name>
       <name lang="it">Dipartimento federale delle finanze</name>
       <name lang="rm">Departement federal da finanzas</name>
-      <www lang="it">https://www.efd.admin.ch/it</www>
       <www lang="rm">https://www.efd.admin.ch/rm</www>
       <www lang="de">https://www.efd.admin.ch</www>
       <www lang="en">https://www.efd.admin.ch/en</www>
       <www lang="fr">https://www.efd.admin.ch/fr</www>
+      <www lang="it">https://www.efd.admin.ch/it</www>
+      <email lang="it">media@gs-efd.admin.ch</email>
+      <email lang="rm">media@gs-efd.admin.ch</email>
       <email lang="de">media@gs-efd.admin.ch</email>
       <email lang="en">media@gs-efd.admin.ch</email>
       <email lang="fr">media@gs-efd.admin.ch</email>
-      <email lang="it">media@gs-efd.admin.ch</email>
-      <email lang="rm">media@gs-efd.admin.ch</email>
     </department>
     <content lang="it">
       <city>Berna</city>
@@ -139,11 +139,11 @@
     </content>
     <topics>
       <topic id="338">
-        <name lang="de">Verbote Beschränkungen und Auflagen</name>
         <name lang="en">Prohibitions Restrictions and requirements</name>
         <name lang="fr">Interdictions, restrictions et conditions</name>
         <name lang="it">Divieti, limitazioni e condizioni</name>
         <name lang="rm">Scumonds restricziuns e cundiziuns</name>
+        <name lang="de">Verbote Beschränkungen und Auflagen</name>
       </topic>
       <topic id="48">
         <name lang="fr">Douanes</name>
