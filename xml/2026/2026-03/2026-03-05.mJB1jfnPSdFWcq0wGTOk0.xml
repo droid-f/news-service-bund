@@ -6,21 +6,21 @@
     <pubdate>2026-03-05</pubdate>
     <originator id="1004" department-msg="no" lead="yes" topnews="no">
       <department-id>301</department-id>
+      <name lang="de">Schweizerische Nationalbibliothek</name>
+      <name lang="en">Swiss National Library</name>
       <name lang="fr">Bibliothèque nationale suisse</name>
       <name lang="it">Biblioteca nazionale svizzera</name>
       <name lang="rm">Banca naziunala svizra</name>
-      <name lang="de">Schweizerische Nationalbibliothek</name>
-      <name lang="en">Swiss National Library</name>
+      <www lang="fr">https://www.nb.admin.ch/fr</www>
+      <www lang="it">https://www.nb.admin.ch/it</www>
       <www lang="rm">https://www.nb.admin.ch</www>
       <www lang="de">https://www.nb.admin.ch</www>
       <www lang="en">https://www.nb.admin.ch/en</www>
-      <www lang="fr">https://www.nb.admin.ch/fr</www>
-      <www lang="it">https://www.nb.admin.ch/it</www>
-      <email lang="it">marketing@nb.admin.ch </email>
-      <email lang="rm">marketing@nb.admin.ch </email>
       <email lang="de">marketing@nb.admin.ch </email>
       <email lang="en">marketing@nb.admin.ch </email>
       <email lang="fr">marketing@nb.admin.ch </email>
+      <email lang="it">marketing@nb.admin.ch </email>
+      <email lang="rm">marketing@nb.admin.ch </email>
     </originator>
     <keywords/>
     <department id="301">
@@ -29,11 +29,11 @@
       <name lang="fr">Département fédéral de l'intérieur</name>
       <name lang="it">Dipartimento federale dell'interno</name>
       <name lang="rm">Departament federal da l’intern</name>
-      <www lang="de">https://www.edi.admin.ch</www>
       <www lang="en">https://www.edi.admin.ch/en</www>
       <www lang="fr">https://www.edi.admin.ch/fr</www>
       <www lang="it">https://www.edi.admin.ch/it</www>
       <www lang="rm">https://www.edi.admin.ch</www>
+      <www lang="de">https://www.edi.admin.ch</www>
     </department>
     <content lang="de">
       <city>Bern</city>
@@ -82,53 +82,53 @@
         <name lang="de">Naturschutz</name>
       </topic>
       <topic id="244">
-        <name lang="de">Klima</name>
-        <name lang="en">Climate</name>
         <name lang="fr">Climat</name>
         <name lang="it">Clima</name>
         <name lang="rm">Clima</name>
+        <name lang="de">Klima</name>
+        <name lang="en">Climate</name>
       </topic>
       <topic id="490">
-        <name lang="rm">Museums</name>
-        <name lang="de">Museen</name>
         <name lang="en">Museums</name>
         <name lang="fr">Musées</name>
         <name lang="it">Musei</name>
+        <name lang="rm">Museums</name>
+        <name lang="de">Museen</name>
       </topic>
       <topic id="489">
+        <name lang="rm">Promoziun da la cultura</name>
         <name lang="de">Kulturförderung</name>
         <name lang="en">Promotion of culture</name>
         <name lang="fr">Encouragement de la culture</name>
         <name lang="it">Promozione culturale</name>
-        <name lang="rm">Promoziun da la cultura</name>
       </topic>
       <topic id="488">
+        <name lang="it">Istituzioni culturali</name>
+        <name lang="rm">Instituziuns culturalas</name>
         <name lang="de">Kulturelle Einrichtungen</name>
         <name lang="en">Cultural institutions</name>
         <name lang="fr">Institutions culturelles</name>
-        <name lang="it">Istituzioni culturali</name>
-        <name lang="rm">Instituziuns culturalas</name>
       </topic>
       <topic id="431">
-        <name lang="rm">Biblioteca naziunala</name>
         <name lang="de">Nationalbibliothek</name>
         <name lang="en">National Library</name>
         <name lang="fr">Bibliothèque nationale</name>
         <name lang="it">Biblioteca nazionale svizzera</name>
+        <name lang="rm">Biblioteca naziunala</name>
       </topic>
       <topic id="21">
-        <name lang="fr">Environnement et nature</name>
         <name lang="it">Ambiente e natura</name>
         <name lang="rm">Ambient e natira</name>
         <name lang="de">Umwelt &amp; Natur</name>
         <name lang="en">Environment &amp; Nature</name>
+        <name lang="fr">Environnement et nature</name>
       </topic>
       <topic id="27">
-        <name lang="fr">Voyages et tourisme</name>
-        <name lang="it">Viaggi e turismo</name>
         <name lang="rm">Viagiar e turissem</name>
         <name lang="de">Reisen &amp; Tourismus</name>
         <name lang="en">Travel &amp; Tourism</name>
+        <name lang="fr">Voyages et tourisme</name>
+        <name lang="it">Viaggi e turismo</name>
       </topic>
       <topic id="18">
         <name lang="rm">Cultura</name>
@@ -138,11 +138,11 @@
         <name lang="it">Cultura</name>
       </topic>
       <topic id="7">
-        <name lang="de">Bibliothek &amp; Archiv</name>
         <name lang="en">Libraries &amp; Archives</name>
         <name lang="fr">Bibliothèques et archives</name>
         <name lang="it">Biblioteche e archivi</name>
         <name lang="rm">Bibliotecas ed archivs</name>
+        <name lang="de">Bibliothek &amp; Archiv</name>
       </topic>
       <topic id="123">
         <name lang="de">Energie</name>
@@ -151,16 +151,16 @@
         <name lang="it">Energia</name>
       </topic>
       <topic id="114">
-        <name lang="fr">Économie</name>
         <name lang="it">Economia</name>
         <name lang="de">Wirtschaft</name>
         <name lang="en">Economy</name>
+        <name lang="fr">Économie</name>
       </topic>
       <topic id="112">
-        <name lang="de">Umwelt</name>
-        <name lang="en">Environment</name>
         <name lang="fr">Environnement</name>
         <name lang="it">Ambiente</name>
+        <name lang="de">Umwelt</name>
+        <name lang="en">Environment</name>
       </topic>
       <topic id="107">
         <name lang="de">Kultur</name>
@@ -169,10 +169,10 @@
         <name lang="it">Cultura</name>
       </topic>
       <topic id="102">
-        <name lang="fr">Education</name>
-        <name lang="it">Istruzione</name>
         <name lang="de">Bildung</name>
         <name lang="en">Education</name>
+        <name lang="fr">Education</name>
+        <name lang="it">Istruzione</name>
       </topic>
     </topics>
     <offers/>

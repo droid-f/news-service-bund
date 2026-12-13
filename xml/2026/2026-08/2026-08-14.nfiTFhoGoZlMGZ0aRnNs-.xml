@@ -6,34 +6,34 @@
     <pubdate>2026-08-14</pubdate>
     <originator id="404" department-msg="no" lead="yes" topnews="no">
       <department-id>401</department-id>
-      <name lang="de">Bundesamt für Polizei</name>
       <name lang="en">Federal Office of Police</name>
       <name lang="fr">Office fédéral de la police</name>
       <name lang="it">Ufficio federale di polizia</name>
       <name lang="rm">Uffizi federal da polizia</name>
-      <www lang="de">https://www.fedpol.admin.ch</www>
+      <name lang="de">Bundesamt für Polizei</name>
       <www lang="en">https://www.fedpol.admin.ch/en</www>
       <www lang="fr">https://www.fedpol.admin.ch/fr</www>
       <www lang="it">https://www.fedpol.admin.ch/it</www>
       <www lang="rm">https://www.fedpol.admin.ch</www>
+      <www lang="de">https://www.fedpol.admin.ch</www>
+      <email lang="de">media@fedpol.admin.ch</email>
+      <email lang="en">media@fedpol.admin.ch</email>
       <email lang="fr">media@fedpol.admin.ch</email>
       <email lang="it">media@fedpol.admin.ch</email>
       <email lang="rm">media@fedpol.admin.ch</email>
-      <email lang="de">media@fedpol.admin.ch</email>
-      <email lang="en">media@fedpol.admin.ch</email>
     </originator>
     <keywords>
       <keyword id="SLW-46" org-id="404">
+        <name lang="de">Geldwäscherei</name>
         <name lang="en">Money laundering</name>
         <name lang="fr">Blanchiment d'argent</name>
         <name lang="it">Riciclaggio di denaro</name>
-        <name lang="de">Geldwäscherei</name>
       </keyword>
       <keyword id="SLW-112" org-id="404">
+        <name lang="it">Terrorismo</name>
         <name lang="de">Terrorismus</name>
         <name lang="en">Terrorism</name>
         <name lang="fr">Terrorisme</name>
-        <name lang="it">Terrorismo</name>
       </keyword>
       <keyword id="SLW-46" org-id="404">
         <name lang="de">Geldwäscherei</name>
@@ -60,10 +60,10 @@
         <name lang="it">Terrorismo</name>
       </keyword>
       <keyword id="SLW-46" org-id="404">
+        <name lang="de">Geldwäscherei</name>
         <name lang="en">Money laundering</name>
         <name lang="fr">Blanchiment d'argent</name>
         <name lang="it">Riciclaggio di denaro</name>
-        <name lang="de">Geldwäscherei</name>
       </keyword>
       <keyword id="SLW-112" org-id="404">
         <name lang="de">Terrorismus</name>
@@ -73,11 +73,11 @@
       </keyword>
     </keywords>
     <department id="401">
-      <name lang="fr">Département fédéral de justice et police</name>
-      <name lang="it">Dipartimento federale di giustizia e polizia</name>
       <name lang="rm">Departament federal de giustia e polizia</name>
       <name lang="de">Eidgenössisches Justiz- und Polizeidepartement</name>
       <name lang="en">Federal Department of Justice and Police</name>
+      <name lang="fr">Département fédéral de justice et police</name>
+      <name lang="it">Dipartimento federale di giustizia e polizia</name>
       <www lang="de">https://www.ejpd.admin.ch</www>
       <www lang="en">https://www.ejpd.admin.ch/en</www>
       <www lang="fr">https://www.ejpd.admin.ch/fr</www>
@@ -130,18 +130,18 @@
         <name lang="rm">Cumbat cunter la lavada da daners suspectus</name>
       </topic>
       <topic id="552">
-        <name lang="de">Terrorismus</name>
-        <name lang="en">Terrorism</name>
         <name lang="fr">Terrorisme</name>
         <name lang="it">Terrorismo</name>
         <name lang="rm">Terrorissem</name>
+        <name lang="de">Terrorismus</name>
+        <name lang="en">Terrorism</name>
       </topic>
       <topic id="40">
-        <name lang="de">Sicherheit</name>
         <name lang="en">Security</name>
         <name lang="fr">Sécurité</name>
         <name lang="it">Sicurezza</name>
         <name lang="rm">Segirezza</name>
+        <name lang="de">Sicherheit</name>
       </topic>
     </topics>
     <offers/>

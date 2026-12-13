@@ -11,24 +11,24 @@
       <name lang="fr">Agroscope</name>
       <name lang="it">Agroscope</name>
       <name lang="rm">Agroscope</name>
+      <www lang="de">https://www.agroscope.admin.ch</www>
       <www lang="en">https://www.agroscope.admin.ch/en</www>
       <www lang="fr">https://www.agroscope.admin.ch/fr</www>
       <www lang="it">https://www.agroscope.admin.ch/it</www>
       <www lang="rm">https://www.agroscope.admin.ch</www>
-      <www lang="de">https://www.agroscope.admin.ch</www>
     </originator>
     <keywords>
       <keyword id="SLW-2108,ORG-1047" org-id="1047">
+        <name lang="de">Ackerbau</name>
         <name lang="en">Field crops</name>
         <name lang="fr">Grandes cultures</name>
         <name lang="it">Campicoltura</name>
-        <name lang="de">Ackerbau</name>
       </keyword>
       <keyword id="SLW-5" org-id="1047">
-        <name lang="de">Futterbau</name>
         <name lang="en">Grassland</name>
         <name lang="fr">Herbages</name>
         <name lang="it">Foraggicoltura</name>
+        <name lang="de">Futterbau</name>
       </keyword>
       <keyword id="SLW-16" org-id="1047">
         <name lang="de">Umweltschutz</name>
@@ -37,10 +37,10 @@
         <name lang="it">Protezione dell’ambiente</name>
       </keyword>
       <keyword id="SLW-28" org-id="1047">
-        <name lang="fr">Biodiversité</name>
-        <name lang="it">Biodiversità</name>
         <name lang="de">Biodiversität</name>
         <name lang="en">Biodiversity</name>
+        <name lang="fr">Biodiversité</name>
+        <name lang="it">Biodiversità</name>
       </keyword>
       <keyword id="SLW-39" org-id="1047">
         <name lang="de">Bodenfruchtbarkeit</name>
@@ -55,16 +55,16 @@
         <name lang="it">Protezione del suolo</name>
       </keyword>
       <keyword id="SLW-42" org-id="1047">
-        <name lang="de">Gewässerschutz</name>
-        <name lang="en">Water protection</name>
         <name lang="fr">Protection des eaux</name>
         <name lang="it">Protezione delle acque</name>
+        <name lang="de">Gewässerschutz</name>
+        <name lang="en">Water protection</name>
       </keyword>
       <keyword id="SLW-43" org-id="1047">
-        <name lang="fr">Gestion de substances</name>
         <name lang="it">Gestione di sostanze</name>
         <name lang="de">Stoffhaushalt</name>
         <name lang="en">Nutrient and pollutant flows</name>
+        <name lang="fr">Gestion de substances</name>
       </keyword>
       <keyword id="SLW-45" org-id="1047">
         <name lang="de">Lufthygiene</name>
@@ -79,22 +79,22 @@
         <name lang="it">Clima</name>
       </keyword>
       <keyword id="SLW-2108,ORG-1047" org-id="1047">
-        <name lang="it">Campicoltura</name>
         <name lang="de">Ackerbau</name>
         <name lang="en">Field crops</name>
         <name lang="fr">Grandes cultures</name>
+        <name lang="it">Campicoltura</name>
       </keyword>
       <keyword id="SLW-5" org-id="1047">
-        <name lang="it">Foraggicoltura</name>
-        <name lang="de">Futterbau</name>
         <name lang="en">Grassland</name>
         <name lang="fr">Herbages</name>
+        <name lang="it">Foraggicoltura</name>
+        <name lang="de">Futterbau</name>
       </keyword>
       <keyword id="SLW-16" org-id="1047">
+        <name lang="fr">Protection de l’environnement</name>
         <name lang="it">Protezione dell’ambiente</name>
         <name lang="de">Umweltschutz</name>
         <name lang="en">Environmental protection</name>
-        <name lang="fr">Protection de l’environnement</name>
       </keyword>
       <keyword id="SLW-28" org-id="1047">
         <name lang="de">Biodiversität</name>
@@ -115,10 +115,10 @@
         <name lang="it">Protezione del suolo</name>
       </keyword>
       <keyword id="SLW-42" org-id="1047">
+        <name lang="de">Gewässerschutz</name>
         <name lang="en">Water protection</name>
         <name lang="fr">Protection des eaux</name>
         <name lang="it">Protezione delle acque</name>
-        <name lang="de">Gewässerschutz</name>
       </keyword>
       <keyword id="SLW-43" org-id="1047">
         <name lang="de">Stoffhaushalt</name>
@@ -140,11 +140,11 @@
       </keyword>
     </keywords>
     <department id="701">
-      <name lang="it">Dipartimento federale dell'economia, della formazione e della ricerca</name>
       <name lang="rm">Departament federal d’economia, furmaziun e retschertga</name>
       <name lang="de">Eidgenössisches Departement für Wirtschaft, Bildung und Forschung</name>
       <name lang="en">Federal Department of Economic Affairs, Education and Research</name>
       <name lang="fr">Département fédéral de l'économie, de la formation et de la recherche</name>
+      <name lang="it">Dipartimento federale dell'economia, della formazione e della ricerca</name>
       <www lang="de">https://www.wbf.admin.ch</www>
       <www lang="en">https://www.wbf.admin.ch/en</www>
       <www lang="fr">https://www.wbf.admin.ch/fr</www>
@@ -174,11 +174,11 @@
     </content>
     <topics>
       <topic id="8">
+        <name lang="it">Formazione, ricerca &amp; innovazione</name>
+        <name lang="rm">Furmaziun, retschertga &amp; innovaziun</name>
         <name lang="de">Bildung, Forschung &amp; Innovation</name>
         <name lang="en">Education, Research &amp; Innovation</name>
         <name lang="fr">Formation, recherche &amp; innovation</name>
-        <name lang="it">Formazione, ricerca &amp; innovazione</name>
-        <name lang="rm">Furmaziun, retschertga &amp; innovaziun</name>
       </topic>
       <topic id="234">
         <name lang="de">Pflanzenbau</name>
@@ -188,25 +188,25 @@
         <name lang="rm">Planticultura</name>
       </topic>
       <topic id="38">
-        <name lang="it">Agricoltura</name>
-        <name lang="rm">Agricultura</name>
         <name lang="de">Landwirtschaft</name>
         <name lang="en">Agriculture</name>
         <name lang="fr">Agriculture</name>
+        <name lang="it">Agricoltura</name>
+        <name lang="rm">Agricultura</name>
       </topic>
       <topic id="633">
-        <name lang="it">Politiche agricole</name>
         <name lang="rm">Politica agrara</name>
         <name lang="de">Agrarpolitik</name>
         <name lang="en">Agricultural policy</name>
         <name lang="fr">Politique agricole</name>
+        <name lang="it">Politiche agricole</name>
       </topic>
       <topic id="630">
+        <name lang="it">Campicoltura</name>
+        <name lang="rm">Cultivaziun dad ers</name>
         <name lang="de">Ackerbau</name>
         <name lang="en">Arable farming</name>
         <name lang="fr">Grandes cultures</name>
-        <name lang="it">Campicoltura</name>
-        <name lang="rm">Cultivaziun dad ers</name>
       </topic>
       <topic id="243">
         <name lang="de">Landschaft &amp; Biodiversität</name>
@@ -216,53 +216,53 @@
         <name lang="rm">Cuntrada e biodiversitad</name>
       </topic>
       <topic id="616">
+        <name lang="fr">Protection de l’environnement</name>
         <name lang="it">Protezione dell’ambiente</name>
         <name lang="rm">Protecziun da l'ambient</name>
         <name lang="de">Umweltschutz</name>
         <name lang="en">Environmental protection</name>
-        <name lang="fr">Protection de l’environnement</name>
       </topic>
       <topic id="46">
-        <name lang="fr">Développement durable</name>
-        <name lang="it">Sviluppo sostenibile</name>
         <name lang="rm">Svilup persistent</name>
         <name lang="de">Nachhaltige Entwicklung</name>
         <name lang="en">Sustainable development</name>
+        <name lang="fr">Développement durable</name>
+        <name lang="it">Sviluppo sostenibile</name>
       </topic>
       <topic id="609">
-        <name lang="de">Luft</name>
-        <name lang="en">Air</name>
         <name lang="fr">Air</name>
         <name lang="it">Atmosfera</name>
         <name lang="rm">Aria</name>
+        <name lang="de">Luft</name>
+        <name lang="en">Air</name>
       </topic>
       <topic id="607">
+        <name lang="it">Protezione del paesaggio</name>
+        <name lang="rm">Protecziun da la cuntrada</name>
         <name lang="de">Landschaftsschutz</name>
         <name lang="en">Landscape conservation</name>
         <name lang="fr">Protection du paysage</name>
-        <name lang="it">Protezione del paesaggio</name>
-        <name lang="rm">Protecziun da la cuntrada</name>
       </topic>
       <topic id="244">
+        <name lang="en">Climate</name>
         <name lang="fr">Climat</name>
         <name lang="it">Clima</name>
         <name lang="rm">Clima</name>
         <name lang="de">Klima</name>
-        <name lang="en">Climate</name>
       </topic>
       <topic id="9">
+        <name lang="en">Science</name>
+        <name lang="fr">Science</name>
         <name lang="it">Scienza</name>
         <name lang="rm">Scienza</name>
         <name lang="de">Wissenschaft</name>
-        <name lang="en">Science</name>
-        <name lang="fr">Science</name>
       </topic>
       <topic id="21">
+        <name lang="de">Umwelt &amp; Natur</name>
         <name lang="en">Environment &amp; Nature</name>
         <name lang="fr">Environnement et nature</name>
         <name lang="it">Ambiente e natura</name>
         <name lang="rm">Ambient e natira</name>
-        <name lang="de">Umwelt &amp; Natur</name>
       </topic>
       <topic id="112">
         <name lang="de">Umwelt</name>
@@ -271,10 +271,10 @@
         <name lang="it">Ambiente</name>
       </topic>
       <topic id="108">
-        <name lang="it">Agricultura</name>
         <name lang="de">Landwirtschaft</name>
         <name lang="en">Agriculture</name>
         <name lang="fr">Agriculture</name>
+        <name lang="it">Agricultura</name>
       </topic>
     </topics>
     <offers/>

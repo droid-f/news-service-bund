@@ -6,11 +6,11 @@
     <pubdate>2026-09-17</pubdate>
     <originator id="808" department-msg="no" lead="yes" topnews="no">
       <department-id>801</department-id>
-      <name lang="de">Bundesamt für Energie</name>
-      <name lang="en">Swiss Federal Office of Energy</name>
       <name lang="fr">Office fédéral de l'énergie</name>
       <name lang="it">Ufficio federale dell'energia</name>
       <name lang="rm">Uffizi federal d'energia</name>
+      <name lang="de">Bundesamt für Energie</name>
+      <name lang="en">Swiss Federal Office of Energy</name>
       <www lang="de">https://www.bfe.admin.ch</www>
       <www lang="en">https://www.bfe.admin.ch/en</www>
       <www lang="fr">https://www.bfe.admin.ch/fr</www>
@@ -36,30 +36,6 @@
         <name lang="it">Energia nucleare: Gestione delle scorie</name>
       </keyword>
       <keyword id="SLW-830" org-id="808">
-        <name lang="it">NAGRA (Società cooperativa nazionale per l'immagazzinamento di scorie radioattive)</name>
-        <name lang="de">NAGRA (Nationale Genossenschaft zur Lagerung von radioaktiven Abfällen)</name>
-        <name lang="en">NAGRA (Nationale Genossenschaft zur Lagerung von radioaktiven Abfällen)</name>
-        <name lang="fr">NAGRA (Société coopérative nationale pour l’entreposage des déchets radioactifs)</name>
-      </keyword>
-      <keyword id="21780" org-id="808">
-        <name lang="de">Schweiz und Europa</name>
-        <name lang="en">Schweiz und Europa</name>
-        <name lang="fr">Schweiz und Europa</name>
-        <name lang="it">Schweiz und Europa</name>
-      </keyword>
-      <keyword id="SLW-610" org-id="808">
-        <name lang="de">Kernenergie</name>
-        <name lang="en">Nuclear energy</name>
-        <name lang="fr">Energie nucléaire</name>
-        <name lang="it">Energia nucleare</name>
-      </keyword>
-      <keyword id="SLW-611" org-id="808">
-        <name lang="de">Kernenergie: Entsorgung</name>
-        <name lang="en">Nuclear energy: Waste disposal</name>
-        <name lang="fr">Energie nucléaire: Gestion des déchets</name>
-        <name lang="it">Energia nucleare: Gestione delle scorie</name>
-      </keyword>
-      <keyword id="SLW-830" org-id="808">
         <name lang="de">NAGRA (Nationale Genossenschaft zur Lagerung von radioaktiven Abfällen)</name>
         <name lang="en">NAGRA (Nationale Genossenschaft zur Lagerung von radioaktiven Abfällen)</name>
         <name lang="fr">NAGRA (Société coopérative nationale pour l’entreposage des déchets radioactifs)</name>
@@ -72,10 +48,34 @@
         <name lang="en">Schweiz und Europa</name>
       </keyword>
       <keyword id="SLW-610" org-id="808">
-        <name lang="it">Energia nucleare</name>
         <name lang="de">Kernenergie</name>
         <name lang="en">Nuclear energy</name>
         <name lang="fr">Energie nucléaire</name>
+        <name lang="it">Energia nucleare</name>
+      </keyword>
+      <keyword id="SLW-611" org-id="808">
+        <name lang="it">Energia nucleare: Gestione delle scorie</name>
+        <name lang="de">Kernenergie: Entsorgung</name>
+        <name lang="en">Nuclear energy: Waste disposal</name>
+        <name lang="fr">Energie nucléaire: Gestion des déchets</name>
+      </keyword>
+      <keyword id="SLW-830" org-id="808">
+        <name lang="en">NAGRA (Nationale Genossenschaft zur Lagerung von radioaktiven Abfällen)</name>
+        <name lang="fr">NAGRA (Société coopérative nationale pour l’entreposage des déchets radioactifs)</name>
+        <name lang="it">NAGRA (Società cooperativa nazionale per l'immagazzinamento di scorie radioattive)</name>
+        <name lang="de">NAGRA (Nationale Genossenschaft zur Lagerung von radioaktiven Abfällen)</name>
+      </keyword>
+      <keyword id="21780" org-id="808">
+        <name lang="en">Schweiz und Europa</name>
+        <name lang="fr">Schweiz und Europa</name>
+        <name lang="it">Schweiz und Europa</name>
+        <name lang="de">Schweiz und Europa</name>
+      </keyword>
+      <keyword id="SLW-610" org-id="808">
+        <name lang="en">Nuclear energy</name>
+        <name lang="fr">Energie nucléaire</name>
+        <name lang="it">Energia nucleare</name>
+        <name lang="de">Kernenergie</name>
       </keyword>
       <keyword id="SLW-611" org-id="808">
         <name lang="de">Kernenergie: Entsorgung</name>
@@ -84,10 +84,10 @@
         <name lang="it">Energia nucleare: Gestione delle scorie</name>
       </keyword>
       <keyword id="SLW-830" org-id="808">
-        <name lang="de">NAGRA (Nationale Genossenschaft zur Lagerung von radioaktiven Abfällen)</name>
         <name lang="en">NAGRA (Nationale Genossenschaft zur Lagerung von radioaktiven Abfällen)</name>
         <name lang="fr">NAGRA (Société coopérative nationale pour l’entreposage des déchets radioactifs)</name>
         <name lang="it">NAGRA (Società cooperativa nazionale per l'immagazzinamento di scorie radioattive)</name>
+        <name lang="de">NAGRA (Nationale Genossenschaft zur Lagerung von radioaktiven Abfällen)</name>
       </keyword>
     </keywords>
     <department id="801">
@@ -133,32 +133,32 @@
     </content>
     <topics>
       <topic id="468">
-        <name lang="de">Kernenergie</name>
         <name lang="en">Nuclear power</name>
         <name lang="fr">Énergie nucléaire</name>
         <name lang="it">Energia nucleare</name>
         <name lang="rm">Energia nucleara</name>
+        <name lang="de">Kernenergie</name>
       </topic>
       <topic id="465">
-        <name lang="en">Radioactive waste</name>
-        <name lang="fr">Déchets radioactifs</name>
         <name lang="it">Scorie radioattive</name>
         <name lang="rm">Rument radioactiv</name>
         <name lang="de">radioaktive Abfälle</name>
+        <name lang="en">Radioactive waste</name>
+        <name lang="fr">Déchets radioactifs</name>
       </topic>
       <topic id="34">
-        <name lang="de">Schweiz und Europa</name>
-        <name lang="en">Switzerland and Europe </name>
         <name lang="fr">Suisse et Europe </name>
         <name lang="it">Svizzera e Europa</name>
         <name lang="rm">La Svizra e l'Europa </name>
+        <name lang="de">Schweiz und Europa</name>
+        <name lang="en">Switzerland and Europe </name>
       </topic>
       <topic id="11">
+        <name lang="rm">Energia</name>
         <name lang="de">Energie</name>
         <name lang="en">Energy</name>
         <name lang="fr">Énergie</name>
         <name lang="it">Energia</name>
-        <name lang="rm">Energia</name>
       </topic>
     </topics>
     <offers/>

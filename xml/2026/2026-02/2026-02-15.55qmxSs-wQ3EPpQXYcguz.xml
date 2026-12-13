@@ -6,11 +6,11 @@
     <pubdate>2026-02-15</pubdate>
     <originator id="401" department-msg="no" lead="yes" topnews="no">
       <department-id>401</department-id>
+      <name lang="rm">Departament federal de giustia e polizia</name>
       <name lang="de">Eidgenössisches Justiz- und Polizeidepartement</name>
       <name lang="en">Federal Department of Justice and Police</name>
       <name lang="fr">Département fédéral de justice et police</name>
       <name lang="it">Dipartimento federale di giustizia e polizia</name>
-      <name lang="rm">Departament federal de giustia e polizia</name>
       <www lang="de">https://www.ejpd.admin.ch</www>
       <www lang="en">https://www.ejpd.admin.ch/en</www>
       <www lang="fr">https://www.ejpd.admin.ch/fr</www>
@@ -54,28 +54,28 @@
         <name lang="it">Polizia</name>
       </keyword>
       <keyword id="SLW-123" org-id="401">
+        <name lang="de">Zusammenarbeit</name>
         <name lang="en">Cooperation</name>
         <name lang="fr">Coopération</name>
         <name lang="it">Cooperazione</name>
-        <name lang="de">Zusammenarbeit</name>
       </keyword>
       <keyword id="SLW-100" org-id="401">
+        <name lang="it">Politica di sicurezza</name>
         <name lang="de">Sicherheitspolitik</name>
         <name lang="en">Security policy</name>
         <name lang="fr">Politique de sécurité</name>
-        <name lang="it">Politica di sicurezza</name>
       </keyword>
       <keyword id="SLW-78" org-id="401">
-        <name lang="de">Polizei</name>
         <name lang="en">Police</name>
         <name lang="fr">Police</name>
         <name lang="it">Polizia</name>
+        <name lang="de">Polizei</name>
       </keyword>
       <keyword id="SLW-123" org-id="401">
-        <name lang="fr">Coopération</name>
-        <name lang="it">Cooperazione</name>
         <name lang="de">Zusammenarbeit</name>
         <name lang="en">Cooperation</name>
+        <name lang="fr">Coopération</name>
+        <name lang="it">Cooperazione</name>
       </keyword>
     </keywords>
     <content lang="it">
@@ -104,11 +104,11 @@
     </content>
     <topics>
       <topic id="40">
-        <name lang="rm">Segirezza</name>
         <name lang="de">Sicherheit</name>
         <name lang="en">Security</name>
         <name lang="fr">Sécurité</name>
         <name lang="it">Sicurezza</name>
+        <name lang="rm">Segirezza</name>
       </topic>
     </topics>
     <offers/>
