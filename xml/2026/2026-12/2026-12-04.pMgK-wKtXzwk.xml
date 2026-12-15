@@ -16,11 +16,11 @@
       <www lang="de">http://www.vbs.admin.ch</www>
       <www lang="en">https://www.vbs.admin.ch/en</www>
       <www lang="fr">http://www.vbs.admin.ch/fr</www>
-      <email lang="de">kommunikation@gs-vbs.admin.ch</email>
-      <email lang="en">kommunikation@gs-vbs.admin.ch</email>
       <email lang="fr">kommunikation@gs-vbs.admin.ch</email>
       <email lang="it">kommunikation@gs-vbs.admin.ch</email>
       <email lang="rm">kommunikation@gs-vbs.admin.ch</email>
+      <email lang="de">kommunikation@gs-vbs.admin.ch</email>
+      <email lang="en">kommunikation@gs-vbs.admin.ch</email>
     </originator>
     <originator id="1070" department-msg="no" lead="yes" topnews="no">
       <department-id>1070</department-id>
@@ -69,11 +69,11 @@
     </content>
     <topics>
       <topic id="244">
-        <name lang="en">Climate</name>
-        <name lang="fr">Climat</name>
         <name lang="it">Clima</name>
         <name lang="rm">Clima</name>
         <name lang="de">Klima</name>
+        <name lang="en">Climate</name>
+        <name lang="fr">Climat</name>
       </topic>
       <topic id="21">
         <name lang="it">Ambiente e natura</name>
@@ -90,11 +90,11 @@
         <name lang="rm">Segirezza</name>
       </topic>
       <topic id="10">
-        <name lang="de">Bundesrat</name>
         <name lang="en">Federal Council</name>
         <name lang="fr">Conseil fédéral</name>
         <name lang="it">Consiglio federale</name>
         <name lang="rm">Cussegl federal</name>
+        <name lang="de">Bundesrat</name>
       </topic>
     </topics>
     <offers/>

@@ -6,41 +6,41 @@
     <pubdate>2026-12-10</pubdate>
     <originator id="808" department-msg="no" lead="yes" topnews="no">
       <department-id>801</department-id>
-      <name lang="de">Bundesamt für Energie</name>
       <name lang="en">Swiss Federal Office of Energy</name>
       <name lang="fr">Office fédéral de l'énergie</name>
       <name lang="it">Ufficio federale dell'energia</name>
       <name lang="rm">Uffizi federal d'energia</name>
-      <www lang="fr">https://www.bfe.admin.ch/fr</www>
+      <name lang="de">Bundesamt für Energie</name>
       <www lang="it">https://www.bfe.admin.ch/it</www>
       <www lang="rm">https://www.bfe.admin.ch </www>
       <www lang="de">https://www.bfe.admin.ch</www>
       <www lang="en">https://www.bfe.admin.ch/en</www>
+      <www lang="fr">https://www.bfe.admin.ch/fr</www>
+      <email lang="rm">media@bfe.admin.ch</email>
       <email lang="de">media@bfe.admin.ch</email>
       <email lang="en">media@bfe.admin.ch</email>
       <email lang="fr">media@bfe.admin.ch</email>
       <email lang="it">media@bfe.admin.ch</email>
-      <email lang="rm">media@bfe.admin.ch</email>
     </originator>
     <keywords>
       <keyword id="TOP-11" org-id="808">
+        <name lang="de">Energie: Netze</name>
         <name lang="en">Energy: Grids</name>
         <name lang="fr">Energie: Réseaux</name>
         <name lang="it">Energie: Reti</name>
-        <name lang="de">Energie: Netze</name>
       </keyword>
       <keyword id="21780" org-id="808">
-        <name lang="fr">Schweiz und Europa</name>
-        <name lang="it">Schweiz und Europa</name>
         <name lang="de">Schweiz und Europa</name>
         <name lang="en">Schweiz und Europa</name>
+        <name lang="fr">Schweiz und Europa</name>
+        <name lang="it">Schweiz und Europa</name>
       </keyword>
       <keyword id="SLW-560" org-id="808">
-        <name lang="fr">International</name>
         <name lang="it">Internazionale</name>
         <name lang="rm">International</name>
         <name lang="de">International</name>
         <name lang="en">International</name>
+        <name lang="fr">International</name>
       </keyword>
       <keyword id="TOP-11" org-id="808">
         <name lang="de">Energie: Netze</name>
@@ -55,30 +55,30 @@
         <name lang="it">Schweiz und Europa</name>
       </keyword>
       <keyword id="SLW-560" org-id="808">
+        <name lang="rm">International</name>
         <name lang="de">International</name>
         <name lang="en">International</name>
         <name lang="fr">International</name>
         <name lang="it">Internazionale</name>
-        <name lang="rm">International</name>
       </keyword>
       <keyword id="TOP-11" org-id="808">
-        <name lang="it">Energie: Reti</name>
         <name lang="de">Energie: Netze</name>
         <name lang="en">Energy: Grids</name>
         <name lang="fr">Energie: Réseaux</name>
+        <name lang="it">Energie: Reti</name>
       </keyword>
       <keyword id="21780" org-id="808">
+        <name lang="it">Schweiz und Europa</name>
         <name lang="de">Schweiz und Europa</name>
         <name lang="en">Schweiz und Europa</name>
         <name lang="fr">Schweiz und Europa</name>
-        <name lang="it">Schweiz und Europa</name>
       </keyword>
       <keyword id="SLW-560" org-id="808">
-        <name lang="it">Internazionale</name>
-        <name lang="rm">International</name>
         <name lang="de">International</name>
         <name lang="en">International</name>
         <name lang="fr">International</name>
+        <name lang="it">Internazionale</name>
+        <name lang="rm">International</name>
       </keyword>
     </keywords>
     <department id="801">
@@ -124,24 +124,24 @@
     </content>
     <topics>
       <topic id="34">
+        <name lang="de">Schweiz und Europa</name>
+        <name lang="en">Switzerland and Europe </name>
         <name lang="fr">Suisse et Europe </name>
         <name lang="it">Svizzera e Europa</name>
         <name lang="rm">La Svizra e l'Europa </name>
-        <name lang="de">Schweiz und Europa</name>
-        <name lang="en">Switzerland and Europe </name>
       </topic>
       <topic id="11">
+        <name lang="en">Energy</name>
         <name lang="fr">Énergie</name>
         <name lang="it">Energia</name>
         <name lang="rm">Energia</name>
         <name lang="de">Energie</name>
-        <name lang="en">Energy</name>
       </topic>
       <topic id="123">
-        <name lang="de">Energie</name>
         <name lang="en">Energy</name>
         <name lang="fr">Énergie</name>
         <name lang="it">Energia</name>
+        <name lang="de">Energie</name>
       </topic>
     </topics>
     <offers/>

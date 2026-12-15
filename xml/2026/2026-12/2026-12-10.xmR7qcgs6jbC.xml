@@ -6,11 +6,11 @@
     <pubdate>2026-12-10</pubdate>
     <originator id="811" department-msg="no" lead="yes" topnews="no">
       <department-id>801</department-id>
-      <name lang="rm">Uffizi federal d'ambient</name>
       <name lang="de">Bundesamt für Umwelt</name>
       <name lang="en">Federal Office for the Environment</name>
       <name lang="fr">Office fédéral de l'environnement</name>
       <name lang="it">Ufficio federale dell'ambiente</name>
+      <name lang="rm">Uffizi federal d'ambient</name>
       <www lang="de">https://www.bafu.admin.ch</www>
       <www lang="en">https://www.bafu.admin.ch/en</www>
       <www lang="fr">https://www.bafu.admin.ch/fr</www>
@@ -24,16 +24,16 @@
     </originator>
     <keywords>
       <keyword id="SLW-173" org-id="811">
-        <name lang="fr">Page d'accueil OFEV</name>
         <name lang="it">Pagina iniziale UFAM</name>
         <name lang="de">Startseite BAFU</name>
         <name lang="en">Homepage FOEN</name>
+        <name lang="fr">Page d'accueil OFEV</name>
       </keyword>
       <keyword id="SLW-620" org-id="811">
-        <name lang="it">Clima</name>
-        <name lang="de">Klima</name>
         <name lang="en">Climate</name>
         <name lang="fr">Climat</name>
+        <name lang="it">Clima</name>
+        <name lang="de">Klima</name>
       </keyword>
       <keyword id="SLW-173" org-id="811">
         <name lang="de">Startseite BAFU</name>
@@ -54,10 +54,10 @@
         <name lang="it">Pagina iniziale UFAM</name>
       </keyword>
       <keyword id="SLW-620" org-id="811">
+        <name lang="en">Climate</name>
         <name lang="fr">Climat</name>
         <name lang="it">Clima</name>
         <name lang="de">Klima</name>
-        <name lang="en">Climate</name>
       </keyword>
     </keywords>
     <department id="801">
@@ -110,17 +110,17 @@
         <name lang="en">Climate</name>
       </topic>
       <topic id="21">
-        <name lang="rm">Ambient e natira</name>
         <name lang="de">Umwelt &amp; Natur</name>
         <name lang="en">Environment &amp; Nature</name>
         <name lang="fr">Environnement et nature</name>
         <name lang="it">Ambiente e natura</name>
+        <name lang="rm">Ambient e natira</name>
       </topic>
       <topic id="112">
+        <name lang="de">Umwelt</name>
         <name lang="en">Environment</name>
         <name lang="fr">Environnement</name>
         <name lang="it">Ambiente</name>
-        <name lang="de">Umwelt</name>
       </topic>
     </topics>
     <offers/>
