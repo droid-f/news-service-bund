@@ -11,30 +11,38 @@
       <name lang="fr">Office fédéral de la statistique</name>
       <name lang="it">Ufficio federale di statistica</name>
       <name lang="rm">Uffizi federal da statistica</name>
+      <www lang="it">https://www.bfs.admin.ch/it</www>
+      <www lang="rm">https://www.bfs.admin.ch/rm</www>
       <www lang="de">https://www.bfs.admin.ch</www>
       <www lang="en">https://www.bfs.admin.ch/en</www>
       <www lang="fr">https://www.bfs.admin.ch/fr</www>
-      <www lang="it">https://www.bfs.admin.ch/it</www>
-      <www lang="rm">https://www.bfs.admin.ch/rm</www>
+      <email lang="fr">media@bfs.admin.ch</email>
+      <email lang="it">media@bfs.admin.ch</email>
       <email lang="rm">media@bfs.admin.ch</email>
       <email lang="de">media@bfs.admin.ch</email>
       <email lang="en">media@bfs.admin.ch</email>
-      <email lang="fr">media@bfs.admin.ch</email>
-      <email lang="it">media@bfs.admin.ch</email>
     </originator>
     <keywords/>
     <department id="301">
-      <name lang="rm">Departament federal da l’intern</name>
       <name lang="de">Eidgenössisches Departement des Innern</name>
       <name lang="en">Federal Department of Home Affairs</name>
       <name lang="fr">Département fédéral de l'intérieur</name>
       <name lang="it">Dipartimento federale dell'interno</name>
+      <name lang="rm">Departament federal da l’intern</name>
+      <www lang="it">https://www.edi.admin.ch/it</www>
+      <www lang="rm">https://www.edi.admin.ch</www>
       <www lang="de">https://www.edi.admin.ch</www>
       <www lang="en">https://www.edi.admin.ch/en</www>
       <www lang="fr">https://www.edi.admin.ch/fr</www>
-      <www lang="it">https://www.edi.admin.ch/it</www>
-      <www lang="rm">https://www.edi.admin.ch</www>
     </department>
+    <content lang="en">
+      <city>Neuchâtel</city>
+      <title>New statistics on real estate transactions: Switzerland-wide figures on property transfers</title>
+      <lead>The Federal Statistical Office (FSO) is publishing the first results of its new Statistics on Real Estate Transactions (STATIM) today. The statistics provide comparable information on property transfers across Switzerland, creating a new dataset for analysing the country’s property markets. The STATIM statistics show the distribution of property transfers in Switzerland by transfer type (purchase, gift, exchange, inheritance), object type (various building classes in the Federal Register of Buildings and Dwellings (RBD) as well as units under condominium ownership for residential, commercial or other uses), and canton.</lead>
+      <text link="no">&lt;p&gt;The statistics are based on data from the cantonal land registers. The FSO collects the information as part of a comprehensive survey via the eGRIS technical infrastructure, which is operated by the Federal Office of Justice (FOJ) for the long-term preservation of land register data. Once a year, all land registry offices in the country generate a complete export of their main register and transmit it to the FOJ via the eGRIS electronic property information system for safekeeping in the Swiss Federal Archives. During the upload process, data for official statistics is selected using a filter specifically programmed for this purpose.&lt;/p&gt; &lt;p&gt;For statistical analysis, the transaction data is linked via the federal parcel identifier (E-GRID) or the parcel number to the RBD and to official cadastral surveying data. This enables aggregated statements about the properties concerned and their characteristics. Detailed results and further information on the methodology are available on the FSO website. For data protection reasons, the scope of the information published varies depending on the transfer type. The time series begins in 2017. In future, the results will be published annually.&lt;/p&gt; &lt;p&gt;At the end of the survey period in late April, some districts have not yet digitised all land register entries from the previous year. Updates to the RBD are also subject to a certain delay. As a result, the two data sources are not equally up to date at the time of analysis. The published results are consequently provisional and will be revised in subsequent publications if necessary.&lt;/p&gt; &lt;p&gt;This press release and further information on the topic can be found on the &lt;a href="https://statistik.admin.ch/en/news/2026-0647"&gt;FSO website&lt;/a&gt;.&lt;/p&gt;</text>
+      <contact>FSO, Prices Section Info IMPI +41 58 463 60 69 IMPI@bfs.admin.ch</contact>
+      <revisions/>
+    </content>
     <content lang="fr">
       <city>Neuchâtel</city>
       <title>Nouvelle statistique des transactions immobilières: chiffres relatifs aux transferts de propriété à l’échelle nationale</title>
@@ -51,14 +59,6 @@
       <contact>UST, sezione Prezzi Info IMPI +41 58 463 60 69 IMPI@bfs.admin.ch</contact>
       <revisions/>
     </content>
-    <content lang="en">
-      <city>Neuchâtel</city>
-      <title>New statistics on real estate transactions: Switzerland-wide figures on property transfers</title>
-      <lead>The Federal Statistical Office (FSO) is publishing the first results of its new Statistics on Real Estate Transactions (STATIM) today. The statistics provide comparable information on property transfers across Switzerland, creating a new dataset for analysing the country’s property markets. The STATIM statistics show the distribution of property transfers in Switzerland by transfer type (purchase, gift, exchange, inheritance), object type (various building classes in the Federal Register of Buildings and Dwellings (RBD) as well as units under condominium ownership for residential, commercial or other uses), and canton.</lead>
-      <text link="no">&lt;p&gt;The statistics are based on data from the cantonal land registers. The FSO collects the information as part of a comprehensive survey via the eGRIS technical infrastructure, which is operated by the Federal Office of Justice (FOJ) for the long-term preservation of land register data. Once a year, all land registry offices in the country generate a complete export of their main register and transmit it to the FOJ via the eGRIS electronic property information system for safekeeping in the Swiss Federal Archives. During the upload process, data for official statistics is selected using a filter specifically programmed for this purpose.&lt;/p&gt; &lt;p&gt;For statistical analysis, the transaction data is linked via the federal parcel identifier (E-GRID) or the parcel number to the RBD and to official cadastral surveying data. This enables aggregated statements about the properties concerned and their characteristics. Detailed results and further information on the methodology are available on the FSO website. For data protection reasons, the scope of the information published varies depending on the transfer type. The time series begins in 2017. In future, the results will be published annually.&lt;/p&gt; &lt;p&gt;At the end of the survey period in late April, some districts have not yet digitised all land register entries from the previous year. Updates to the RBD are also subject to a certain delay. As a result, the two data sources are not equally up to date at the time of analysis. The published results are consequently provisional and will be revised in subsequent publications if necessary.&lt;/p&gt; &lt;p&gt;This press release and further information on the topic can be found on the &lt;a href="https://statistik.admin.ch/en/news/2026-0647"&gt;FSO website&lt;/a&gt;.&lt;/p&gt;</text>
-      <contact>FSO, Prices Section Info IMPI +41 58 463 60 69 IMPI@bfs.admin.ch</contact>
-      <revisions/>
-    </content>
     <content lang="de">
       <city>Neuchâtel</city>
       <title>Neue Immobilien-Handänderungsstatistik: Schweizweite Zahlen zu Eigentumsübertragungen</title>
@@ -69,18 +69,18 @@
     </content>
     <topics>
       <topic id="481">
-        <name lang="de">Wohnen</name>
         <name lang="en">Housing</name>
         <name lang="fr">Logement</name>
         <name lang="it">Abitazione</name>
         <name lang="rm">Abitar</name>
+        <name lang="de">Wohnen</name>
       </topic>
       <topic id="37">
-        <name lang="it">Consumo</name>
         <name lang="rm">Consum</name>
         <name lang="de">Konsum</name>
         <name lang="en">Consumption</name>
         <name lang="fr">Consommation</name>
+        <name lang="it">Consumo</name>
       </topic>
       <topic id="119">
         <name lang="de">Gebäude und Grundstücke</name>
