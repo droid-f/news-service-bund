@@ -16,42 +16,24 @@
       <www lang="rm">https://www.blv.admin.ch</www>
       <www lang="de">https://www.blv.admin.ch</www>
       <www lang="en">https://www.blv.admin.ch/en</www>
+      <email lang="de">media@blv.admin.ch</email>
+      <email lang="en">media@blv.admin.ch</email>
       <email lang="fr">media@blv.admin.ch</email>
       <email lang="it">media@blv.admin.ch</email>
       <email lang="rm">media@blv.admin.ch</email>
-      <email lang="de">media@blv.admin.ch</email>
-      <email lang="en">media@blv.admin.ch</email>
     </originator>
     <keywords>
       <keyword id="SLW-0006" org-id="1079">
-        <name lang="de">Lebensmittel</name>
-        <name lang="en">Food</name>
         <name lang="fr">Denrées alimentaires</name>
         <name lang="it">Derrate alimentari</name>
+        <name lang="de">Lebensmittel</name>
+        <name lang="en">Food</name>
       </keyword>
       <keyword id="670" org-id="1079">
+        <name lang="de">Konsumentenschutz</name>
         <name lang="en">Consumer protection</name>
         <name lang="fr">Protection des consommateurs</name>
         <name lang="it">Protezione die consumatori</name>
-        <name lang="de">Konsumentenschutz</name>
-      </keyword>
-      <keyword id="667" org-id="1079">
-        <name lang="it">Nutrizione</name>
-        <name lang="de">Ernährung</name>
-        <name lang="en">Nutrition</name>
-        <name lang="fr">Nutrition</name>
-      </keyword>
-      <keyword id="SLW-0006" org-id="1079">
-        <name lang="de">Lebensmittel</name>
-        <name lang="en">Food</name>
-        <name lang="fr">Denrées alimentaires</name>
-        <name lang="it">Derrate alimentari</name>
-      </keyword>
-      <keyword id="670" org-id="1079">
-        <name lang="en">Consumer protection</name>
-        <name lang="fr">Protection des consommateurs</name>
-        <name lang="it">Protezione die consumatori</name>
-        <name lang="de">Konsumentenschutz</name>
       </keyword>
       <keyword id="667" org-id="1079">
         <name lang="de">Ernährung</name>
@@ -60,10 +42,28 @@
         <name lang="it">Nutrizione</name>
       </keyword>
       <keyword id="SLW-0006" org-id="1079">
-        <name lang="it">Derrate alimentari</name>
         <name lang="de">Lebensmittel</name>
         <name lang="en">Food</name>
         <name lang="fr">Denrées alimentaires</name>
+        <name lang="it">Derrate alimentari</name>
+      </keyword>
+      <keyword id="670" org-id="1079">
+        <name lang="de">Konsumentenschutz</name>
+        <name lang="en">Consumer protection</name>
+        <name lang="fr">Protection des consommateurs</name>
+        <name lang="it">Protezione die consumatori</name>
+      </keyword>
+      <keyword id="667" org-id="1079">
+        <name lang="de">Ernährung</name>
+        <name lang="en">Nutrition</name>
+        <name lang="fr">Nutrition</name>
+        <name lang="it">Nutrizione</name>
+      </keyword>
+      <keyword id="SLW-0006" org-id="1079">
+        <name lang="de">Lebensmittel</name>
+        <name lang="en">Food</name>
+        <name lang="fr">Denrées alimentaires</name>
+        <name lang="it">Derrate alimentari</name>
       </keyword>
       <keyword id="670" org-id="1079">
         <name lang="de">Konsumentenschutz</name>
@@ -116,11 +116,11 @@
     </content>
     <topics>
       <topic id="246">
+        <name lang="de">Sicherheit &amp; Qualität in der Lebensmittelkette</name>
+        <name lang="en">Safety &amp; quality in the food chain</name>
         <name lang="fr">Sécurité et qualité dans la chaîne alimentaire</name>
         <name lang="it">Sicurezza e qualità nella filiera agroalimentare</name>
         <name lang="rm">Segirezza e qualitad en la chadaina da victualias</name>
-        <name lang="de">Sicherheit &amp; Qualität in der Lebensmittelkette</name>
-        <name lang="en">Safety &amp; quality in the food chain</name>
       </topic>
       <topic id="235">
         <name lang="de">Pflanzliche Lebensmittel</name>
@@ -144,18 +144,18 @@
         <name lang="rm">Protecziun da las consumentas e dals consuments</name>
       </topic>
       <topic id="245">
-        <name lang="it">Alimentazione</name>
-        <name lang="rm">Nutriment</name>
         <name lang="de">Ernährung</name>
         <name lang="en">Foodstuffs</name>
         <name lang="fr">Alimentation</name>
+        <name lang="it">Alimentazione</name>
+        <name lang="rm">Nutriment</name>
       </topic>
       <topic id="37">
+        <name lang="de">Konsum</name>
         <name lang="en">Consumption</name>
         <name lang="fr">Consommation</name>
         <name lang="it">Consumo</name>
         <name lang="rm">Consum</name>
-        <name lang="de">Konsum</name>
       </topic>
     </topics>
     <offers/>
