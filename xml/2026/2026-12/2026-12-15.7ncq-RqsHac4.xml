@@ -11,11 +11,11 @@
       <name lang="fr">Office fédéral de la statistique</name>
       <name lang="it">Ufficio federale di statistica</name>
       <name lang="rm">Uffizi federal da statistica</name>
+      <www lang="it">https://www.bfs.admin.ch/it</www>
+      <www lang="rm">https://www.bfs.admin.ch/rm</www>
       <www lang="de">https://www.bfs.admin.ch</www>
       <www lang="en">https://www.bfs.admin.ch/en</www>
       <www lang="fr">https://www.bfs.admin.ch/fr</www>
-      <www lang="it">https://www.bfs.admin.ch/it</www>
-      <www lang="rm">https://www.bfs.admin.ch/rm</www>
       <email lang="de">media@bfs.admin.ch</email>
       <email lang="en">media@bfs.admin.ch</email>
       <email lang="fr">media@bfs.admin.ch</email>
@@ -24,16 +24,16 @@
     </originator>
     <keywords/>
     <department id="301">
-      <name lang="de">Eidgenössisches Departement des Innern</name>
       <name lang="en">Federal Department of Home Affairs</name>
       <name lang="fr">Département fédéral de l'intérieur</name>
       <name lang="it">Dipartimento federale dell'interno</name>
       <name lang="rm">Departament federal da l’intern</name>
-      <www lang="rm">https://www.edi.admin.ch</www>
+      <name lang="de">Eidgenössisches Departement des Innern</name>
       <www lang="de">https://www.edi.admin.ch</www>
       <www lang="en">https://www.edi.admin.ch/en</www>
       <www lang="fr">https://www.edi.admin.ch/fr</www>
       <www lang="it">https://www.edi.admin.ch/it</www>
+      <www lang="rm">https://www.edi.admin.ch</www>
     </department>
     <content lang="it">
       <city>Neuchâtel</city>
@@ -43,20 +43,20 @@
       <contact>UST, Sezione Prezzi Info PPI +41 58 463 66 06 PPI@bfs.admin.ch</contact>
       <revisions/>
     </content>
-    <content lang="fr">
-      <city>Neuchâtel</city>
-      <title>L’indice des prix à la production et à l’importation a augmenté de 0,4% en novembre</title>
-      <lead>En novembre 2026, l’indice des prix à la production et à l’importation a progressé de 0,4% par rapport au mois précédent pour se situer à 102,0 points (décembre 2025 = 100). Les prix ont augmenté avant tout pour les produits pharmaceutiques et les produits chimiques. Les produits pétroliers et les hydrocarbures ont en revanche baissé. Par rapport à novembre 2025, le niveau des prix de l’offre totale des produits indigènes et des produits importés a augmenté de 1,8%. Ces chiffres ont été établis par l’Office fédéral de la statistique (OFS).</lead>
-      <text link="no">&lt;p&gt;L’augmentation de l’&lt;strong&gt;indice des prix à la production&lt;/strong&gt; par rapport au mois précédent s’explique avant tout par le renchérissement des produits pharmaceutiques, des produits organiques de l’industrie chimique, et des autres produits chimiques. Les produits pétroliers ainsi que les métaux et produits semi-finis en métaux ont en revanche baissé.&lt;/p&gt; &lt;p&gt;Dans l’&lt;strong&gt;indice des prix à l’importation&lt;/strong&gt;, on a observé des baisses de prix, par rapport à octobre 2026, en particulier pour les hydrocarbures et les produits pétroliers. Les légumes, melons et pommes de terre, les ordinateurs ainsi que les métaux et produits semi-finis en métaux ont également connu des baisses de prix. Les prix des produits chimiques et des produits pharmaceutiques de base ont par contre augmenté.&lt;/p&gt; &lt;p&gt;Vous trouverez ce communiqué de presse et d'autres informations sur ce thème sur le &lt;a href="https://statistique.admin.ch/fr/news/2026-0258"&gt;site web de l'OFS&lt;/a&gt;.&lt;/p&gt;</text>
-      <contact>OFS, section Prix Info PPI +41 58 463 66 06 PPI@bfs.admin.ch</contact>
-      <revisions/>
-    </content>
     <content lang="de">
       <city>Neuchâtel</city>
       <title>Produzenten- und Importpreisindex steigt im November um 0,4%</title>
       <lead>Der Gesamtindex der Produzenten- und Importpreise erhöhte sich im November 2026 gegenüber dem Vormonat um 0,4% und erreichte den Stand von 102,0 Punkten (Dezember 2025 = 100). Steigende Preise zeigten insbesondere pharmazeutische Produkte und chemische Produkte. Billiger wurden hingegen Mineralölprodukte sowie Erdöl und Erdgas. Im Vergleich zum November 2025 stieg das Preisniveau des Gesamtangebots von Inland- und Importprodukten um 1,8%. Dies geht aus den Zahlen des Bundesamtes für Statistik (BFS) hervor.</lead>
       <text link="no">&lt;p&gt;Für den Anstieg des &lt;strong&gt;Produzentenpreisindexes&lt;/strong&gt; gegenüber dem Vormonat waren vor allem die höheren Preise für pharmazeutische Produkte, organische Produkte der chemischen Industrie sowie sonstige chemische Produkte verantwortlich. Günstiger wurden hingegen Mineralölprodukte sowie Metalle und Metallhalbzeug.&lt;/p&gt; &lt;p&gt;Im &lt;strong&gt;Importpreisindex&lt;/strong&gt; wurden tiefere Preise gegenüber dem Oktober 2026 insbesondere für Erdöl und Erdgas sowie für Mineralölprodukte registriert. Auch Gemüse, Melonen und Kartoffeln sowie Computer, Metalle und Metallhalbzeug verbilligten sich. Teurer wurden dagegen chemische Produkte und pharmazeutische Grundstoffe.&lt;/p&gt; &lt;p&gt;Diese Medienmitteilung und weitere Informationen zum Thema finden Sie auf der &lt;a href="https://statistik.admin.ch/de/news/2026-0258"&gt;Website des BFS&lt;/a&gt;.&lt;/p&gt;</text>
       <contact>BFS, Sektion Preise Info PPI +41 58 463 66 06 PPI@bfs.admin.ch</contact>
+      <revisions/>
+    </content>
+    <content lang="fr">
+      <city>Neuchâtel</city>
+      <title>L’indice des prix à la production et à l’importation a augmenté de 0,4% en novembre</title>
+      <lead>En novembre 2026, l’indice des prix à la production et à l’importation a progressé de 0,4% par rapport au mois précédent pour se situer à 102,0 points (décembre 2025 = 100). Les prix ont augmenté avant tout pour les produits pharmaceutiques et les produits chimiques. Les produits pétroliers et les hydrocarbures ont en revanche baissé. Par rapport à novembre 2025, le niveau des prix de l’offre totale des produits indigènes et des produits importés a augmenté de 1,8%. Ces chiffres ont été établis par l’Office fédéral de la statistique (OFS).</lead>
+      <text link="no">&lt;p&gt;L’augmentation de l’&lt;strong&gt;indice des prix à la production&lt;/strong&gt; par rapport au mois précédent s’explique avant tout par le renchérissement des produits pharmaceutiques, des produits organiques de l’industrie chimique, et des autres produits chimiques. Les produits pétroliers ainsi que les métaux et produits semi-finis en métaux ont en revanche baissé.&lt;/p&gt; &lt;p&gt;Dans l’&lt;strong&gt;indice des prix à l’importation&lt;/strong&gt;, on a observé des baisses de prix, par rapport à octobre 2026, en particulier pour les hydrocarbures et les produits pétroliers. Les légumes, melons et pommes de terre, les ordinateurs ainsi que les métaux et produits semi-finis en métaux ont également connu des baisses de prix. Les prix des produits chimiques et des produits pharmaceutiques de base ont par contre augmenté.&lt;/p&gt; &lt;p&gt;Vous trouverez ce communiqué de presse et d'autres informations sur ce thème sur le &lt;a href="https://statistique.admin.ch/fr/news/2026-0258"&gt;site web de l'OFS&lt;/a&gt;.&lt;/p&gt;</text>
+      <contact>OFS, section Prix Info PPI +41 58 463 66 06 PPI@bfs.admin.ch</contact>
       <revisions/>
     </content>
     <content lang="en">
@@ -69,18 +69,18 @@
     </content>
     <topics>
       <topic id="645">
+        <name lang="it">Congiuntura</name>
+        <name lang="rm">Conjunctura</name>
         <name lang="de">Konjunktur</name>
         <name lang="en">Short Term Economic Analyses</name>
         <name lang="fr">Conjoncture</name>
-        <name lang="it">Congiuntura</name>
-        <name lang="rm">Conjunctura</name>
       </topic>
       <topic id="43">
+        <name lang="rm">Savida e statistica</name>
         <name lang="de">Wissen &amp; Statistik</name>
         <name lang="en">Knowledge &amp; Statistics</name>
         <name lang="fr">Connaissances et statistiques</name>
         <name lang="it">Conoscenze e statistiche</name>
-        <name lang="rm">Savida e statistica</name>
       </topic>
     </topics>
     <offers/>
