@@ -11,11 +11,11 @@
       <name lang="fr">Office fédéral de l'environnement</name>
       <name lang="it">Ufficio federale dell'ambiente</name>
       <name lang="rm">Uffizi federal d'ambient</name>
+      <www lang="rm">https://www.bafu.admin.ch</www>
       <www lang="de">https://www.bafu.admin.ch</www>
       <www lang="en">https://www.bafu.admin.ch/en</www>
       <www lang="fr">https://www.bafu.admin.ch/fr</www>
       <www lang="it">https://www.bafu.admin.ch/it</www>
-      <www lang="rm">https://www.bafu.admin.ch</www>
       <email lang="de">medien@bafu.admin.ch</email>
       <email lang="en">medien@bafu.admin.ch</email>
       <email lang="fr">medien@bafu.admin.ch</email>
@@ -24,47 +24,47 @@
     </originator>
     <originator id="801" department-msg="no" lead="no" topnews="no">
       <department-id>801</department-id>
+      <name lang="rm">Departament federal per ambient, traffic, energia e communicaziun</name>
+      <name lang="de">Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation</name>
       <name lang="en">Federal Department of the Environment, Transport, Energy and Communications</name>
       <name lang="fr">Département fédéral de l'environnement, des transports, de l'énergie et de la communication</name>
       <name lang="it">Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni</name>
-      <name lang="rm">Departament federal per ambient, traffic, energia e communicaziun</name>
-      <name lang="de">Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation</name>
+      <www lang="de">https://www.uvek.admin.ch</www>
       <www lang="en">https://www.uvek.admin.ch/en</www>
       <www lang="fr">https://www.uvek.admin.ch/fr</www>
       <www lang="it">https://www.uvek.admin.ch/it</www>
       <www lang="rm">https://www.uvek.admin.ch/rm</www>
-      <www lang="de">https://www.uvek.admin.ch</www>
-      <email lang="de">info@gs-uvek.admin.ch</email>
-      <email lang="en">info@gs-uvek.admin.ch</email>
       <email lang="fr">info@gs-uvek.admin.ch</email>
       <email lang="it">info@gs-uvek.admin.ch</email>
       <email lang="rm">info@gs-uvek.admin.ch</email>
+      <email lang="de">info@gs-uvek.admin.ch</email>
+      <email lang="en">info@gs-uvek.admin.ch</email>
     </originator>
     <originator id="1070" department-msg="no" lead="yes" topnews="no">
       <department-id>1070</department-id>
+      <www lang="fr">https://www.admin.ch/fr</www>
+      <www lang="it">https://www.admin.ch/it</www>
       <www lang="rm">https://www.admin.ch/rm</www>
       <www lang="de">https://www.admin.ch</www>
       <www lang="en">https://www.admin.ch/en</www>
-      <www lang="fr">https://www.admin.ch/fr</www>
-      <www lang="it">https://www.admin.ch/it</www>
     </originator>
     <originator id="201" department-msg="no" lead="no" topnews="no">
       <department-id>201</department-id>
-      <name lang="de">Eidgenössisches Departement für auswärtige Angelegenheiten</name>
-      <name lang="en">Federal Department of Foreign Affairs</name>
       <name lang="fr">Département fédéral des affaires étrangères</name>
       <name lang="it">Dipartimento federale degli affari esteri</name>
       <name lang="rm">Departament federal d’affars exteriurs</name>
-      <www lang="it">https://www.eda.admin.ch/it</www>
-      <www lang="rm">https://www.eda.admin.ch/de</www>
+      <name lang="de">Eidgenössisches Departement für auswärtige Angelegenheiten</name>
+      <name lang="en">Federal Department of Foreign Affairs</name>
       <www lang="de">https://www.eda.admin.ch</www>
       <www lang="en">https://www.eda.admin.ch/en</www>
       <www lang="fr">https://www.eda.admin.ch/fr</www>
+      <www lang="it">https://www.eda.admin.ch/it</www>
+      <www lang="rm">https://www.eda.admin.ch/de</www>
+      <email lang="it">kommunikation@eda.admin.ch</email>
       <email lang="rm">kommunikation@eda.admin.ch</email>
       <email lang="de">kommunikation@eda.admin.ch</email>
       <email lang="en">kommunikation@eda.admin.ch</email>
       <email lang="fr">kommunikation@eda.admin.ch</email>
-      <email lang="it">kommunikation@eda.admin.ch</email>
     </originator>
     <keywords/>
     <department id="801">
@@ -78,11 +78,11 @@
       <www lang="fr">https://www.uvek.admin.ch/fr</www>
       <www lang="it">https://www.uvek.admin.ch/it</www>
       <www lang="rm">https://www.uvek.admin.ch/rm</www>
-      <email lang="de">info@gs-uvek.admin.ch</email>
-      <email lang="en">info@gs-uvek.admin.ch</email>
       <email lang="fr">info@gs-uvek.admin.ch</email>
       <email lang="it">info@gs-uvek.admin.ch</email>
       <email lang="rm">info@gs-uvek.admin.ch</email>
+      <email lang="de">info@gs-uvek.admin.ch</email>
+      <email lang="en">info@gs-uvek.admin.ch</email>
     </department>
     <content lang="it">
       <city>Berna</city>
@@ -117,32 +117,32 @@
         <name lang="rm">Exteriur</name>
       </topic>
       <topic id="2">
-        <name lang="de">Finanzpolitik</name>
         <name lang="en">Financial policy</name>
         <name lang="fr">Politique budgétaire</name>
         <name lang="it">Politica finanziaria</name>
         <name lang="rm">Politica da finanzas</name>
+        <name lang="de">Finanzpolitik</name>
       </topic>
       <topic id="448">
+        <name lang="rm">Affars dal Cussegl federal</name>
         <name lang="de">Bundesratsgeschäfte</name>
         <name lang="en">Federal Council business</name>
         <name lang="fr">Affaires du Conseil fédéral</name>
         <name lang="it">Affari del Consiglio federale</name>
-        <name lang="rm">Affars dal Cussegl federal</name>
       </topic>
       <topic id="410">
+        <name lang="fr">Union européenne</name>
         <name lang="it">Unione europea</name>
         <name lang="rm">Uniun europeica</name>
         <name lang="de">Europäische Union</name>
         <name lang="en">European Union</name>
-        <name lang="fr">Union européenne</name>
       </topic>
       <topic id="47">
-        <name lang="de">Wirtschaft &amp; Finanzplatz</name>
-        <name lang="en">Economic &amp; Financial Centre</name>
         <name lang="fr">Économie et place financière</name>
         <name lang="it">Economia e piazza finanziaria</name>
         <name lang="rm">Economia e plazza da finanzas</name>
+        <name lang="de">Wirtschaft &amp; Finanzplatz</name>
+        <name lang="en">Economic &amp; Financial Centre</name>
       </topic>
       <topic id="21">
         <name lang="de">Umwelt &amp; Natur</name>
@@ -152,11 +152,11 @@
         <name lang="rm">Ambient e natira</name>
       </topic>
       <topic id="10">
+        <name lang="it">Consiglio federale</name>
         <name lang="rm">Cussegl federal</name>
         <name lang="de">Bundesrat</name>
         <name lang="en">Federal Council</name>
         <name lang="fr">Conseil fédéral</name>
-        <name lang="it">Consiglio federale</name>
       </topic>
     </topics>
     <offers/>

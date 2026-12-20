@@ -6,39 +6,39 @@
     <pubdate>2026-01-28</pubdate>
     <originator id="401" department-msg="no" lead="no" topnews="no">
       <department-id>401</department-id>
+      <name lang="rm">Departament federal de giustia e polizia</name>
       <name lang="de">Eidgenössisches Justiz- und Polizeidepartement</name>
       <name lang="en">Federal Department of Justice and Police</name>
       <name lang="fr">Département fédéral de justice et police</name>
       <name lang="it">Dipartimento federale di giustizia e polizia</name>
-      <name lang="rm">Departament federal de giustia e polizia</name>
       <www lang="de">https://www.ejpd.admin.ch</www>
       <www lang="en">https://www.ejpd.admin.ch/en</www>
       <www lang="fr">https://www.ejpd.admin.ch/fr</www>
       <www lang="it">https://www.ejpd.admin.ch/it</www>
       <www lang="rm">https://www.ejpd.admin.ch</www>
-      <email lang="rm">info@gs-ejpd.admin.ch</email>
       <email lang="de">info@gs-ejpd.admin.ch</email>
       <email lang="en">info@gs-ejpd.admin.ch</email>
       <email lang="fr">info@gs-ejpd.admin.ch</email>
       <email lang="it">info@gs-ejpd.admin.ch</email>
+      <email lang="rm">info@gs-ejpd.admin.ch</email>
     </originator>
     <originator id="403" department-msg="no" lead="no" topnews="no">
       <department-id>401</department-id>
+      <name lang="en">Federal Office of Justice</name>
+      <name lang="fr">Office fédéral de la justice</name>
       <name lang="it">Ufficio federale di giustizia</name>
       <name lang="rm">Uffizi federal da giustia</name>
       <name lang="de">Bundesamt für Justiz</name>
-      <name lang="en">Federal Office of Justice</name>
-      <name lang="fr">Office fédéral de la justice</name>
       <www lang="de">https://www.bj.admin.ch</www>
       <www lang="en">https://www.bj.admin.ch/en</www>
       <www lang="fr">https://www.bj.admin.ch/fr</www>
       <www lang="it">https://www.bj.admin.ch/it</www>
       <www lang="rm">https://www.bj.admin.ch</www>
+      <email lang="en">media@bj.admin.ch</email>
       <email lang="fr">media@bj.admin.ch</email>
       <email lang="it">media@bj.admin.ch</email>
       <email lang="rm">media@bj.admin.ch</email>
       <email lang="de">media@bj.admin.ch</email>
-      <email lang="en">media@bj.admin.ch</email>
     </originator>
     <originator id="1070" department-msg="no" lead="yes" topnews="no">
       <department-id>1070</department-id>
@@ -50,21 +50,21 @@
     </originator>
     <keywords/>
     <department id="401">
+      <name lang="en">Federal Department of Justice and Police</name>
+      <name lang="fr">Département fédéral de justice et police</name>
       <name lang="it">Dipartimento federale di giustizia e polizia</name>
       <name lang="rm">Departament federal de giustia e polizia</name>
       <name lang="de">Eidgenössisches Justiz- und Polizeidepartement</name>
-      <name lang="en">Federal Department of Justice and Police</name>
-      <name lang="fr">Département fédéral de justice et police</name>
       <www lang="fr">https://www.ejpd.admin.ch/fr</www>
       <www lang="it">https://www.ejpd.admin.ch/it</www>
       <www lang="rm">https://www.ejpd.admin.ch</www>
       <www lang="de">https://www.ejpd.admin.ch</www>
       <www lang="en">https://www.ejpd.admin.ch/en</www>
+      <email lang="de">info@gs-ejpd.admin.ch</email>
       <email lang="en">info@gs-ejpd.admin.ch</email>
       <email lang="fr">info@gs-ejpd.admin.ch</email>
       <email lang="it">info@gs-ejpd.admin.ch</email>
       <email lang="rm">info@gs-ejpd.admin.ch</email>
-      <email lang="de">info@gs-ejpd.admin.ch</email>
     </department>
     <content lang="it">
       <city>Berna</city>
@@ -92,32 +92,32 @@
     </content>
     <topics>
       <topic id="39">
-        <name lang="en">Foreign affairs</name>
-        <name lang="fr">Étranger</name>
         <name lang="it">Estero</name>
         <name lang="rm">Exteriur</name>
         <name lang="de">Ausland</name>
+        <name lang="en">Foreign affairs</name>
+        <name lang="fr">Étranger</name>
       </topic>
       <topic id="542">
+        <name lang="rm">Corrupziun</name>
+        <name lang="de">Korruption</name>
         <name lang="en">Corruption</name>
         <name lang="fr">Corruption</name>
         <name lang="it">Corruzione</name>
-        <name lang="rm">Corrupziun</name>
-        <name lang="de">Korruption</name>
       </topic>
       <topic id="426">
+        <name lang="it">Comunicazioni riguardanti le autorità</name>
+        <name lang="rm">Communicaziuns d'autoritads</name>
         <name lang="de">Mitteilungen über Behörden</name>
         <name lang="en">Press releases concerning the authorities</name>
         <name lang="fr">Communiqués concernant les autorités</name>
-        <name lang="it">Comunicazioni riguardanti le autorità</name>
-        <name lang="rm">Communicaziuns d'autoritads</name>
       </topic>
       <topic id="34">
-        <name lang="rm">La Svizra e l'Europa </name>
         <name lang="de">Schweiz und Europa</name>
         <name lang="en">Switzerland and Europe </name>
         <name lang="fr">Suisse et Europe </name>
         <name lang="it">Svizzera e Europa</name>
+        <name lang="rm">La Svizra e l'Europa </name>
       </topic>
       <topic id="40">
         <name lang="de">Sicherheit</name>

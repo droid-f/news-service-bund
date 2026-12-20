@@ -11,11 +11,11 @@
       <name lang="fr">Département fédéral de l'économie, de la formation et de la recherche</name>
       <name lang="it">Dipartimento federale dell'economia, della formazione e della ricerca</name>
       <name lang="rm">Departament federal d’economia, furmaziun e retschertga</name>
+      <www lang="it">https://www.wbf.admin.ch/it</www>
+      <www lang="rm">https://www.wbf.admin.ch</www>
       <www lang="de">https://www.wbf.admin.ch</www>
       <www lang="en">https://www.wbf.admin.ch/en</www>
       <www lang="fr">https://www.wbf.admin.ch/fr</www>
-      <www lang="it">https://www.wbf.admin.ch/it</www>
-      <www lang="rm">https://www.wbf.admin.ch</www>
       <email lang="de">info@gs-wbf.admin.ch</email>
       <email lang="en">info@gs-wbf.admin.ch</email>
       <email lang="fr">info@gs-wbf.admin.ch</email>
@@ -24,11 +24,11 @@
     </originator>
     <keywords>
       <keyword id="12708" org-id="701">
+        <name lang="rm">presidence2026</name>
         <name lang="fr">presidence2026</name>
         <name lang="de">presidence2026</name>
         <name lang="en">presidence2026</name>
         <name lang="it">presidence2026</name>
-        <name lang="rm">presidence2026</name>
       </keyword>
       <keyword id="12708" org-id="701">
         <name lang="de">presidence2026</name>
@@ -45,6 +45,14 @@
         <name lang="fr">presidence2026</name>
       </keyword>
     </keywords>
+    <content lang="fr">
+      <city>Berne</city>
+      <title>Le président de la Confédération se rend en Autriche pour la rencontre des chefs d’État des six pays de langue allemande</title>
+      <lead>Le président de la Confédération Guy Parmelin représentera la Suisse le 1&amp;lt;sup&amp;gt;er&amp;lt;/sup&amp;gt; septembre 2026 lors de la 22&amp;lt;sup&amp;gt;e&amp;lt;/sup&amp;gt; rencontre des chefs d’État des six pays de langue allemande, qui se tiendra cette année à Innsbruck. La principale thématique de cette rencontre sera le réchauffement climatique, avec un accent particulier sur l’espace alpin. Elle donnera lieu à des échanges officiels et à une excursion au glacier du Stubai accompagnée par des spécialistes. D’autres questions d’actualité internationale seront abordées, de même que des thèmes qui concernent la politique intérieure des pays participants.</lead>
+      <text link="no">&lt;p&gt;Alexander Van der Bellen, président de la République d’Autriche, accueillera à Innsbruck Guy Parmelin, président de la Confédération, Alois de Liechtenstein, prince héritier, Philippe, Roi des Belges, Frank-Walter Steinmeier, président de la République fédérale d’Allemagne, et Guillaume, grand-duc de Luxembourg, accompagnés de leurs épouses. Ces rencontres entre les six pays germanophones se tiennent depuis 2004. Elles permettent d’entretenir les relations et sont organisées à tour de rôle par les pays participants. L’an dernier, le pays hôte était la Suisse.&lt;/p&gt;</text>
+      <contact>Communication DEFR +41 58 462 20 07 info@gs-wbf.admin.ch</contact>
+      <revisions/>
+    </content>
     <content lang="de">
       <city>Bern</city>
       <title>Bundespräsident Parmelin am Sechsertreffen der deutschsprachigen Staatsoberhäupter in Österreich</title>
@@ -61,14 +69,6 @@
       <contact>Comunicazione DEFR +41 58 462 20 07 info@gs-wbf.admin.ch</contact>
       <revisions/>
     </content>
-    <content lang="fr">
-      <city>Berne</city>
-      <title>Le président de la Confédération se rend en Autriche pour la rencontre des chefs d’État des six pays de langue allemande</title>
-      <lead>Le président de la Confédération Guy Parmelin représentera la Suisse le 1&amp;lt;sup&amp;gt;er&amp;lt;/sup&amp;gt; septembre 2026 lors de la 22&amp;lt;sup&amp;gt;e&amp;lt;/sup&amp;gt; rencontre des chefs d’État des six pays de langue allemande, qui se tiendra cette année à Innsbruck. La principale thématique de cette rencontre sera le réchauffement climatique, avec un accent particulier sur l’espace alpin. Elle donnera lieu à des échanges officiels et à une excursion au glacier du Stubai accompagnée par des spécialistes. D’autres questions d’actualité internationale seront abordées, de même que des thèmes qui concernent la politique intérieure des pays participants.</lead>
-      <text link="no">&lt;p&gt;Alexander Van der Bellen, président de la République d’Autriche, accueillera à Innsbruck Guy Parmelin, président de la Confédération, Alois de Liechtenstein, prince héritier, Philippe, Roi des Belges, Frank-Walter Steinmeier, président de la République fédérale d’Allemagne, et Guillaume, grand-duc de Luxembourg, accompagnés de leurs épouses. Ces rencontres entre les six pays germanophones se tiennent depuis 2004. Elles permettent d’entretenir les relations et sont organisées à tour de rôle par les pays participants. L’an dernier, le pays hôte était la Suisse.&lt;/p&gt;</text>
-      <contact>Communication DEFR +41 58 462 20 07 info@gs-wbf.admin.ch</contact>
-      <revisions/>
-    </content>
     <topics>
       <topic id="104">
         <name lang="de">Guy Parmelin</name>
@@ -78,11 +78,11 @@
         <name lang="rm">Guy Parmelin</name>
       </topic>
       <topic id="34">
-        <name lang="rm">La Svizra e l'Europa </name>
         <name lang="de">Schweiz und Europa</name>
         <name lang="en">Switzerland and Europe </name>
         <name lang="fr">Suisse et Europe </name>
         <name lang="it">Svizzera e Europa</name>
+        <name lang="rm">La Svizra e l'Europa </name>
       </topic>
       <topic id="33">
         <name lang="de">Bundespräsidium</name>
