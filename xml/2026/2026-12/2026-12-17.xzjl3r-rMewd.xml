@@ -6,11 +6,11 @@
     <pubdate>2026-12-17</pubdate>
     <originator id="201" department-msg="no" lead="yes" topnews="no">
       <department-id>201</department-id>
+      <name lang="it">Dipartimento federale degli affari esteri</name>
+      <name lang="rm">Departament federal d’affars exteriurs</name>
       <name lang="de">Eidgenössisches Departement für auswärtige Angelegenheiten</name>
       <name lang="en">Federal Department of Foreign Affairs</name>
       <name lang="fr">Département fédéral des affaires étrangères</name>
-      <name lang="it">Dipartimento federale degli affari esteri</name>
-      <name lang="rm">Departament federal d’affars exteriurs</name>
       <www lang="de">https://www.eda.admin.ch</www>
       <www lang="en">https://www.eda.admin.ch/en</www>
       <www lang="fr">https://www.eda.admin.ch/fr</www>
@@ -24,16 +24,16 @@
     </originator>
     <keywords>
       <keyword id="4652" org-id="201">
-        <name lang="fr">Ukraine</name>
-        <name lang="it">Ucraina</name>
         <name lang="de">Ukraine</name>
         <name lang="en">Ukraine</name>
+        <name lang="fr">Ukraine</name>
+        <name lang="it">Ucraina</name>
       </keyword>
       <keyword id="4652" org-id="201">
-        <name lang="de">Ukraine</name>
-        <name lang="en">Ukraine</name>
         <name lang="fr">Ukraine</name>
         <name lang="it">Ucraina</name>
+        <name lang="de">Ukraine</name>
+        <name lang="en">Ukraine</name>
       </keyword>
       <keyword id="4652" org-id="201">
         <name lang="de">Ukraine</name>
@@ -82,18 +82,18 @@
     </content>
     <topics>
       <topic id="39">
+        <name lang="it">Estero</name>
+        <name lang="rm">Exteriur</name>
         <name lang="de">Ausland</name>
         <name lang="en">Foreign affairs</name>
         <name lang="fr">Étranger</name>
-        <name lang="it">Estero</name>
-        <name lang="rm">Exteriur</name>
       </topic>
       <topic id="6">
+        <name lang="de">Bevölkerungsschutz</name>
         <name lang="en">Civil Protection</name>
         <name lang="fr">Protection de la population</name>
         <name lang="it">Protezione della popolazione</name>
         <name lang="rm">Protecziun da la populaziun</name>
-        <name lang="de">Bevölkerungsschutz</name>
       </topic>
       <topic id="353">
         <name lang="de">Energie Aktuelle Lage</name>
@@ -103,24 +103,24 @@
         <name lang="rm">Energia Situaziun actuala</name>
       </topic>
       <topic id="110">
+        <name lang="fr">Crises</name>
         <name lang="it">Crisi</name>
         <name lang="rm">Crisas</name>
         <name lang="de">Krisen</name>
         <name lang="en">Crises</name>
-        <name lang="fr">Crises</name>
       </topic>
       <topic id="16">
-        <name lang="rm">Politica exteriura</name>
         <name lang="de">Aussenpolitik</name>
         <name lang="en">Foreign policy</name>
         <name lang="fr">Politique étrangère</name>
         <name lang="it">Politica estera</name>
+        <name lang="rm">Politica exteriura</name>
       </topic>
       <topic id="103">
+        <name lang="fr">Relations extérieures</name>
         <name lang="it">Relazioni esterne</name>
         <name lang="de">Aussenbeziehungen</name>
         <name lang="en">External relations</name>
-        <name lang="fr">Relations extérieures</name>
       </topic>
     </topics>
     <offers/>
