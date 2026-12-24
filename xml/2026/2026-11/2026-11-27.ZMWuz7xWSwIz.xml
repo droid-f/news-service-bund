@@ -6,11 +6,11 @@
     <pubdate>2026-11-27</pubdate>
     <originator id="405" department-msg="no" lead="yes" topnews="no">
       <department-id>401</department-id>
-      <name lang="rm">Secretariat da stadi per migraziun</name>
-      <name lang="de">Staatssekretariat für Migration</name>
       <name lang="en">State Secretariat for Migration</name>
       <name lang="fr">Secrétariat d’Etat aux migrations</name>
       <name lang="it">Segreteria di Stato della migrazione</name>
+      <name lang="rm">Secretariat da stadi per migraziun</name>
+      <name lang="de">Staatssekretariat für Migration</name>
       <www lang="de">https://www.sem.admin.ch</www>
       <www lang="en">https://www.sem.admin.ch/en</www>
       <www lang="fr">https://www.sem.admin.ch/fr</www>
@@ -25,10 +25,10 @@
         <name lang="it">Rimpatrio</name>
       </keyword>
       <keyword id="SLW-91" org-id="405">
+        <name lang="de">Rückführung</name>
         <name lang="en">Repatriation</name>
         <name lang="fr">Rapatriement</name>
         <name lang="it">Rimpatrio</name>
-        <name lang="de">Rückführung</name>
       </keyword>
       <keyword id="SLW-91" org-id="405">
         <name lang="de">Rückführung</name>
@@ -38,11 +38,11 @@
       </keyword>
     </keywords>
     <department id="401">
-      <name lang="rm">Departament federal de giustia e polizia</name>
       <name lang="de">Eidgenössisches Justiz- und Polizeidepartement</name>
       <name lang="en">Federal Department of Justice and Police</name>
       <name lang="fr">Département fédéral de justice et police</name>
       <name lang="it">Dipartimento federale di giustizia e polizia</name>
+      <name lang="rm">Departament federal de giustia e polizia</name>
       <www lang="de">https://www.ejpd.admin.ch</www>
       <www lang="en">https://www.ejpd.admin.ch/en</www>
       <www lang="fr">https://www.ejpd.admin.ch/fr</www>
@@ -80,11 +80,11 @@
     </content>
     <topics>
       <topic id="20">
-        <name lang="it">Migrazione e integrazione</name>
-        <name lang="rm">Migraziun ed integraziun</name>
         <name lang="de">Migration &amp; Integration</name>
         <name lang="en">Migration &amp; Integration</name>
         <name lang="fr">Migration et intégration</name>
+        <name lang="it">Migrazione e integrazione</name>
+        <name lang="rm">Migraziun ed integraziun</name>
       </topic>
     </topics>
     <offers/>
