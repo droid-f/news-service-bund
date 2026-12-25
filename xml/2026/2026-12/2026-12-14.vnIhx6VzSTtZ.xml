@@ -6,21 +6,21 @@
     <pubdate>2026-12-14</pubdate>
     <originator id="404" department-msg="no" lead="yes" topnews="no">
       <department-id>401</department-id>
+      <name lang="fr">Office fédéral de la police</name>
+      <name lang="it">Ufficio federale di polizia</name>
       <name lang="rm">Uffizi federal da polizia</name>
       <name lang="de">Bundesamt für Polizei</name>
       <name lang="en">Federal Office of Police</name>
-      <name lang="fr">Office fédéral de la police</name>
-      <name lang="it">Ufficio federale di polizia</name>
-      <www lang="de">https://www.fedpol.admin.ch</www>
       <www lang="en">https://www.fedpol.admin.ch/en</www>
       <www lang="fr">https://www.fedpol.admin.ch/fr</www>
       <www lang="it">https://www.fedpol.admin.ch/it</www>
       <www lang="rm">https://www.fedpol.admin.ch</www>
+      <www lang="de">https://www.fedpol.admin.ch</www>
+      <email lang="de">media@fedpol.admin.ch</email>
+      <email lang="en">media@fedpol.admin.ch</email>
       <email lang="fr">media@fedpol.admin.ch</email>
       <email lang="it">media@fedpol.admin.ch</email>
       <email lang="rm">media@fedpol.admin.ch</email>
-      <email lang="de">media@fedpol.admin.ch</email>
-      <email lang="en">media@fedpol.admin.ch</email>
     </originator>
     <originator id="408" department-msg="no" lead="no" topnews="no">
       <department-id>408</department-id>
@@ -29,16 +29,16 @@
       <name lang="fr">Ministère public de la Confédération</name>
       <name lang="it">Ministero pubblico della Confederazione</name>
       <name lang="rm">Procura publica federala</name>
-      <www lang="rm">https://www.bundesanwaltschaft.ch</www>
       <www lang="de">https://www.bundesanwaltschaft.ch</www>
       <www lang="en">https://www.bundesanwaltschaft.ch/en</www>
       <www lang="fr">https://www.bundesanwaltschaft.ch/fr</www>
       <www lang="it">https://www.bundesanwaltschaft.ch/it</www>
-      <email lang="en">info@ba.admin.ch</email>
-      <email lang="fr">info@ba.admin.ch</email>
+      <www lang="rm">https://www.bundesanwaltschaft.ch</www>
       <email lang="it">info@ba.admin.ch</email>
       <email lang="rm">info@ba.admin.ch</email>
       <email lang="de">info@ba.admin.ch</email>
+      <email lang="en">info@ba.admin.ch</email>
+      <email lang="fr">info@ba.admin.ch</email>
     </originator>
     <keywords>
       <keyword id="SLW-73" org-id="404">
@@ -48,16 +48,16 @@
         <name lang="it">Cibercriminalità</name>
       </keyword>
       <keyword id="SLW-73" org-id="404">
+        <name lang="it">Cibercriminalità</name>
         <name lang="de">Netzwerkkriminalität</name>
         <name lang="en">Network crime</name>
         <name lang="fr">Cybercriminalité</name>
-        <name lang="it">Cibercriminalità</name>
       </keyword>
       <keyword id="SLW-73" org-id="404">
+        <name lang="de">Netzwerkkriminalität</name>
         <name lang="en">Network crime</name>
         <name lang="fr">Cybercriminalité</name>
         <name lang="it">Cibercriminalità</name>
-        <name lang="de">Netzwerkkriminalität</name>
       </keyword>
       <keyword id="SLW-73" org-id="404">
         <name lang="de">Netzwerkkriminalität</name>
@@ -67,11 +67,11 @@
       </keyword>
     </keywords>
     <department id="401">
+      <name lang="it">Dipartimento federale di giustizia e polizia</name>
+      <name lang="rm">Departament federal de giustia e polizia</name>
       <name lang="de">Eidgenössisches Justiz- und Polizeidepartement</name>
       <name lang="en">Federal Department of Justice and Police</name>
       <name lang="fr">Département fédéral de justice et police</name>
-      <name lang="it">Dipartimento federale di giustizia e polizia</name>
-      <name lang="rm">Departament federal de giustia e polizia</name>
       <www lang="de">https://www.ejpd.admin.ch</www>
       <www lang="en">https://www.ejpd.admin.ch/en</www>
       <www lang="fr">https://www.ejpd.admin.ch/fr</www>
@@ -83,6 +83,14 @@
       <email lang="it">info@gs-ejpd.admin.ch</email>
       <email lang="rm">info@gs-ejpd.admin.ch</email>
     </department>
+    <content lang="it">
+      <city>Berna</city>
+      <title>Cybercriminalità: operazione internazionale contro il gruppo «AKIRA» con un coinvolgimento determinante della Svizzera</title>
+      <lead>Un’operazione coordinata ha permesso di smantellare una parte dell’infrastruttura informatica utilizzata dal gruppo cybercriminale «AKIRA». Un individuo sospettato di aver messo a disposizione del gruppo alcuni server e di averne gestito l’amministrazione è stato arrestato. Il Ministero pubblico della Confederazione (MPC) e l’Ufficio federale di polizia fedpol sono stati direttamente coinvolti in questa operazione, insieme a una decina di altri Paesi, con la partecipazione di Europol ed Eurojust.</lead>
+      <text link="no">&lt;p&gt;Da aprile 2024 il MPC conduce un procedimento penale a seguito di diversi attacchi ransomware sferrati tra maggio 2023 e ottobre 2026 contro aziende svizzere. Sebbene i singoli autori non siano ancora stati identificati, tali attacchi sono stati rivendicati dal gruppo di criminali informatici «AKIRA», particolarmente attivo in Svizzera. Oltre 200 aziende svizzere sono già state vittime di questo gruppo. In Svizzera, il danno complessivo causato da questi attacchi supera i diversi milioni di franchi; a livello mondiale, ammonta a diverse centinaia di milioni di dollari.&lt;/p&gt; &lt;p&gt;In tale contesto, il procedimento penale condotto dal MPC è diretto contro ignoti per sospetto di acquisizione illecita di dati (art. 143 CP), accesso indebito a un sistema per l’elaborazione di dati (art. 143&lt;sup&gt;bis&lt;/sup&gt; CP), danneggiamento di dati (art. 144&lt;sup&gt;bis&lt;/sup&gt; CP), estorsione per mestiere (art. 156 n. 2 CP), sottrazione di dati personali (art. 179&lt;sup&gt;novies &lt;/sup&gt;CP) e partecipazione o sostegno a un’organizzazione criminale (art. 260&lt;sup&gt;ter&lt;/sup&gt; CP). Nell’ottobre 2026, dopo aver identificato un soggetto sospettato di aver messo a disposizione del gruppo una vasta infrastruttura informatica, il MPC ha esteso il procedimento penale nei suoi confronti.&lt;/p&gt; &lt;h2&gt;Un’azione coordinata a livello internazionale&lt;/h2&gt; &lt;p&gt;Le autorità di perseguimento penale elvetiche non sono le sole a indagare attivamente su questo gruppo e sui suoi affiliati. Attraverso il canale dell’assistenza giudiziaria e con il sostegno di organismi di coordinamento quali Europol ed Eurojust, il MPC ha svolto un ruolo determinante, al fianco di diverse autorità internazionali, in un’azione coordinata volta a smantellare una parte dell’infrastruttura informatica del gruppo AKIRA. Nel corso di tale operazione, avviata il 9 dicembre 2026, la persona oggetto dell’estensione del procedimento penale da parte del MPC – un cittadino ucraino – è stata arrestata in Romania durante una perquisizione condotta dalle autorità nazionali, le quali hanno successivamente provveduto allo smantellamento di una parte dei server sotto il suo controllo. Le operazioni hanno permesso il sequestro o l’interruzione di oltre 300 server e nomi de dominio, una decina di dispositivi elettronici e una somma consistente di denaro contante e criptovalute. La Svizzera ha svolto un ruolo chiave: nei confronti della persona arrestata era stato emesso un mandato di arresto da parte del MPC. Su questa base, l’Ufficio federale di giustizia ha presentato alle autorità rumene una richiesta di arresto ed estradizione.&lt;/p&gt; &lt;p&gt;Questo tipo di azione mirata è fondamentale nella lotta contro la cybercriminalità: il sequestro di server e dati compromette il funzionamento della rete criminale, riducendo così la capacità degli autori di proseguire le loro attività illecite. Inoltre, gli elementi di prova raccolti sono fondamentali per consentire alle autorità di comprendere meglio il ruolo e il grado di coinvolgimento di ciascun attore. Una volta identificati i criminali informatici, questi possono diventare oggetto di un mandato di arresto internazionale, il che può consentire il loro arresto all’estero.&lt;/p&gt; &lt;p&gt;Questo risultato è il frutto di una stretta collaborazione tra partner nazionali e internazionali, alla quale il MPC e fedpol contribuiscono attivamente, in particolare rafforzando le reti di cooperazione nella lotta contro la cybercriminalità. Desideriamo ringraziare tutti i partner coinvolti.&lt;/p&gt; &lt;p&gt;Le indagini proseguono sotto la direzione del MPC. Sono coordinate da fedpol in stretta collaborazione con le autorità di diversi paesi anch’essi coinvolti.&lt;/p&gt; &lt;p&gt;Si ricorda che vale la presunzione di innocenza.&lt;/p&gt;</text>
+      <contact>Servizio comunicazione del Ministero pubblico della Confederazione +41 58 464 32 40 info@ba.admin.ch</contact>
+      <revisions/>
+    </content>
     <content lang="en">
       <city>Bern</city>
       <title>Cybercrime: international operation against the ‘AKIRA’ group, with Switzerland playing a key role</title>
@@ -97,14 +105,6 @@
       <lead>Une opération coordonnée a permis de démanteler une partie de l&amp;#39;infrastructure informatique utilisée par le groupe cybercriminel « AKIRA ». Un individu soupçonné d&amp;#39;avoir mis des serveurs à la disposition du groupe et d&amp;#39;en avoir assuré l&amp;#39;administration a été arrêté. Le Ministère public de la Confédération (MPC) et l’Office fédéral de la police fedpol ont été directement impliqués dans cette action, aux côtés d’une dizaine d’autres pays, avec la participation d’Europol et Eurojust.</lead>
       <text link="no">&lt;p&gt;Depuis avril 2024, le MPC conduit une procédure pénale à la suite de plusieurs attaques de ransomwares menées entre mai 2023 et octobre 2026 contre des entreprises suisses. Si les auteurs individuels n’ont pas encore été identifiés, ces attaques sont revendiquées par le groupe cybercriminel « Akira », particulièrement actif en Suisse. Plus de 200 entreprises suisses ont déjà été victimes de ce groupe. En Suisse, le préjudice total de ces attaques dépasse plusieurs millions de francs ; à l’échelle mondiale, il s’élève à plusieurs centaines de millions de dollars.&lt;/p&gt; &lt;p&gt;Dans ce contexte, la procédure pénale menée par le MPC est dirigée contre inconnus pour soupçons de soustraction de données (art. 143 CP), accès indu à un système informatique (art. 143bis CP), détérioration de données (art. 144bis CP), extorsion par métier (art. 156 ch. 2 CP), soustraction de données personnelles (art. 179novies CP) et participation ou soutien à une organisation criminelle (art. 260ter CP). En octobre 2026, après avoir identifié un individu soupçonné de mettre une vaste infrastructure informatique à la disposition du groupe, le MPC a étendu la procédure pénale à son encontre.&lt;/p&gt; &lt;h2&gt;Une action coordonnée à l’échelle internationale&lt;/h2&gt; &lt;p&gt;Les autorités de poursuite pénales helvétiques ne sont pas les seules à enquêter activement sur ce groupe et ses affiliés. Via le canal de l’entraide et avec le concours d’organes de coordination tels qu’Europol et Eurojust, le MPC a joué un rôle important, aux côtés de plusieurs autorités internationales, dans le cadre d’une action cordonnée visant à démanteler une partie de l’infrastructure informatique du groupe AKIRA. Lors de cette opération, qui a démarré le 9 décembre 2026, la personne visée par l’extension de la procédure pénale du MPC – un ressortissant ukrainien – a été arrêtée en Roumanie lors d’une perquisition menée par les autorités nationales qui ont, dans un second temps, procédé au démantèlement d’une partie des serveurs sous son contrôle. Les opérations ont permis la saisie ou la perturbation de plus de 300 serveurs et noms de domaine, d’une dizaine d’appareils électroniques ainsi que d’une somme substantielle d’argent liquide et de cryptomonnaies. La Suisse a joué un rôle clé : un mandat d’arrêt émis par le MPC avait été délivré à l’encontre de la personne arrêtée. Sur cette base, l’Office fédéral de la justice a adressé aux autorités roumaines une demande d’arrestation et d’extradition.&lt;/p&gt; &lt;p&gt;Ce type d’action ciblée est primordial dans la lutte contre la cybercriminalité : la saisie de serveurs et de données perturbe le fonctionnement du réseau criminel, ce qui réduit la capacité des auteurs à poursuivre leurs activités illicites. Par ailleurs, les éléments de preuve recueillis sont essentiels pour permettre aux autorités de mieux cerner le rôle et le degré d’implication de chaque acteur. Lorsque l’identification des cybercriminels aboutit, ceux-ci peuvent faire l’objet d’un mandat d’arrêt international, ce qui peut permettre de les faire interpeller à l’étranger.&lt;/p&gt; &lt;p&gt;Ce résultat est le fruit d’une collaboration étroite entre partenaires nationaux et internationaux, à laquelle le MPC et fedpol contribuent activement, en renforçant notamment les réseaux de coopération dans la lutte contre la cybercriminalité. Nous tenons à remercier l’ensemble des partenaires impliqués.&lt;/p&gt; &lt;p&gt;Sous la direction du MPC, l’enquête se poursuit. Elle est coordonnée par fedpol, en étroite collaboration avec les autorités de plusieurs pays également impliqués.&lt;/p&gt; &lt;p&gt;Il convient de rappeler que la présomption d’innocence s’applique.&lt;/p&gt;</text>
       <contact>Service communication du Ministère public de la Confédération +41 58 464 32 40 info@ba.admin.ch</contact>
-      <revisions/>
-    </content>
-    <content lang="it">
-      <city>Berna</city>
-      <title>Cybercriminalità: operazione internazionale contro il gruppo «AKIRA» con un coinvolgimento determinante della Svizzera</title>
-      <lead>Un’operazione coordinata ha permesso di smantellare una parte dell’infrastruttura informatica utilizzata dal gruppo cybercriminale «AKIRA». Un individuo sospettato di aver messo a disposizione del gruppo alcuni server e di averne gestito l’amministrazione è stato arrestato. Il Ministero pubblico della Confederazione (MPC) e l’Ufficio federale di polizia fedpol sono stati direttamente coinvolti in questa operazione, insieme a una decina di altri Paesi, con la partecipazione di Europol ed Eurojust.</lead>
-      <text link="no">&lt;p&gt;Da aprile 2024 il MPC conduce un procedimento penale a seguito di diversi attacchi ransomware sferrati tra maggio 2023 e ottobre 2026 contro aziende svizzere. Sebbene i singoli autori non siano ancora stati identificati, tali attacchi sono stati rivendicati dal gruppo di criminali informatici «AKIRA», particolarmente attivo in Svizzera. Oltre 200 aziende svizzere sono già state vittime di questo gruppo. In Svizzera, il danno complessivo causato da questi attacchi supera i diversi milioni di franchi; a livello mondiale, ammonta a diverse centinaia di milioni di dollari.&lt;/p&gt; &lt;p&gt;In tale contesto, il procedimento penale condotto dal MPC è diretto contro ignoti per sospetto di acquisizione illecita di dati (art. 143 CP), accesso indebito a un sistema per l’elaborazione di dati (art. 143&lt;sup&gt;bis&lt;/sup&gt; CP), danneggiamento di dati (art. 144&lt;sup&gt;bis&lt;/sup&gt; CP), estorsione per mestiere (art. 156 n. 2 CP), sottrazione di dati personali (art. 179&lt;sup&gt;novies &lt;/sup&gt;CP) e partecipazione o sostegno a un’organizzazione criminale (art. 260&lt;sup&gt;ter&lt;/sup&gt; CP). Nell’ottobre 2026, dopo aver identificato un soggetto sospettato di aver messo a disposizione del gruppo una vasta infrastruttura informatica, il MPC ha esteso il procedimento penale nei suoi confronti.&lt;/p&gt; &lt;h2&gt;Un’azione coordinata a livello internazionale&lt;/h2&gt; &lt;p&gt;Le autorità di perseguimento penale elvetiche non sono le sole a indagare attivamente su questo gruppo e sui suoi affiliati. Attraverso il canale dell’assistenza giudiziaria e con il sostegno di organismi di coordinamento quali Europol ed Eurojust, il MPC ha svolto un ruolo determinante, al fianco di diverse autorità internazionali, in un’azione coordinata volta a smantellare una parte dell’infrastruttura informatica del gruppo AKIRA. Nel corso di tale operazione, avviata il 9 dicembre 2026, la persona oggetto dell’estensione del procedimento penale da parte del MPC – un cittadino ucraino – è stata arrestata in Romania durante una perquisizione condotta dalle autorità nazionali, le quali hanno successivamente provveduto allo smantellamento di una parte dei server sotto il suo controllo. Le operazioni hanno permesso il sequestro o l’interruzione di oltre 300 server e nomi de dominio, una decina di dispositivi elettronici e una somma consistente di denaro contante e criptovalute. La Svizzera ha svolto un ruolo chiave: nei confronti della persona arrestata era stato emesso un mandato di arresto da parte del MPC. Su questa base, l’Ufficio federale di giustizia ha presentato alle autorità rumene una richiesta di arresto ed estradizione.&lt;/p&gt; &lt;p&gt;Questo tipo di azione mirata è fondamentale nella lotta contro la cybercriminalità: il sequestro di server e dati compromette il funzionamento della rete criminale, riducendo così la capacità degli autori di proseguire le loro attività illecite. Inoltre, gli elementi di prova raccolti sono fondamentali per consentire alle autorità di comprendere meglio il ruolo e il grado di coinvolgimento di ciascun attore. Una volta identificati i criminali informatici, questi possono diventare oggetto di un mandato di arresto internazionale, il che può consentire il loro arresto all’estero.&lt;/p&gt; &lt;p&gt;Questo risultato è il frutto di una stretta collaborazione tra partner nazionali e internazionali, alla quale il MPC e fedpol contribuiscono attivamente, in particolare rafforzando le reti di cooperazione nella lotta contro la cybercriminalità. Desideriamo ringraziare tutti i partner coinvolti.&lt;/p&gt; &lt;p&gt;Le indagini proseguono sotto la direzione del MPC. Sono coordinate da fedpol in stretta collaborazione con le autorità di diversi paesi anch’essi coinvolti.&lt;/p&gt; &lt;p&gt;Si ricorda che vale la presunzione di innocenza.&lt;/p&gt;</text>
-      <contact>Servizio comunicazione del Ministero pubblico della Confederazione +41 58 464 32 40 info@ba.admin.ch</contact>
       <revisions/>
     </content>
     <content lang="de">
@@ -124,18 +124,18 @@
         <name lang="rm">Cybersegirezza</name>
       </topic>
       <topic id="17">
+        <name lang="en">Organised crime</name>
         <name lang="fr">Criminalité organisée</name>
         <name lang="it">Criminalità organizzata</name>
         <name lang="rm">Criminalitad organisada</name>
         <name lang="de">Organisierte Kriminalität</name>
-        <name lang="en">Organised crime</name>
       </topic>
       <topic id="40">
+        <name lang="it">Sicurezza</name>
+        <name lang="rm">Segirezza</name>
         <name lang="de">Sicherheit</name>
         <name lang="en">Security</name>
         <name lang="fr">Sécurité</name>
-        <name lang="it">Sicurezza</name>
-        <name lang="rm">Segirezza</name>
       </topic>
     </topics>
     <offers/>
