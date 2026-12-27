@@ -6,16 +6,16 @@
     <pubdate>2026-01-26</pubdate>
     <originator id="405" department-msg="no" lead="yes" topnews="no">
       <department-id>401</department-id>
-      <name lang="de">Staatssekretariat für Migration</name>
       <name lang="en">State Secretariat for Migration</name>
       <name lang="fr">Secrétariat d’Etat aux migrations</name>
       <name lang="it">Segreteria di Stato della migrazione</name>
       <name lang="rm">Secretariat da stadi per migraziun</name>
+      <name lang="de">Staatssekretariat für Migration</name>
+      <www lang="rm">https://www.sem.admin.ch</www>
+      <www lang="de">https://www.sem.admin.ch</www>
       <www lang="en">https://www.sem.admin.ch/en</www>
       <www lang="fr">https://www.sem.admin.ch/fr</www>
       <www lang="it">https://www.sem.admin.ch/it</www>
-      <www lang="rm">https://www.sem.admin.ch</www>
-      <www lang="de">https://www.sem.admin.ch</www>
     </originator>
     <keywords>
       <keyword id="SLW-124" org-id="405">
@@ -25,16 +25,16 @@
         <name lang="it">Immigrazione</name>
       </keyword>
       <keyword id="SLW-124" org-id="405">
-        <name lang="de">Zuwanderung</name>
         <name lang="en">Immigration</name>
         <name lang="fr">Immigration</name>
         <name lang="it">Immigrazione</name>
+        <name lang="de">Zuwanderung</name>
       </keyword>
       <keyword id="SLW-124" org-id="405">
+        <name lang="fr">Immigration</name>
         <name lang="it">Immigrazione</name>
         <name lang="de">Zuwanderung</name>
         <name lang="en">Immigration</name>
-        <name lang="fr">Immigration</name>
       </keyword>
     </keywords>
     <department id="401">
@@ -87,11 +87,11 @@
         <name lang="rm">Immigraziun</name>
       </topic>
       <topic id="20">
+        <name lang="it">Migrazione e integrazione</name>
+        <name lang="rm">Migraziun ed integraziun</name>
         <name lang="de">Migration &amp; Integration</name>
         <name lang="en">Migration &amp; Integration</name>
         <name lang="fr">Migration et intégration</name>
-        <name lang="it">Migrazione e integrazione</name>
-        <name lang="rm">Migraziun ed integraziun</name>
       </topic>
     </topics>
     <offers/>

@@ -16,11 +16,11 @@
       <www lang="fr">https://www.bfs.admin.ch/fr</www>
       <www lang="it">https://www.bfs.admin.ch/it</www>
       <www lang="rm">https://www.bfs.admin.ch/rm</www>
+      <email lang="it">media@bfs.admin.ch</email>
+      <email lang="rm">media@bfs.admin.ch</email>
       <email lang="de">media@bfs.admin.ch</email>
       <email lang="en">media@bfs.admin.ch</email>
       <email lang="fr">media@bfs.admin.ch</email>
-      <email lang="it">media@bfs.admin.ch</email>
-      <email lang="rm">media@bfs.admin.ch</email>
     </originator>
     <keywords/>
     <department id="301">
@@ -69,11 +69,11 @@
     </content>
     <topics>
       <topic id="406">
+        <name lang="de">Erwerbstätigkeit</name>
+        <name lang="en">Gainful employment</name>
         <name lang="fr">Activité lucrative</name>
         <name lang="it">Attività lucrativa</name>
         <name lang="rm">Activitad da gudogn</name>
-        <name lang="de">Erwerbstätigkeit</name>
-        <name lang="en">Gainful employment</name>
       </topic>
       <topic id="43">
         <name lang="de">Wissen &amp; Statistik</name>
@@ -83,23 +83,23 @@
         <name lang="rm">Savida e statistica</name>
       </topic>
       <topic id="2">
+        <name lang="de">Arbeit</name>
+        <name lang="en">Work</name>
         <name lang="fr">Travail</name>
         <name lang="it">Lavoro</name>
         <name lang="rm">Lavur</name>
-        <name lang="de">Arbeit</name>
-        <name lang="en">Work</name>
       </topic>
       <topic id="124">
-        <name lang="de">Öffentliche Statistik</name>
         <name lang="en">Official statistics</name>
         <name lang="fr">Statistique publique</name>
         <name lang="it">Statistica pubblica</name>
+        <name lang="de">Öffentliche Statistik</name>
       </topic>
       <topic id="100">
-        <name lang="de">Arbeit</name>
         <name lang="en">Labour</name>
         <name lang="fr">Travail</name>
         <name lang="it">Lavoro</name>
+        <name lang="de">Arbeit</name>
       </topic>
     </topics>
     <offers/>

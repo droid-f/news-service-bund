@@ -11,16 +11,16 @@
       <name lang="fr">Office fédéral de la police</name>
       <name lang="it">Ufficio federale di polizia</name>
       <name lang="rm">Uffizi federal da polizia</name>
+      <www lang="de">https://www.fedpol.admin.ch</www>
+      <www lang="en">https://www.fedpol.admin.ch/en</www>
       <www lang="fr">https://www.fedpol.admin.ch/fr</www>
       <www lang="it">https://www.fedpol.admin.ch/it</www>
       <www lang="rm">https://www.fedpol.admin.ch</www>
-      <www lang="de">https://www.fedpol.admin.ch</www>
-      <www lang="en">https://www.fedpol.admin.ch/en</www>
-      <email lang="rm">media@fedpol.admin.ch</email>
       <email lang="de">media@fedpol.admin.ch</email>
       <email lang="en">media@fedpol.admin.ch</email>
       <email lang="fr">media@fedpol.admin.ch</email>
       <email lang="it">media@fedpol.admin.ch</email>
+      <email lang="rm">media@fedpol.admin.ch</email>
     </originator>
     <keywords>
       <keyword id="SLW-16" org-id="404">
@@ -30,18 +30,6 @@
         <name lang="it">Documenti d'identità</name>
       </keyword>
       <keyword id="SLW-89" org-id="404">
-        <name lang="en">Travel and tourism</name>
-        <name lang="fr">Voyage et tourisme</name>
-        <name lang="it">Viaggi e turismo</name>
-        <name lang="de">Reisen und Tourismus</name>
-      </keyword>
-      <keyword id="SLW-16" org-id="404">
-        <name lang="de">Ausweise</name>
-        <name lang="en">Identity documents</name>
-        <name lang="fr">Papiers d'identité</name>
-        <name lang="it">Documenti d'identità</name>
-      </keyword>
-      <keyword id="SLW-89" org-id="404">
         <name lang="de">Reisen und Tourismus</name>
         <name lang="en">Travel and tourism</name>
         <name lang="fr">Voyage et tourisme</name>
@@ -54,10 +42,22 @@
         <name lang="it">Documenti d'identità</name>
       </keyword>
       <keyword id="SLW-89" org-id="404">
+        <name lang="de">Reisen und Tourismus</name>
         <name lang="en">Travel and tourism</name>
         <name lang="fr">Voyage et tourisme</name>
         <name lang="it">Viaggi e turismo</name>
+      </keyword>
+      <keyword id="SLW-16" org-id="404">
+        <name lang="de">Ausweise</name>
+        <name lang="en">Identity documents</name>
+        <name lang="fr">Papiers d'identité</name>
+        <name lang="it">Documenti d'identità</name>
+      </keyword>
+      <keyword id="SLW-89" org-id="404">
         <name lang="de">Reisen und Tourismus</name>
+        <name lang="en">Travel and tourism</name>
+        <name lang="fr">Voyage et tourisme</name>
+        <name lang="it">Viaggi e turismo</name>
       </keyword>
     </keywords>
     <department id="401">
@@ -71,11 +71,11 @@
       <www lang="it">https://www.ejpd.admin.ch/it</www>
       <www lang="rm">https://www.ejpd.admin.ch</www>
       <www lang="de">https://www.ejpd.admin.ch</www>
-      <email lang="rm">info@gs-ejpd.admin.ch</email>
-      <email lang="de">info@gs-ejpd.admin.ch</email>
       <email lang="en">info@gs-ejpd.admin.ch</email>
       <email lang="fr">info@gs-ejpd.admin.ch</email>
       <email lang="it">info@gs-ejpd.admin.ch</email>
+      <email lang="rm">info@gs-ejpd.admin.ch</email>
+      <email lang="de">info@gs-ejpd.admin.ch</email>
     </department>
     <content lang="it">
       <city>Berna</city>
